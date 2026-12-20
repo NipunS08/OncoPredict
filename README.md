@@ -2,7 +2,7 @@
 
 **Can we learn a useful ranking of future oral cancer events with fewer follow-up records?** This local research prototype tests that question on previously collected molecular profiles. Each training participant can be reviewed once. Reviewing a record reveals the time to an observed oral cancer or the last follow-up without a recorded cancer. A censored record still costs one review.
 
-[Methods report](reports/METHODS.md) · [Interactive demo](web/index.html) · [Review checklist](docs/review_checklist.md) · [Study results](reports/RESULTS.md) · [60% review experiment](reports/BUDGET.md) · [Original research plan](PROJECT_PLAN.md) · [Model card](docs/model_card.md) · [Reproduction audit](reports/reproduction.md)
+[Study summary for reviewers](reports/SUMMARY.md) · [Methods report](reports/METHODS.md) · [Interactive demo](web/index.html) · [Review checklist](docs/review_checklist.md) · [Study results](reports/RESULTS.md) · [60% review experiment](reports/BUDGET.md) · [Original research plan](PROJECT_PLAN.md) · [Model card](docs/model_card.md) · [Reproduction audit](reports/reproduction.md)
 
 ## [Step 21 · Do frozen expression axes help once the overall shift is removed?](reports/STEP21.md)
 
