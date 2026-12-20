@@ -42,6 +42,8 @@
 
 **20 December 2026 · [Step 23](../reports/STEP23.md).** We froze the full-review model under a [locked protocol](step23_protocol.md) and wrote a NumPy-only [scoring kit](../scripts/step23_score.py) that a data holder can run locally, returning aggregates only. Precision simulations put a 95% half-width of 0.10 at about 40–60 events. That is more than the protocol anticipated, and more than the best current lead (Brescia, 15 cancers). [Outreach drafts](step23_outreach.md) are ready, but nothing has been sent. No external outcomes have been received.
 
+**20 December 2026 · [Step 24](../reports/STEP24.md).** A fresh clone from GitHub installed from the lockfile, passed lint and tests, and ran every offline audit from committed records. Three audits first failed because their synthetic inputs were not tracked; the 1,016 files they read are now committed. From public downloads, the real-data analyses reproduced every result value; only recorded run times differed. Continuous checks on Linux rerun the tests, audits, frozen-model reproduction and a [claims check](../scripts/check_claims.py) of 29 headline numbers. The frozen model drifted by 1.5 × 10⁻¹⁶ relative on Linux, which the verifier now reports instead of failing. The three independent human reviews remain open.
+
 **14 December 2026 · Local retrospective benchmark.** This record distinguishes what ran from what remains in the [original plan](../PROJECT_PLAN.md). The [protocol](protocol.md) and [configuration](../configs/protocol.json) were written locally before the first held-out comparison, after inspecting cohort counts and annotation yields. There is no public preregistration. The primary endpoint, two features, penalties, partitions, starts and budgets were held fixed.
 
 ## What ran

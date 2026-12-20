@@ -15,6 +15,18 @@ Start with the [methods report](../reports/METHODS.md) and [offline comparison](
 - [ ] Document the intended use, permissions, privacy review and any required institutional determination before wider distribution.
 - [ ] Establish a suitable independent time-to-event cohort before making a transport claim. [Current eligibility assessment](../reports/VALIDATION_READINESS.md)
 
+## Update · 20 December 2026 (Step 24)
+
+The project is now in a private git repository. Start from the [study summary](../reports/SUMMARY.md), which covers Steps 1–21. Steps 7–24 were added after this packet was first written; the [Step 23 record](../reports/STEP23.md) covers the frozen model and scoring kit. The [Step 24 record](../reports/STEP24.md) documents a reproduction from a fresh clone.
+
+- [x] **Fresh clone.** A clone of the repository installs, passes lint and tests and runs the offline audits for Steps 7, 9, 11–15 and 18–21 from committed records alone. The Step 8 audit additionally needs the primary ledger from `make reproduce`.
+- [x] **Real-data reproduction.** In the clone, `make reproduce` and the Step 3–4 targets regenerated every real-data result from public downloads. Only recorded run times differed. The gene reference and 60% study were byte-identical.
+- [x] **Continuous checks.** Every push runs lint, tests, the [claims check](../scripts/check_claims.py), eleven offline audits and the Step 23 frozen-model reproduction on Linux.
+- [x] **Claims.** Headline numbers in the README, summary and status page are checked against their source tables.
+- [ ] The three human reviews below remain open. Automated checks cannot replace them.
+
+For section 3, a reviewer can now record the exact commit they reviewed instead of file digests. Start with `git clone`, then run `make setup lint test claims` and the audit targets listed in the Step 24 record.
+
 ## 1. Oral pathology review
 
 Read the [endpoint audit](../reports/CLINICAL_CLAIMS.md), [source review](source_review.md) and [trial report](https://pmc.ncbi.nlm.nih.gov/articles/PMC2645856/). Compare the draft wording to the definitions of baseline, invasive disease, treatment and subsequent cancer.
