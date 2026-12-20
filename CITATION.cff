@@ -1,0 +1,56 @@
+# Replace the placeholder author before any release. See docs/release_checklist.md.
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "OncoPredict: choosing which follow-up records to review when training an oral cancer risk ranking"
+abstract: >-
+  A locked, reproducible research prototype. It asks whether choosing which
+  follow-up records to review can train a model that ranks future oral cancer
+  events about as well as one trained on every record. It uses 62 baseline
+  participants from GEO GSE26549 and a series of simulation studies. The
+  results are inconclusive. The repository includes a frozen full-review
+  model and an aggregate-only scoring kit for independent testing. Not for
+  clinical use.
+authors:
+  - name: "[Authors to be added]"
+version: "0.25.0"
+date-released: "2026-12-20"
+keywords:
+  - oral cancer
+  - oral premalignancy
+  - survival analysis
+  - active learning
+  - gene expression
+  - reproducibility
+references:
+  - type: data
+    title: "Gene expression profiling predicts the development of oral cancer (GSE26549)"
+    authors:
+      - name: "Gene Expression Omnibus, National Center for Biotechnology Information"
+    url: "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26549"
+  - type: article
+    title: "Gene expression profiling predicts the development of oral cancer"
+    authors:
+      - family-names: Saintigny
+        given-names: Pierre
+      - name: "et al."
+    journal: "Cancer Prevention Research"
+    year: 2011
+    volume: 4
+    issue: 2
+    start: 218
+    end: 229
+    doi: "10.1158/1940-6207.CAPR-10-0155"
+  - type: article
+    title: "The Molecular Signatures Database (MSigDB) hallmark gene set collection"
+    authors:
+      - family-names: Liberzon
+        given-names: Arthur
+      - name: "et al."
+    journal: "Cell Systems"
+    year: 2015
+    volume: 1
+    issue: 6
+    start: 417
+    end: 425
+    doi: "10.1016/j.cels.2015.12.004"

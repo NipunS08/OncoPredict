@@ -46,6 +46,8 @@
 
 **20 December 2026 · Step 25.** We drafted a [methods and feasibility manuscript](../manuscript/manuscript.md) with a [TRIPOD+AI checklist](../manuscript/tripod_ai_checklist.md). The primary result is reported as inconclusive. Every reference was checked against a bibliographic record, and 18 manuscript numbers were added to the claims check. The checklist lists what the authors must supply before submission: authorship, an ethics determination, funding, competing interests, a baseline characteristics table and a public code archive. Nothing has been submitted.
 
+**20 December 2026 · [Step 27](release_checklist.md).** We added a [citation file](../CITATION.cff), a [data statement](data_statement.md) and a [release checklist](release_checklist.md). A privacy gate now runs on every push. It found no raw data, real-data ledgers, home-directory paths, email addresses, sample identifiers or credentials among 1,420 tracked files or in git history. The MSigDB v2025.1 Hallmark lists are redistributed under CC BY 4.0 with attribution. The owner still has to choose a license, add authors, record an ethics determination, read the GEO terms and decide on visibility and archiving. Step 26, the website, was skipped at the owner's request.
+
 **14 December 2026 · Local retrospective benchmark.** This record distinguishes what ran from what remains in the [original plan](../PROJECT_PLAN.md). The [protocol](protocol.md) and [configuration](../configs/protocol.json) were written locally before the first held-out comparison, after inspecting cohort counts and annotation yields. There is no public preregistration. The primary endpoint, two features, penalties, partitions, starts and budgets were held fixed.
 
 ## What ran

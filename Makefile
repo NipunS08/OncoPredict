@@ -30,7 +30,7 @@ export UV_CACHE_DIR := $(CURDIR)/.cache/uv
 .PHONY: step20-screen step20-screen-fetch step20-screen-verify
 .PHONY: step20-env step20-fetch step20-check step20 step20-report step20-audit step20-verify
 .PHONY: step21 step21-report step21-audit step21-verify
-.PHONY: step23 step23-verify claims
+.PHONY: step23 step23-verify claims release-check
 STEP20_PYTHON := PYTHONPATH=.cache/step20-libs:src $(PYTHON)
 help:
 	@echo "make setup         create the locked Python environment"
@@ -104,7 +104,8 @@ help:
 	@echo "make step21-verify     replay the Step 21 simulation, summaries and figure byte for byte"
 	@echo "make step23            freeze the full-review model and simulate external test precision"
 	@echo "make step23-verify     reproduce the frozen model and precision table byte for byte"
-	@echo "make claims            check headline numbers in README, summary and status against sources"
+	@echo "make claims            check headline numbers in README, summary, status and manuscript"
+	@echo "make release-check     check tracked files and history for private data before any release"
 	@echo "make lab               export verified simulation aggregates for the offline explorer"
 	@echo "make lab-portable      build reports/OncoPredict.html as one self-contained file"
 	@echo "make lab-portable-verify   check the standalone explorer and its inputs"
@@ -517,6 +518,9 @@ step23-verify:
 
 claims:
 	$(PYTHON) -I scripts/check_claims.py
+
+release-check:
+	$(PYTHON) -I scripts/check_release.py
 
 lab:
 	$(PYTHON) -m oncopredict.lab

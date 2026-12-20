@@ -4,6 +4,12 @@
 
 [Study summary for reviewers](reports/SUMMARY.md) · [Methods report](reports/METHODS.md) · [Interactive demo](web/index.html) · [Review checklist](docs/review_checklist.md) · [Study results](reports/RESULTS.md) · [60% review experiment](reports/BUDGET.md) · [Original research plan](PROJECT_PLAN.md) · [Model card](docs/model_card.md) · [Reproduction audit](reports/reproduction.md)
 
+## [Step 27 · Publication materials](docs/release_checklist.md)
+
+**The repository is prepared for release, but the release decisions are yours.** A citation file, a data statement and a release checklist are in place. A new privacy gate checks every tracked file and every path in git history on each push. It finds no raw data, real-data ledgers, personal details or credentials. The license, author names, ethics determination, public visibility and archive DOI remain owner decisions. Nothing has been made public.
+
+[Release checklist](docs/release_checklist.md) · [Data statement](docs/data_statement.md) · [Citation](CITATION.cff) · [Privacy gate](scripts/check_release.py)
+
 ## [Step 25 · Draft manuscript](manuscript/manuscript.md)
 
 **A methods and feasibility paper reports the results as inconclusive.** It covers the real-data comparison, the locked simulation studies, the frozen model and the event count an external test needs. All 18 references were checked against PubMed, Crossref or the publisher. The claims check ties the manuscript's numbers to their sources. Author details, the ethics determination, funding and a baseline table remain to be added before submission.
@@ -186,6 +192,7 @@ Use `make reproduce WORKERS=2` for lighter CPU use. The parallel option schedule
 | `make step21 WORKERS=5` and `make step21-verify WORKERS=5` | Run or replay the centered-expression and shift study on fictional profiles, after the Step 20 inputs are in place. `make step21-report` rebuilds the tables and figure from saved counts. |
 | `make step23` and `make step23-verify` | Freeze the full-review model from source data and simulate external-test precision, or reproduce both byte for byte. |
 | `make claims` | Check headline numbers in this README, the study summary, the status page and the draft manuscript against their source tables. Claims that need local real-data ledgers are skipped when those are absent. |
+| `make release-check` | Check every tracked file and every path in git history for private data, personal details and credentials. Add `--release` to the script to fail on open owner decisions as well. |
 | `make lab-portable` and `make lab-portable-verify` | Rebuild the single HTML explorer from verified Step 15 outputs and the Step 17 recount, or verify it byte for byte. See the [browser checks](web/README.md#simulation-explorer). |
 | `make primary` | Generate paired random and coverage orders, fits, predictions and checkpoint logs. |
 | `make adaptive` | Repeat the reference policies alongside eight alternatives using identical starts. |
@@ -210,4 +217,4 @@ Use `make setup` after a dependency change. If a source hash fails, compare the 
 
 ### Local-use boundaries
 
-Keep `data/raw/` and `runs/` private. The run ledgers include row indices, acquisition orders and individual predictions. They are excluded from version control, together with the local environment and generated demo input. The public-facing folder needs only the files described in [web/README.md](web/README.md). Review [GEO use guidance](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html), [MSigDB terms](https://gsea-msigdb.org/gsea/msigdb_license_terms.jsp) and [Waterloo research ethics guidance](https://uwaterloo.ca/research-ethics/research-human-participants/does-my-data-collection-activity-require-ethics-review) before institutional reuse, sharing or publication. This educational run did not obtain an ethics determination, publish a site or submit a manuscript.
+Keep `data/raw/` and the real-data run ledgers private. Those ledgers include row indices, acquisition orders and individual predictions. They are excluded from version control, together with the local environment and generated demo input. The only tracked files under `runs/` are synthetic records the offline audits read, and `make release-check` enforces that allowlist on every push. See the [data statement](docs/data_statement.md) and [release checklist](docs/release_checklist.md). The public-facing folder needs only the files described in [web/README.md](web/README.md). Review [GEO use guidance](https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html), [MSigDB terms](https://gsea-msigdb.org/gsea/msigdb_license_terms.jsp) and [Waterloo research ethics guidance](https://uwaterloo.ca/research-ethics/research-human-participants/does-my-data-collection-activity-require-ethics-review) before institutional reuse, sharing or publication. This educational run did not obtain an ethics determination, publish a site or submit a manuscript.
