@@ -1,0 +1,13 @@
+{
+  "id": "pair-sign-1",
+  "seed": 850763,
+  "policies": ["random", "coverage", "diversity", "order", "proposed", "sign_only", "no_censor", "no_entropy", "uniform", "entropy_mix", "logdet", "logdet_mix"],
+  "settings": ["heavy", "null", "linear", "strong", "selective", "rare", "crossing", "enriched", "shift"],
+  "training_n": 42,
+  "repetitions": 400,
+  "test_n": 2000,
+  "checkpoints": [40, 60, 80],
+  "primary": ["heavy", "proposed", "coverage", 60],
+  "loss": 0.02,
+  "external_scoring": false
+}

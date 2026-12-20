@@ -1,0 +1,93 @@
+{
+  "direct_matches": {},
+  "external_scoring": false,
+  "flagged": [
+    "SRP033248",
+    "SRP071758",
+    "SRP071760",
+    "SRP078156",
+    "SRP078505",
+    "SRP123604",
+    "SRP144003",
+    "SRP186685"
+  ],
+  "mapped": 533,
+  "patient_overlap": "unresolved",
+  "prefixes": {
+    "DRP": 2,
+    "ERP": 46,
+    "SRP": 488
+  },
+  "project_records": {
+    "PRJNA1307543": {
+      "geo": "GSE305747",
+      "project": "PRJNA1307543",
+      "sha256": "ad4cf01008f383b758dd8fcf0de230903a100b48ce8803a0058a9d3bff9550c7",
+      "study": "SRP610919"
+    },
+    "PRJNA136631": {
+      "geo": "GSE26549",
+      "project": "PRJNA136631",
+      "sha256": "b6378bf66f86d1a2372b7a84ab1960cd950837e5658a809344364eb6ef904ade",
+      "study": null
+    },
+    "SRP033248": {
+      "geo": "GSE52633",
+      "project": "PRJNA229505",
+      "sha256": "91f1f82f2be5dbe481d7776e622f9f0c0b3790551f70f4693f9388785f2f0af7",
+      "study": "SRP033248"
+    },
+    "SRP071758": {
+      "geo": "GSE79209",
+      "project": "PRJNA315161",
+      "sha256": "9af949d6beace893540457c3b5f4c379f726ef4cf9f3268cd98e2b78ed3d1b79",
+      "study": "SRP071758"
+    },
+    "SRP071760": {
+      "geo": "GSE79210",
+      "project": "PRJNA315160",
+      "sha256": "bf16ca75290be548897feef6180c11a0e8bb5dca656ba4a19f1d85cf6428bd89",
+      "study": "SRP071760"
+    },
+    "SRP078156": {
+      "geo": null,
+      "project": "PRJNA327548",
+      "sha256": "ce2250d6959dd302eb247933f9522c4fde97529d6730e37604e3d0843e1fa453",
+      "study": "SRP078156"
+    },
+    "SRP078505": {
+      "geo": "GSE84323",
+      "project": "PRJNA329106",
+      "sha256": "b3d6ddb8da7d7fe9a88ef9357291d2e77e3c8c15c3ebeacdc68184c38dda0560",
+      "study": "SRP078505"
+    },
+    "SRP123604": {
+      "geo": "GSE106500",
+      "project": "PRJNA417076",
+      "sha256": "30b324bcd46a1d8caf285b5a2720ca6b1479e3c4072ddff86af9939c4ae13815",
+      "study": "SRP123604"
+    },
+    "SRP144003": {
+      "geo": "GSE113839",
+      "project": "PRJNA454219",
+      "sha256": "02005cc41c896d50bee39ec2a4c03c22817425f14a7e21d573e825c024057d5c",
+      "study": "SRP144003"
+    },
+    "SRP186685": {
+      "geo": "GSE126975",
+      "project": "PRJNA523940",
+      "sha256": "a3d15911a290cfb8df1c1bbbf098d89c41d54e610d19dfdd8c436311c366a160",
+      "study": "SRP186685"
+    }
+  },
+  "source_revision": "ec8cbf9cb69bc65418c0377cbec154a530eeddab",
+  "source_sha256": "8ef09c3942720ed58074676e98853f277e9ed11491bf12f98f3063ae2594916a",
+  "studies": 536,
+  "transfer_ready": false,
+  "unique_projects": 533,
+  "unresolved": [
+    "ERP023082",
+    "SRP014320",
+    "SRP077921"
+  ]
+}

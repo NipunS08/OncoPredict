@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 558" role="img" aria-labelledby="title desc">
+<title id="title">How well did the bootstrap capture variability?</title>
+<desc id="desc">Left, reference inclusion with exact 95% binomial limits. Right, standard deviations over fresh samples versus mean bootstrap standard deviations. All values appear in the adjacent tables.</desc>
+<rect width="1040" height="558" fill="#fbfcfa"/>
+<g font-family="system-ui, sans-serif">
+<text x="24.00" y="34" text-anchor="start" fill="#203537" font-size="22" font-weight="700">What did the bootstrap capture?</text>
+<text x="24.00" y="59" text-anchor="start" fill="#203537" font-size="14" font-weight="400">Simulated cohorts of 62 people   /   160 experiments per setting   /   1,000 resamples per experiment</text>
+<text x="215.00" y="95" text-anchor="start" fill="#203537" font-size="16" font-weight="650">Intervals containing the target</text>
+<text x="662.00" y="95" text-anchor="start" fill="#203537" font-size="16" font-weight="650">Spread of paired differences</text>
+<path d="M215.00 133.00 L215.00 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="215.00" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">90.0%</text>
+<path d="M662.00 133.00 L662.00 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="662.00" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">0.000</text>
+<path d="M357.00 133.00 L357.00 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="357.00" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">95.0%</text>
+<path d="M800.50 133.00 L800.50 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="800.50" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">0.020</text>
+<path d="M499.00 133.00 L499.00 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="499.00" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">100.0%</text>
+<path d="M939.00 133.00 L939.00 454.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="939.00" y="124" text-anchor="middle" fill="#203537" font-size="12" font-weight="400">0.040</text>
+<path d="M357.00 133.00 L357.00 454.00" stroke="#b76528" stroke-width="2"/>
+<text x="24.00" y="158" text-anchor="start" fill="#203537" font-size="14" font-weight="600">No signal</text>
+<text x="166.00" y="158" text-anchor="start" fill="#203537" font-size="14" font-weight="600">G</text>
+<path d="M434.27 153.00 L499.00 153.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 148.00 L434.27 158.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 148.00 L499.00 158.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="153" r="5" fill="#114e49"/>
+<text x="521.00" y="158" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 148.00 L787.09 148.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 158.00 L830.92 158.00" stroke="#675591" stroke-width="7"/>
+<text x="166.00" y="198" text-anchor="start" fill="#203537" font-size="14" font-weight="600">D</text>
+<path d="M434.27 193.00 L499.00 193.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 188.00 L434.27 198.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 188.00 L499.00 198.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="193" r="5" fill="#114e49"/>
+<text x="521.00" y="198" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 188.00 L841.45 188.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 198.00 L901.19 198.00" stroke="#675591" stroke-width="7"/>
+<text x="24.00" y="238" text-anchor="start" fill="#203537" font-size="14" font-weight="600">Independent</text>
+<path d="M24.00 213.00 L1016.00 213.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="166.00" y="238" text-anchor="start" fill="#203537" font-size="14" font-weight="600">G</text>
+<path d="M434.27 233.00 L499.00 233.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 228.00 L434.27 238.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 228.00 L499.00 238.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="233" r="5" fill="#114e49"/>
+<text x="521.00" y="238" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 228.00 L763.30 228.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 238.00 L816.53 238.00" stroke="#675591" stroke-width="7"/>
+<text x="166.00" y="278" text-anchor="start" fill="#203537" font-size="14" font-weight="600">D</text>
+<path d="M434.27 273.00 L499.00 273.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 268.00 L434.27 278.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 268.00 L499.00 278.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="273" r="5" fill="#114e49"/>
+<text x="521.00" y="278" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 268.00 L774.67 268.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 278.00 L906.49 278.00" stroke="#675591" stroke-width="7"/>
+<text x="24.00" y="318" text-anchor="start" fill="#203537" font-size="14" font-weight="600">Selective</text>
+<path d="M24.00 293.00 L1016.00 293.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="166.00" y="318" text-anchor="start" fill="#203537" font-size="14" font-weight="600">G</text>
+<path d="M434.27 313.00 L499.00 313.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 308.00 L434.27 318.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 308.00 L499.00 318.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="313" r="5" fill="#114e49"/>
+<text x="521.00" y="318" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 308.00 L781.74 308.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 318.00 L827.03 318.00" stroke="#675591" stroke-width="7"/>
+<text x="166.00" y="358" text-anchor="start" fill="#203537" font-size="14" font-weight="600">D</text>
+<path d="M434.27 353.00 L499.00 353.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 348.00 L434.27 358.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 348.00 L499.00 358.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="353" r="5" fill="#114e49"/>
+<text x="521.00" y="358" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 348.00 L832.27 348.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 358.00 L915.30 358.00" stroke="#675591" stroke-width="7"/>
+<text x="24.00" y="398" text-anchor="start" fill="#203537" font-size="14" font-weight="600">Enriched + ties</text>
+<path d="M24.00 373.00 L1016.00 373.00" stroke="#d7e0df" stroke-width="1"/>
+<text x="166.00" y="398" text-anchor="start" fill="#203537" font-size="14" font-weight="600">G</text>
+<path d="M434.27 393.00 L499.00 393.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 388.00 L434.27 398.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 388.00 L499.00 398.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="393" r="5" fill="#114e49"/>
+<text x="521.00" y="398" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 388.00 L751.17 388.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 398.00 L810.31 398.00" stroke="#675591" stroke-width="7"/>
+<text x="166.00" y="438" text-anchor="start" fill="#203537" font-size="14" font-weight="600">D</text>
+<path d="M434.27 433.00 L499.00 433.00" stroke="#117166" stroke-width="3"/>
+<path d="M434.27 428.00 L434.27 438.00" stroke="#117166" stroke-width="2"/>
+<path d="M499.00 428.00 L499.00 438.00" stroke="#117166" stroke-width="2"/>
+<circle cx="499.00" cy="433" r="5" fill="#114e49"/>
+<text x="521.00" y="438" text-anchor="start" fill="#203537" font-size="14" font-weight="600">100.0%</text>
+<path d="M662.00 428.00 L759.83 428.00" stroke="#117166" stroke-width="7"/>
+<path d="M662.00 438.00 L862.92 438.00" stroke="#675591" stroke-width="7"/>
+<path d="M24.00 480.00 L42.00 480.00" stroke="#b76528" stroke-width="2"/>
+<text x="50.00" y="485" text-anchor="start" fill="#203537" font-size="14" font-weight="400">Nominal 95%</text>
+<text x="200.00" y="485" text-anchor="start" fill="#203537" font-size="13" font-weight="400">Whiskers show 95% Monte Carlo limits</text>
+<path d="M656.00 480.00 L673.00 480.00" stroke="#117166" stroke-width="7"/>
+<text x="680.00" y="485" text-anchor="start" fill="#203537" font-size="13" font-weight="400">Fresh cohorts</text>
+<path d="M818.00 480.00 L835.00 480.00" stroke="#675591" stroke-width="7"/>
+<text x="843.00" y="485" text-anchor="start" fill="#203537" font-size="13" font-weight="400">Mean bootstrap</text>
+<text x="24.00" y="515" text-anchor="start" fill="#203537" font-size="14" font-weight="400">G  ·  Coverage minus random review across the 40%, 60% and 80% budgets</text>
+<text x="24.00" y="538" text-anchor="start" fill="#203537" font-size="14" font-weight="400">D  ·  Coverage at 60% minus full review</text>
+</g></svg>

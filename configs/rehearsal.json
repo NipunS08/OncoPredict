@@ -1,0 +1,23 @@
+{
+  "version": "synthetic-independent-review-v1",
+  "synthetic_only": true,
+  "source_n": 62,
+  "target_n": 120,
+  "seed": 50617,
+  "sources": ["heavy", "null"],
+  "cases": [
+    ["heavy", "heavy"],
+    ["heavy", "selective"],
+    ["heavy", "crossing"],
+    ["null", "null"]
+  ],
+  "primary": ["coverage_60", "full"],
+  "bootstrap_draws": 2000,
+  "calibration": {
+    "target_sizes": [60, 120, 240],
+    "repetitions": 200,
+    "bootstrap_draws": 500,
+    "reference_batches": 200,
+    "reference_n": 2000
+  }
+}

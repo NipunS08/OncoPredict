@@ -1,0 +1,102 @@
+{
+  "additional_links": {
+    "SRP014320": "PRJNA30709",
+    "SRP077921": "PRJNA327834"
+  },
+  "checkpoint": "1.1.1",
+  "common_symbols_only": {
+    "assayed": 11879,
+    "axes_pass": 145,
+    "fraction": 0.503875413,
+    "matched": 7021,
+    "missing_energy_quantiles": {
+      "max": 0.945857892,
+      "median": 0.697952384,
+      "min": 0.15107547,
+      "q25": 0.504210659,
+      "q75": 0.801293185
+    }
+  },
+  "design_hashes": {
+    "configs/cohort_roles.tsv": "85983a3b539239463738b8adf1f786e14b1ca0776dcc62745a0708f58989ddd3",
+    "configs/protocol.json": "a623d8ca2c7a5a626b39d3fe6ba538dfbfea21dfb6a7d1e6e7dde853777cce9e",
+    "configs/step20.json": "8c0d35367d1636fc798e251141d82654962f96d6647e64b6808c16eb20bce25d",
+    "configs/step20_rehearsal.json": "baf16fbe0a16219d649ddb6b4db73cd6791193f9ab8098fa56bc08786c46b909",
+    "configs/step20_sources.json": "f969623a9f419c5e38b91e7b34aac6c0bbd533f07c0b2c5090f45983b50d1604",
+    "docs/step20_protocol.md": "2d6a43857e5b07b83a226a825e36a3007930adcb77f6baf32e065ba8c72a20ba",
+    "docs/step20_rehearsal.md": "45f473489548d82d081ae94c8ed7d2589394d5daee6548d0ef2d253066c6bc5a"
+  },
+  "direct_error_below_1e_8": true,
+  "direct_matches": [],
+  "donor_independence": "unknown",
+  "example": {
+    "axis_rmse": {
+      "RAV1076": 0.007788429,
+      "RAV1139": 0.012976706,
+      "RAV1467": 0.016812417,
+      "RAV1497": 0.004385238,
+      "RAV1614": 0.011726325,
+      "RAV1694": 0.009248696,
+      "RAV1994": 0.049292275,
+      "RAV2538": 0.013225643,
+      "RAV294": 0.021467975,
+      "RAV3071": 0.023469186,
+      "RAV312": 0.011649655,
+      "RAV338": 0.004522266,
+      "RAV438": 0.005473104,
+      "RAV468": 0.021458535,
+      "RAV501": 0.016430574,
+      "RAV695": 0.026146649,
+      "RAV725": 0.004239725,
+      "RAV884": 0.004026018,
+      "RAV941": 0.042402856,
+      "RAV953": 0.011323051
+    },
+    "max_masked_rmse": 0.049292275,
+    "median_masked_rmse": 0.012351515,
+    "original_genes": 7030,
+    "source_masked_genes": 6686,
+    "upstream_alternate": -30.822,
+    "upstream_default": -0.7251
+  },
+  "example_columns_matched": 20,
+  "external_scoring": false,
+  "gates": {
+    "axis_coverage": false,
+    "gene_coverage": false
+  },
+  "held_out_invariance": true,
+  "inputs": {
+    "GSE33480.txt": "1e8cd4d0b61d911b45faeeebc7bed5344f8c40bf248b1285ab7a236a8fa9b7c3",
+    "GSE84023.txt": "5f729401f5824d3cc8cc7c041f2765c46bf02cf113ce1c34a79e2ce7011a2bd5",
+    "encode_prjna.json": "082d8c99d625f33b3363d435a3dffbe10bb8f3145147aab2550eafc1abab51c1",
+    "miniRAVmodel.RData": "ab6bf4877f6e4b23fd01443ceebf6a11a79513cf56856a92f5bd9a1534be2313",
+    "miniTCGA.rda": "7e3527fa0150d6078452f9a7df2fd41d9651824aa7ad29e9ff9b3a4fc3f5165b",
+    "mtab4801.json": "eea248682d727026161b75034c5ffe8a56bf909d1284ac84acb6ff8c1a512423",
+    "refinebioRseq_RAVmodel_C2_20220115.rds": "f48e7f965131dcd523df623d82d4cc53acadfa33d1e426e9d09814fad66395bf",
+    "srp014320_alllinks.json": "9b18157ebcb0b0708ade0fafc6adefb0b573bd7b867da16758821d9f96cde594",
+    "srp014320_uids.json": "63f9c90670c4b8a8b38788624e2f385fc5adac4bad8a47e9509153320d88a50e"
+  },
+  "mapped": 535,
+  "model_axes": 4764,
+  "model_genes": 13934,
+  "patient_models_fitted": 0,
+  "patient_scoring": false,
+  "source": {
+    "assayed": 19036,
+    "axes_pass": 861,
+    "fraction": 0.694918903,
+    "matched": 9683,
+    "missing_energy_quantiles": {
+      "max": 0.76334814,
+      "median": 0.448152339,
+      "min": 0.083187647,
+      "q25": 0.328556305,
+      "q75": 0.559538055
+    }
+  },
+  "training_ids_matched": 536,
+  "unresolved": [
+    "ERP023082"
+  ]
+}

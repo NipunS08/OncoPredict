@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1170 686" role="img" aria-labelledby="t d">
+<title id="t">Which features help when only a few outcomes are known?</title>
+<desc id="d">Mean concordance in the nonlinear simulation as follow-up grows from 4 to 62 records. PCA has the highest mean at full review. The bottom row counts how many training sets supported fitting at each budget.</desc>
+<rect width="1170" height="686" fill="white"/>
+<g font-family="system-ui, sans-serif" fill="#152f44">
+<text x="36" y="44" font-weight="700" font-size="27">Which features help when follow-up records are scarce?</text>
+<text x="36" y="78" font-size="18">Nonlinear simulation   ·   100 fresh cohorts   ·   All five methods use zero source outcome labels</text>
+<text x="36" y="128" font-size="16" font-weight="600">Mean held-out concordance</text>
+<text x="919" y="128" font-size="16" font-weight="600">At 62 reviews</text>
+<line x1="98" y1="464.0" x2="858" y2="464.0" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="469.0" font-size="15">0.500</text>
+<line x1="98" y1="413.99999999999994" x2="858" y2="413.99999999999994" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="418.99999999999994" font-size="15">0.525</text>
+<line x1="98" y1="363.9999999999999" x2="858" y2="363.9999999999999" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="368.9999999999999" font-size="15">0.550</text>
+<line x1="98" y1="314.0000000000001" x2="858" y2="314.0000000000001" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="319.0000000000001" font-size="15">0.575</text>
+<line x1="98" y1="264.00000000000006" x2="858" y2="264.00000000000006" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="269.00000000000006" font-size="15">0.600</text>
+<line x1="98" y1="214.0" x2="858" y2="214.0" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="219.0" font-size="15">0.625</text>
+<line x1="98" y1="163.99999999999994" x2="858" y2="163.99999999999994" stroke="#cbd7e1"/>
+<text x="81" text-anchor="end" y="168.99999999999994" font-size="15">0.650</text>
+<polyline points="98.00,456.61 137.30,418.75 215.90,329.78 373.10,278.43 543.40,233.06 700.60,210.61 857.80,196.87" stroke="#1461a0" stroke-width="3.5" fill="none"/>
+<path d="M914 175 h37" stroke="#1461a0" stroke-width="4"/>
+<text x="963" y="180" font-size="16" font-weight="550">PCA</text>
+<text x="962" y="203" font-size="17" font-weight="700" fill="#1461a0">0.6336</text>
+<circle cx="98.00" cy="456.61" r="4" fill="#1461a0"/>
+<circle cx="137.30" cy="418.75" r="4" fill="#1461a0"/>
+<circle cx="215.90" cy="329.78" r="4" fill="#1461a0"/>
+<circle cx="373.10" cy="278.43" r="4" fill="#1461a0"/>
+<circle cx="543.40" cy="233.06" r="4" fill="#1461a0"/>
+<circle cx="700.60" cy="210.61" r="4" fill="#1461a0"/>
+<circle cx="857.80" cy="196.87" r="4" fill="#1461a0"/>
+<polyline points="98.00,456.27 137.30,430.61 215.90,357.33 373.10,313.08 543.40,277.50 700.60,256.91 857.80,242.29" stroke="#007663" stroke-width="3.5" fill="none"/>
+<path d="M914 239 h37" stroke="#007663" stroke-width="4"/>
+<text x="963" y="244" font-size="16" font-weight="550">Masked autoencoder</text>
+<text x="962" y="267" font-size="17" font-weight="700" fill="#007663">0.6109</text>
+<circle cx="98.00" cy="456.27" r="4" fill="#007663"/>
+<circle cx="137.30" cy="430.61" r="4" fill="#007663"/>
+<circle cx="215.90" cy="357.33" r="4" fill="#007663"/>
+<circle cx="373.10" cy="313.08" r="4" fill="#007663"/>
+<circle cx="543.40" cy="277.50" r="4" fill="#007663"/>
+<circle cx="700.60" cy="256.91" r="4" fill="#007663"/>
+<circle cx="857.80" cy="242.29" r="4" fill="#007663"/>
+<polyline points="98.00,457.45 137.30,423.04 215.90,345.50 373.10,310.59 543.40,281.19 700.60,258.76 857.80,244.42" stroke="#994d08" stroke-width="3.5" fill="none" stroke-dasharray="8 5"/>
+<path d="M914 303 h37" stroke="#994d08" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="963" y="308" font-size="16" font-weight="550">Raw features</text>
+<text x="962" y="331" font-size="17" font-weight="700" fill="#994d08">0.6098</text>
+<circle cx="98.00" cy="457.45" r="4" fill="#994d08"/>
+<circle cx="137.30" cy="423.04" r="4" fill="#994d08"/>
+<circle cx="215.90" cy="345.50" r="4" fill="#994d08"/>
+<circle cx="373.10" cy="310.59" r="4" fill="#994d08"/>
+<circle cx="543.40" cy="281.19" r="4" fill="#994d08"/>
+<circle cx="700.60" cy="258.76" r="4" fill="#994d08"/>
+<circle cx="857.80" cy="244.42" r="4" fill="#994d08"/>
+<polyline points="98.00,456.22 137.30,432.34 215.90,394.19 373.10,351.42 543.40,323.85 700.60,303.44 857.80,290.00" stroke="#884b93" stroke-width="3.5" fill="none" stroke-dasharray="3 5"/>
+<path d="M914 367 h37" stroke="#884b93" stroke-width="4" stroke-dasharray="3 5"/>
+<text x="963" y="372" font-size="16" font-weight="550">From scratch</text>
+<text x="962" y="395" font-size="17" font-weight="700" fill="#884b93">0.5870</text>
+<circle cx="98.00" cy="456.22" r="4" fill="#884b93"/>
+<circle cx="137.30" cy="432.34" r="4" fill="#884b93"/>
+<circle cx="215.90" cy="394.19" r="4" fill="#884b93"/>
+<circle cx="373.10" cy="351.42" r="4" fill="#884b93"/>
+<circle cx="543.40" cy="323.85" r="4" fill="#884b93"/>
+<circle cx="700.60" cy="303.44" r="4" fill="#884b93"/>
+<circle cx="857.80" cy="290.00" r="4" fill="#884b93"/>
+<polyline points="98.00,459.47 137.30,456.06 215.90,428.20 373.10,411.59 543.40,391.42 700.60,378.50 857.80,372.76" stroke="#475a73" stroke-width="3.5" fill="none" stroke-dasharray="13 5 3 5"/>
+<path d="M914 431 h37" stroke="#475a73" stroke-width="4" stroke-dasharray="13 5 3 5"/>
+<text x="963" y="436" font-size="16" font-weight="550">Untrained encoder</text>
+<text x="962" y="459" font-size="17" font-weight="700" fill="#475a73">0.5456</text>
+<circle cx="98.00" cy="459.47" r="4" fill="#475a73"/>
+<circle cx="137.30" cy="456.06" r="4" fill="#475a73"/>
+<circle cx="215.90" cy="428.20" r="4" fill="#475a73"/>
+<circle cx="373.10" cy="411.59" r="4" fill="#475a73"/>
+<circle cx="543.40" cy="391.42" r="4" fill="#475a73"/>
+<circle cx="700.60" cy="378.50" r="4" fill="#475a73"/>
+<circle cx="857.80" cy="372.76" r="4" fill="#475a73"/>
+<text x="478" y="532" font-weight="600" font-size="17" text-anchor="middle">Target records reviewed</text>
+<rect x="61" y="552" width="823" height="46" rx="6" fill="#e9f2f4"/>
+<text x="916" y="571" font-weight="600" font-size="16">Fits supported</text>
+<text x="916" y="592" font-size="15">out of 100 cohorts</text>
+<text x="98.00" y="495" font-size="16" text-anchor="middle">4</text>
+<text x="98.00" y="581" font-size="16" font-weight="650" text-anchor="middle">10</text>
+<text x="137.30" y="495" font-size="16" text-anchor="middle">7</text>
+<text x="137.30" y="581" font-size="16" font-weight="650" text-anchor="middle">41</text>
+<text x="215.90" y="495" font-size="16" text-anchor="middle">13</text>
+<text x="215.90" y="581" font-size="16" font-weight="650" text-anchor="middle">89</text>
+<text x="373.10" y="495" font-size="16" text-anchor="middle">25</text>
+<text x="373.10" y="581" font-size="16" font-weight="650" text-anchor="middle">99</text>
+<text x="543.40" y="495" font-size="16" text-anchor="middle">38</text>
+<text x="543.40" y="581" font-size="16" font-weight="650" text-anchor="middle">100</text>
+<text x="700.60" y="495" font-size="16" text-anchor="middle">50</text>
+<text x="700.60" y="581" font-size="16" font-weight="650" text-anchor="middle">100</text>
+<text x="857.80" y="495" font-size="16" text-anchor="middle">62</text>
+<text x="857.80" y="581" font-size="16" font-weight="650" text-anchor="middle">100</text>
+<text x="36" y="636" font-size="16">A fit requires at least three observed events and one comparable pair. Unsupported fits contribute 0.5.</text>
+<text x="36" y="662" font-size="16">Higher is better. The lines connect measured budgets. Paired differences and intervals are in the report.</text>
+</g></svg>

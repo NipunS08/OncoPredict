@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="674" viewBox="0 0 1210 674" role="img" aria-labelledby="title desc">
+<title id="title">How often was early stopping feasible?</title><desc id="desc">At four reviews no split worked. At 38 reviews, 4,093 of 4,800 subsets allowed validation. The right panel shows mean score differences against Cox at seven budgets.</desc>
+<rect width="1210" height="674" fill="white"/>
+<g font-family="system-ui, Helvetica, sans-serif">
+<text x="32.00" y="36.00" fill="#007568" font-size="14" font-weight="700" text-anchor="start">ONCOPREDICT    /    STEP 19     •     SIMULATION STUDY</text>
+<text x="32.00" y="80.00" fill="#132f43" font-size="30" font-weight="700" text-anchor="start">How often was early stopping feasible?</text>
+<text x="32.00" y="113.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">Each budget contains 4,800 matched subsets from 400 simulated draws. Shorter follow-up can leave few usable outcomes.</text>
+<text x="32.00" y="167.00" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">Training and validation support</text>
+<text x="650.00" y="167.00" fill="#132f43" font-size="20" font-weight="700" text-anchor="start">Change from Cox in concordance × 1,000</text>
+<rect x="32.00" y="194.00" width="14.00" height="14.00" fill="#c4d3dc"/>
+<text x="53.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Constant</text>
+<rect x="171.00" y="194.00" width="14.00" height="14.00" fill="#e5a15e"/>
+<text x="192.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Full 48 steps</text>
+<rect x="339.00" y="194.00" width="14.00" height="14.00" fill="#007568"/>
+<text x="360.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Usable split</text>
+<circle cx="656.00" cy="201.00" r="5" fill="#a7471d"/>
+<text x="669.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Original</text>
+<circle cx="789.00" cy="201.00" r="5" fill="#325f95"/>
+<text x="802.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Stronger penalty</text>
+<circle cx="992.00" cy="201.00" r="5" fill="#007568"/>
+<text x="1005.00" y="207.00" fill="#132f43" font-size="15" font-weight="400" text-anchor="start">Hybrid</text>
+<text x="32.00" y="250.00" fill="#476175" font-size="14" font-weight="650" text-anchor="start">Reviews</text>
+<text x="505.00" y="250.00" fill="#476175" font-size="14" font-weight="650" text-anchor="start">Usable</text>
+<text x="668.00" y="250.00" fill="#476175" font-size="14" font-weight="550" text-anchor="middle">−8</text>
+<path d="M668.00 264.00L668.00 575.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="776.00" y="250.00" fill="#476175" font-size="14" font-weight="550" text-anchor="middle">−6</text>
+<path d="M776.00 264.00L776.00 575.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="884.00" y="250.00" fill="#476175" font-size="14" font-weight="550" text-anchor="middle">−4</text>
+<path d="M884.00 264.00L884.00 575.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="992.00" y="250.00" fill="#476175" font-size="14" font-weight="550" text-anchor="middle">−2</text>
+<path d="M992.00 264.00L992.00 575.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="1100.00" y="250.00" fill="#476175" font-size="14" font-weight="550" text-anchor="middle">0</text>
+<path d="M1100.00 264.00L1100.00 575.00" stroke="#476175" stroke-width="1.7"/>
+<text x="64.00" y="292.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">4</text>
+<rect x="117.00" y="276.00" width="344.50" height="20.00" fill="#c4d3dc"/>
+<rect x="461.50" y="276.00" width="21.50" height="20.00" fill="#e5a15e"/>
+<rect x="483.00" y="276.00" width="0.00" height="20.00" fill="#007568"/>
+<text x="505.00" y="292.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">0.0%</text>
+<path d="M658.00 286.00L1100.00 286.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="1077.28" cy="277.00" r="4.5" fill="#a7471d"/>
+<circle cx="1087.09" cy="286.00" r="4.5" fill="#325f95"/>
+<circle cx="1088.33" cy="295.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="336.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">7</text>
+<rect x="117.00" y="320.00" width="276.94" height="20.00" fill="#c4d3dc"/>
+<rect x="393.94" y="320.00" width="76.71" height="20.00" fill="#e5a15e"/>
+<rect x="470.65" y="320.00" width="12.35" height="20.00" fill="#007568"/>
+<text x="505.00" y="336.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">3.4%</text>
+<path d="M658.00 330.00L1100.00 330.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="1038.68" cy="321.00" r="4.5" fill="#a7471d"/>
+<circle cx="1070.61" cy="330.00" r="4.5" fill="#325f95"/>
+<circle cx="1082.02" cy="339.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="380.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">13</text>
+<rect x="117.00" y="364.00" width="149.91" height="20.00" fill="#c4d3dc"/>
+<rect x="266.91" y="364.00" width="126.12" height="20.00" fill="#e5a15e"/>
+<rect x="393.03" y="364.00" width="89.97" height="20.00" fill="#007568"/>
+<text x="505.00" y="380.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">24.6%</text>
+<path d="M658.00 374.00L1100.00 374.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="897.58" cy="365.00" r="4.5" fill="#a7471d"/>
+<circle cx="999.46" cy="374.00" r="4.5" fill="#325f95"/>
+<circle cx="1056.83" cy="383.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="424.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">25</text>
+<rect x="117.00" y="408.00" width="34.08" height="20.00" fill="#c4d3dc"/>
+<rect x="151.08" y="408.00" width="96.08" height="20.00" fill="#e5a15e"/>
+<rect x="247.16" y="408.00" width="235.84" height="20.00" fill="#007568"/>
+<text x="505.00" y="424.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">64.4%</text>
+<path d="M658.00 418.00L1100.00 418.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="793.13" cy="409.00" r="4.5" fill="#a7471d"/>
+<circle cx="960.27" cy="418.00" r="4.5" fill="#325f95"/>
+<circle cx="1064.40" cy="427.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="468.00" fill="#132f43" font-size="17" font-weight="700" text-anchor="middle">38</text>
+<rect x="117.00" y="452.00" width="6.10" height="20.00" fill="#c4d3dc"/>
+<rect x="123.10" y="452.00" width="47.81" height="20.00" fill="#e5a15e"/>
+<rect x="170.91" y="452.00" width="312.09" height="20.00" fill="#007568"/>
+<text x="505.00" y="468.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">85.3%</text>
+<path d="M658.00 462.00L1100.00 462.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="745.00" cy="453.00" r="4.5" fill="#a7471d"/>
+<circle cx="967.57" cy="462.00" r="4.5" fill="#325f95"/>
+<circle cx="1071.30" cy="471.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="512.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">50</text>
+<rect x="117.00" y="496.00" width="1.07" height="20.00" fill="#c4d3dc"/>
+<rect x="118.07" y="496.00" width="23.26" height="20.00" fill="#e5a15e"/>
+<rect x="141.32" y="496.00" width="341.68" height="20.00" fill="#007568"/>
+<text x="505.00" y="512.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">93.4%</text>
+<path d="M658.00 506.00L1100.00 506.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="719.44" cy="497.00" r="4.5" fill="#a7471d"/>
+<circle cx="979.00" cy="506.00" r="4.5" fill="#325f95"/>
+<circle cx="1082.85" cy="515.00" r="4.5" fill="#007568"/>
+<text x="64.00" y="556.00" fill="#132f43" font-size="17" font-weight="450" text-anchor="middle">62</text>
+<rect x="117.00" y="540.00" width="0.00" height="20.00" fill="#c4d3dc"/>
+<rect x="117.00" y="540.00" width="10.98" height="20.00" fill="#e5a15e"/>
+<rect x="127.98" y="540.00" width="355.02" height="20.00" fill="#007568"/>
+<text x="505.00" y="556.00" fill="#132f43" font-size="16" font-weight="600" text-anchor="start">97.0%</text>
+<path d="M658.00 550.00L1100.00 550.00" stroke="#d5e1e6" stroke-width="1"/>
+<circle cx="762.39" cy="541.00" r="4.5" fill="#a7471d"/>
+<circle cx="1023.19" cy="550.00" r="4.5" fill="#325f95"/>
+<circle cx="1093.13" cy="559.00" r="4.5" fill="#007568"/>
+<text x="32.00" y="609.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">Constant means too few events for any fit. Full 48 steps means the network could train but the internal split was unusable.</text>
+<text x="32.00" y="635.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">A usable split could still select all 48 steps. The right panel shows descriptive means for three models trained on the same records.</text>
+<text x="32.00" y="659.00" fill="#476175" font-size="14" font-weight="550" text-anchor="start">The vertical zero line is the linear Cox reference. The full report gives paired uncertainty for the planned contrasts.</text>
+</g></svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="878" viewBox="0 0 1210 878" role="img" aria-labelledby="title desc">
+<title id="title">Did the neural correction improve on linear Cox?</title><desc id="desc">The hybrid improved on the original network. Its score fell slightly below linear Cox. Intervals use 400 independent simulation draws. The report includes the numeric data.</desc>
+<rect width="1210" height="878" fill="white"/>
+<g font-family="system-ui, Helvetica, sans-serif">
+<text x="32.00" y="36.00" fill="#007568" font-size="14" font-weight="700" text-anchor="start">ONCOPREDICT    /    STEP 19     •     SIMULATION STUDY</text>
+<text x="32.00" y="80.00" fill="#132f43" font-size="30" font-weight="700" text-anchor="start">Did the neural correction improve on linear Cox?</text>
+<text x="32.00" y="113.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">Paired differences in complete-time concordance at 38 reviews unless stated. Each point averages 12 conditions within each draw.</text>
+<text x="32.00" y="152.00" fill="#132f43" font-size="15" font-weight="650" text-anchor="start">Comparison</text>
+<text x="658.00" y="144.00" fill="#132f43" font-size="15" font-weight="650" text-anchor="middle">Change in C × 1,000</text>
+<text x="1044.00" y="152.00" fill="#132f43" font-size="15" font-weight="650" text-anchor="middle">Mean   [simultaneous 95% interval]</text>
+<text x="418.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">−16</text>
+<text x="498.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">−12</text>
+<text x="578.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">−8</text>
+<text x="658.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">−4</text>
+<text x="738.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">0</text>
+<text x="818.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">4</text>
+<text x="898.00" y="168.00" fill="#476175" font-size="14" font-weight="450" text-anchor="middle">8</text>
+<rect x="18.00" y="180.00" width="1174.00" height="33.00" fill="#eaf1f5"/>
+<text x="32.00" y="203.00" fill="#132f43" font-size="16" font-weight="700" text-anchor="start">01    Frozen hybrid against its references</text>
+<path d="M418.00 213.00L418.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M498.00 213.00L498.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M578.00 213.00L578.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M658.00 213.00L658.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M738.00 213.00L738.00 408.00" stroke="#476175" stroke-width="1.7"/>
+<path d="M818.00 213.00L818.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M898.00 213.00L898.00 408.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="32.00" y="239.00" fill="#132f43" font-size="16" font-weight="700" text-anchor="start">Hybrid − linear Cox</text>
+<path d="M718.42 233.00L736.32 233.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M718.42 227.00L718.42 239.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M736.32 227.00L736.32 239.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="727.37" cy="233.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="239.00" fill="#132f43" font-size="16" font-weight="700" text-anchor="middle">−0.00053   [−0.00098, −0.00008]</text>
+<text x="32.00" y="278.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Hybrid − original network</text>
+<path d="M831.28 272.00L886.42 272.00" stroke="#007568" stroke-width="3"/>
+<path d="M831.28 266.00L831.28 278.00" stroke="#007568" stroke-width="2"/>
+<path d="M886.42 266.00L886.42 278.00" stroke="#007568" stroke-width="2"/>
+<circle cx="858.85" cy="272.00" r="5" fill="#007568"/>
+<text x="1044.00" y="278.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00604   [+0.00466, +0.00742]</text>
+<text x="32.00" y="317.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Hybrid − linear ranking</text>
+<path d="M736.83 311.00L763.27 311.00" stroke="#325f95" stroke-width="3"/>
+<path d="M736.83 305.00L736.83 317.00" stroke="#325f95" stroke-width="2"/>
+<path d="M763.27 305.00L763.27 317.00" stroke="#325f95" stroke-width="2"/>
+<circle cx="750.05" cy="311.00" r="5" fill="#325f95"/>
+<text x="1044.00" y="317.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00060   [−0.00006, +0.00126]</text>
+<text x="32.00" y="356.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Hybrid − Cox, average over budgets</text>
+<path d="M721.67 350.00L734.69 350.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M721.67 344.00L721.67 356.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M734.69 344.00L734.69 356.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="728.18" cy="350.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="356.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">−0.00049   [−0.00082, −0.00017]</text>
+<text x="32.00" y="395.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Hybrid at 38 − Cox at 62</text>
+<path d="M457.95 389.00L548.77 389.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M457.95 383.00L457.95 395.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M548.77 383.00L548.77 395.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="503.36" cy="389.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="395.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">−0.01173   [−0.01400, −0.00946]</text>
+<rect x="18.00" y="416.00" width="1174.00" height="33.00" fill="#eaf1f5"/>
+<text x="32.00" y="439.00" fill="#132f43" font-size="16" font-weight="700" text-anchor="start">02    Individual changes to network design</text>
+<path d="M418.00 449.00L418.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M498.00 449.00L498.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M578.00 449.00L578.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M658.00 449.00L658.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M738.00 449.00L738.00 761.00" stroke="#476175" stroke-width="1.7"/>
+<path d="M818.00 449.00L818.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<path d="M898.00 449.00L898.00 761.00" stroke="#d5e1e6" stroke-width="1"/>
+<text x="32.00" y="475.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Stronger penalty − original</text>
+<path d="M802.97 469.00L837.89 469.00" stroke="#007568" stroke-width="3"/>
+<path d="M802.97 463.00L802.97 475.00" stroke="#007568" stroke-width="2"/>
+<path d="M837.89 463.00L837.89 475.00" stroke="#007568" stroke-width="2"/>
+<circle cx="820.43" cy="469.00" r="5" fill="#007568"/>
+<text x="1044.00" y="475.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00412   [+0.00325, +0.00499]</text>
+<text x="32.00" y="514.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Four units − eight, lighter penalty</text>
+<path d="M728.45 508.00L757.67 508.00" stroke="#325f95" stroke-width="3"/>
+<path d="M728.45 502.00L728.45 514.00" stroke="#325f95" stroke-width="2"/>
+<path d="M757.67 502.00L757.67 514.00" stroke="#325f95" stroke-width="2"/>
+<circle cx="743.06" cy="508.00" r="5" fill="#325f95"/>
+<text x="1044.00" y="514.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00025   [−0.00048, +0.00098]</text>
+<text x="32.00" y="553.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Four units − eight, stronger penalty</text>
+<path d="M721.85 547.00L734.34 547.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M721.85 541.00L721.85 553.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M734.34 541.00L734.34 553.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="728.10" cy="547.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="553.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">−0.00050   [−0.00081, −0.00018]</text>
+<text x="32.00" y="592.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Dropout − original</text>
+<path d="M759.80 586.00L779.20 586.00" stroke="#007568" stroke-width="3"/>
+<path d="M759.80 580.00L759.80 592.00" stroke="#007568" stroke-width="2"/>
+<path d="M779.20 580.00L779.20 592.00" stroke="#007568" stroke-width="2"/>
+<circle cx="769.50" cy="586.00" r="5" fill="#007568"/>
+<text x="1044.00" y="592.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00158   [+0.00109, +0.00206]</text>
+<text x="32.00" y="631.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Early stopping − original</text>
+<path d="M629.37 625.00L726.43 625.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M629.37 619.00L629.37 631.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M726.43 619.00L726.43 631.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="677.90" cy="625.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="631.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">−0.00300   [−0.00543, −0.00058]</text>
+<text x="32.00" y="670.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Two layers − one, four units</text>
+<path d="M685.78 664.00L715.95 664.00" stroke="#a7471d" stroke-width="3"/>
+<path d="M685.78 658.00L685.78 670.00" stroke="#a7471d" stroke-width="2"/>
+<path d="M715.95 658.00L715.95 670.00" stroke="#a7471d" stroke-width="2"/>
+<circle cx="700.87" cy="664.00" r="5" fill="#a7471d"/>
+<text x="1044.00" y="670.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">−0.00186   [−0.00261, −0.00110]</text>
+<text x="32.00" y="709.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Hybrid − two layers alone</text>
+<path d="M801.29 703.00L845.62 703.00" stroke="#007568" stroke-width="3"/>
+<path d="M801.29 697.00L801.29 709.00" stroke="#007568" stroke-width="2"/>
+<path d="M845.62 697.00L845.62 709.00" stroke="#007568" stroke-width="2"/>
+<circle cx="823.45" cy="703.00" r="5" fill="#007568"/>
+<text x="1044.00" y="709.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00427   [+0.00316, +0.00538]</text>
+<text x="32.00" y="748.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="start">Three networks − one, strong penalty</text>
+<path d="M737.68 742.00L745.17 742.00" stroke="#325f95" stroke-width="3"/>
+<path d="M737.68 736.00L737.68 748.00" stroke="#325f95" stroke-width="2"/>
+<path d="M745.17 736.00L745.17 748.00" stroke="#325f95" stroke-width="2"/>
+<circle cx="741.43" cy="742.00" r="5" fill="#325f95"/>
+<text x="1044.00" y="748.00" fill="#132f43" font-size="16" font-weight="450" text-anchor="middle">+0.00017   [−0.00002, +0.00036]</text>
+<text x="32.00" y="808.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">Positive favours the first model. Blue intervals include zero. Colours describe direction only.</text>
+<text x="32.00" y="834.00" fill="#476175" font-size="16" font-weight="400" text-anchor="start">The hybrid adds a two-layer network to a fixed linear Cox score. Its planned gain over Cox was +0.005.</text>
+<text x="32.00" y="858.00" fill="#476175" font-size="14" font-weight="600" text-anchor="start">400 held-out draws   •   Monte Carlo intervals adjusted across all 13 comparisons   •   No patient data</text>
+</g></svg>

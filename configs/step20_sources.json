@@ -1,0 +1,38 @@
+{
+  "refinebioRseq_RAVmodel_C2_20220115.rds": {
+    "url": "https://storage.googleapis.com/genomic_super_signature/refinebioRseq_RAVmodel_C2_20220115.rds?generation=1646769943723076",
+    "sha256": "f48e7f965131dcd523df623d82d4cc53acadfa33d1e426e9d09814fad66395bf"
+  },
+  "miniRAVmodel.RData": {
+    "url": "https://raw.githubusercontent.com/shbrief/GenomicSuperSignature/bbda3fc8d970446d32e220dd44053f8ff54a372c/data/miniRAVmodel.RData",
+    "sha256": "ab6bf4877f6e4b23fd01443ceebf6a11a79513cf56856a92f5bd9a1534be2313"
+  },
+  "miniTCGA.rda": {
+    "url": "https://raw.githubusercontent.com/shbrief/GenomicSuperSignature/bbda3fc8d970446d32e220dd44053f8ff54a372c/data/miniTCGA.rda",
+    "sha256": "7e3527fa0150d6078452f9a7df2fd41d9651824aa7ad29e9ff9b3a4fc3f5165b"
+  },
+  "GSE33480.txt": {
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33480&targ=self&form=text&view=brief",
+    "sha256": "1e8cd4d0b61d911b45faeeebc7bed5344f8c40bf248b1285ab7a236a8fa9b7c3"
+  },
+  "GSE84023.txt": {
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84023&targ=self&form=text&view=brief",
+    "sha256": "5f729401f5824d3cc8cc7c041f2765c46bf02cf113ce1c34a79e2ce7011a2bd5"
+  },
+  "srp014320_uids.json": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=sra&term=SRP014320&retmax=100&retmode=json",
+    "sha256": "63f9c90670c4b8a8b38788624e2f385fc5adac4bad8a47e9509153320d88a50e"
+  },
+  "srp014320_alllinks.json": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/elink.fcgi?dbfrom=sra&db=bioproject&id=201469&id=201468&id=201467&id=201466&id=201465&id=201464&id=201463&id=201462&id=201461&id=201460&id=201459&id=201458&id=201457&id=201456&id=201455&id=201454&id=201453&id=201452&id=201451&id=201450&id=201449&id=201448&id=201447&id=201446&retmode=json",
+    "sha256": "9b18157ebcb0b0708ade0fafc6adefb0b573bd7b867da16758821d9f96cde594"
+  },
+  "encode_prjna.json": {
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=bioproject&id=30709,63441,30707&retmode=json",
+    "sha256": "082d8c99d625f33b3363d435a3dffbe10bb8f3145147aab2550eafc1abab51c1"
+  },
+  "mtab4801.json": {
+    "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-4801",
+    "sha256": "eea248682d727026161b75034c5ffe8a56bf909d1284ac84acb6ff8c1a512423"
+  }
+}

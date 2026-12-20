@@ -1,0 +1,17 @@
+{
+  "version": "factorial-v1",
+  "base_seed": 981700,
+  "draws": 800,
+  "conditions": ["base", "independent", "selective"],
+  "factors": ["candidate", "precision", "margin", "pair"],
+  "additional": ["pooled", "plain_static", "plain_adaptive", "random", "full"],
+  "prefix": 13,
+  "reviews": 38,
+  "pool": 62,
+  "test": 2000,
+  "diagnostics": [13, 25, 37],
+  "endpoint": "truth",
+  "contrasts": 15,
+  "family_alpha": 0.05,
+  "external_scoring": false
+}

@@ -1,0 +1,12 @@
+{
+  "version": "masked-budget-v1",
+  "replicates": 100,
+  "seed_offset": 941700,
+  "initialization_offset": 4000000,
+  "budgets": [5, 10, 20, 40, 60, 80, 100],
+  "primary": ["nonlinear", "masked", "random_encoder", 100],
+  "secondary_area": ["nonlinear", "masked", "pca", 20, 100],
+  "autoencoder": {"epochs": 10, "batch": 250, "lr": 0.004, "l2": 0.0001},
+  "minimum_events": 3,
+  "real_records": 0
+}

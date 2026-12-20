@@ -1,0 +1,17 @@
+{
+  "study": "GSE26549-baseline-v1",
+  "partitions": [3101,3102,3103,3104,3105,3106,3107,3108,3109,3110],
+  "starts": [8101,8102,8103,8104,8105],
+  "folds": 3,
+  "budgets": [5,10,20,40,60,80,100],
+  "contrast": "coverage minus random",
+  "area_weights": {"40": 0.25, "60": 0.50, "80": 0.25},
+  "ridge": 1.0,
+  "bootstrap_seed": 73112,
+  "permutation_seed": 53112,
+  "simulation_seed": 43055,
+  "order_alpha": 0.25,
+  "committee": 20,
+  "early_landmark_years": 0.5,
+  "study_date": "2026-12-14"
+}

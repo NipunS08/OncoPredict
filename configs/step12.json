@@ -1,0 +1,22 @@
+{
+  "version": "stress-v1",
+  "base_seed": 961700,
+  "replications": 800,
+  "prefix": 13,
+  "reviews": 38,
+  "pool": 62,
+  "test": 2000,
+  "policies": ["random", "static", "proposed", "full"],
+  "factors": ["noise", "selective", "rare"],
+  "noise_sd": 1.5,
+  "selectivity": 1.6,
+  "rare_probability": 0.05,
+  "rare_shift": 1.75,
+  "rare_log_hazard": 1.5,
+  "primary": "truth",
+  "minimum_gain": 0.005,
+  "large_loss": 0.020,
+  "family_alpha": 0.05,
+  "contrasts": 11,
+  "external_scoring": false
+}

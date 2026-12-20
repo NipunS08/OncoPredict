@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="A local research demonstration of how selecting follow-up records affects predictions in a historical oral lesion study.">
+  <title>OncoPredict · Follow-up study</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="results.js"></script>
+  <script defer src="review-data.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="evidence.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to study</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="#main">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="2.2">
+          <ellipse cx="18" cy="18" rx="15" ry="9" transform="rotate(-45 18 18)"/>
+          <ellipse cx="18" cy="18" rx="15" ry="9" transform="rotate(45 18 18)"/>
+        </g>
+        <circle cx="18" cy="18" r="3.3" fill="currentColor"/>
+      </svg>
+      OncoPredict
+    </a>
+    <nav aria-label="On this page">
+      <a href="#results">Results</a>
+      <a href="#evidence">60% study</a>
+      <a href="#cohort">Cohort</a>
+      <a href="#lab">Selection lab</a>
+      <a href="#methods">Methods</a>
+    </nav>
+    <span class="preview">Internal review</span>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="question">
+    <div>
+      <p class="eyebrow">Oral premalignancy &nbsp; / &nbsp; Follow-up study</p>
+      <h1 id="question">Which records should we <em>review first?</em></h1>
+    </div>
+    <div class="intro">
+      <p>We used baseline oral biopsies from 62 people to ask whether gene expression helps us choose follow-up records. The aim was to rank time from trial entry to a recorded oral cancer.</p>
+      <p class="caution">Research preview only. The evidence is too uncertain to recommend fewer reviews. These results cannot predict personal risk or guide care.</p>
+      <a class="simulation-link" href="lab.html">Explore 800 simulations <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <noscript><p>Enable JavaScript to see interactive results and the synthetic exercise.</p></noscript>
+
+  <section id="results" class="sheet" aria-labelledby="results-title">
+    <div class="title-row">
+      <div>
+        <p class="eyebrow">01 &nbsp; / &nbsp; Historical data</p>
+        <h2 id="results-title">The value of a review</h2>
+      </div>
+      <span class="source">GSE26549 &nbsp; · &nbsp; 62 people &nbsp; · &nbsp; 21 events</span>
+    </div>
+    <div id="empty" class="notice">
+      <strong>Aggregate results unavailable</strong>
+      <p>Generate the local summary to view measured learning curves. The <a href="#lab">selection lab</a> uses fictional examples and works independently.</p>
+    </div>
+    <div id="measured" hidden>
+      <p class="description">Each review reveals one person’s follow-up history. Select a budget to see how well the fitted model ranked participants held out of training. Higher concordance means more correctly ordered pairs.</p>
+      <div class="study-grid">
+        <div>
+          <div class="legend">
+            <span><i class="key cover"></i>Coverage</span>
+            <label><input type="checkbox" id="show-random" checked><i class="key random"></i>Random</label>
+            <label id="order-label"><input type="checkbox" id="show-order" checked><i class="key order"></i>Order utility</label>
+          </div>
+          <div id="chart" class="chart"></div>
+          <p class="fine">The shaded region marks the primary 40–80% comparison. Curves overlap through 20% by design. A concordance of 0.50 means chance ranking.</p>
+        </div>
+        <aside class="readout">
+          <fieldset>
+            <legend>Training pool reviewed</legend>
+            <div id="budgets" class="options"></div>
+          </fieldset>
+          <div aria-live="polite" aria-atomic="true">
+            <p class="number"><span id="reviews"></span> <span class="unit">records per split</span></p>
+            <dl id="scores" class="scores"></dl>
+            <p id="comparison" class="fine"></p>
+          </div>
+        </aside>
+      </div>
+      <div class="result-note">
+        <div><p class="eyebrow">Coverage minus random</p><p class="delta" id="delta"></p></div>
+        <p id="interval"></p>
+      </div>
+      <details>
+        <summary>All budgets and exact definitions</summary>
+        <p>Compare a person with a recorded cancer to another observed longer, including someone whose follow-up ended without cancer. A higher score for the earlier event earns one point. Tied scores earn half. Tied observation times are excluded. Each run holds out about a third of the cohort at a time. We count pairs within each held-out fold, pool those counts, then average over ten partitions and five random starts.</p>
+        <p>Events count the average number of recorded cancers among the reviewed records. Failures show how often the model could not be fit. In those cases the model gives every person the same score. This is common with very few reviews.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="Learning curve values">
+          <table id="curve-table"><caption>Mean held-out concordance, rounded to three decimal places</caption></table>
+        </div>
+        <p>The primary contrast weights the differences at 40%, 60% and 80% by ¼, ½ and ¼. It is calculated before rounding. At 100%, all policies have access to the same records.</p>
+        <p>Coverage favours profiles that make the reviewed group more representative. Random shuffles the pool. Order utility also considers how much models disagree about event order and whether a comparison is likely to be possible. This exploratory policy falls back to coverage when too few event times are available.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="evidence" class="sheet" aria-labelledby="evidence-title">
+    <div class="title-row">
+      <div>
+        <p class="eyebrow">02 &nbsp; / &nbsp; Exploratory comparison</p>
+        <h2 id="evidence-title">Could we review fewer records?</h2>
+      </div>
+      <span class="source">Same 62 people &nbsp; · &nbsp; Internal evaluation</span>
+    </div>
+    <p class="description">At a nominal 60% budget we reviewed 25 of 41 or 26 of 42 records per training fold. That leaves 16 records unread. How much ranking performance could we lose?</p>
+    <p id="review-unavailable" class="notice">Paired comparisons unavailable. Rebuild the local review summary to explore this experiment.</p>
+    <div id="review-panel" hidden>
+      <div class="review-controls">
+        <fieldset>
+          <legend>Genes used to rank expression</legend>
+          <div class="options wide">
+            <label><input type="radio" name="gene-list" value="original" checked><span>Original · 19,036</span></label>
+            <label><input type="radio" name="gene-list" value="common"><span>Shared · 11,879</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Illustrative loss tolerance</legend>
+          <div class="options wide">
+            <label><input type="radio" name="loss" value="0.010"><span>0.010</span></label>
+            <label><input type="radio" name="loss" value="0.020" checked><span>0.020</span></label>
+            <label><input type="radio" name="loss" value="0.030"><span>0.030</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="review-heading"><strong>Change in concordance</strong><span>Full review &nbsp; <b id="full-score"></b></span></div>
+      <div class="fine" id="review-hint">Each dot shows 60% minus full review. The line is its paired 95% interval. Values below zero favour full review. The shaded region marks losses greater than the selected tolerance.</div>
+      <div id="evidence-chart" role="group" aria-label="Paired concordance differences" aria-describedby="review-hint"></div>
+      <p id="loss-note" class="notice" aria-live="polite" aria-atomic="true"></p>
+      <details>
+        <summary>How the intervals and gene lists work</summary>
+        <p>Changing the tolerance moves the shaded boundary. It leaves the measured results unchanged. None of the tolerances has clinical approval. The question was chosen after we had seen the original learning curves.</p>
+        <p>The shared list contains genes measurable in all 40 tissue libraries of a second study. We recomputed the features on the original 62 people. We did not evaluate predictions in the second study.</p>
+        <p>Farthest-first picks the profile least like its nearest reviewed neighbour. For each patient resample we repeated selection, fitting and scoring, then compared strategies on the same held-out people. Bootstrapping leaves fewer distinct people for training and can change how the strategies behave.</p>
+        <div class="scroll" tabindex="0" role="region" aria-label="60% review results">
+          <table id="review-table"><caption>Held-out concordance at 60% and difference from full review</caption></table>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="cohort" class="section two" aria-labelledby="cohort-title">
+    <div>
+      <p class="eyebrow">03 &nbsp; / &nbsp; Cohort</p>
+      <h2 id="cohort-title">What does follow-up tell us?</h2>
+      <p>Of 86 people in the published expression dataset, 24 were biopsied three months after study entry. Using their profiles would introduce information from after the start of follow-up. Only the 62 baseline biopsies enter this comparison.</p>
+      <p>A record that ends early still costs one review. It tells us what happened until the last contact. The study tracks cancer in a participant. It cannot show whether the sampled lesion or any particular cell became cancerous.</p>
+    </div>
+    <div class="horizon">
+      <fieldset>
+        <legend>Observation window</legend>
+        <div class="options wide">
+          <label><input type="radio" name="window" value="3" checked><span>3 years</span></label>
+          <label><input type="radio" name="window" value="5"><span>5 years</span></label>
+          <label><input type="radio" name="window" value="all"><span>All follow-up</span></label>
+        </div>
+      </fieldset>
+      <div id="bar" aria-hidden="true"></div>
+      <div id="window-text" aria-live="polite" aria-atomic="true"></div>
+      <p class="fine">These counts describe a trial subset selected partly by outcome. They cannot estimate population incidence.</p>
+    </div>
+  </section>
+
+  <section id="lab" class="sheet" aria-labelledby="lab-title">
+    <div class="title-row">
+      <div>
+        <p class="eyebrow">04 &nbsp; / &nbsp; Interactive exercise</p>
+        <h2 id="lab-title">Choose the next record</h2>
+      </div>
+      <span class="synthetic">Fictional examples only</span>
+    </div>
+    <p class="description">Each letter represents a fictional profile. Two reviews have already been purchased. Coverage selects a profile that best represents the remaining gaps. Random follows a fixed shuffle for a repeatable comparison.</p>
+    <div class="study-grid">
+      <div>
+        <div class="legend lab-legend">
+          <span><i class="dot paid"></i>Reviewed</span>
+          <span><i class="dot"></i>Unseen</span>
+          <span><i class="dot next"></i>Next choice</span>
+        </div>
+        <div id="scatter" class="chart"></div>
+        <p class="fine">Axes are invented expression scores on a 0–1 scale. The selector has no access to unrevealed outcomes.</p>
+      </div>
+      <aside class="readout">
+        <fieldset>
+          <legend>Choose a policy</legend>
+          <div class="options wide">
+            <label><input type="radio" name="policy" value="coverage" checked><span>Coverage</span></label>
+            <label><input type="radio" name="policy" value="random"><span>Random</span></label>
+          </div>
+        </fieldset>
+        <div aria-live="polite" aria-atomic="true" id="lab-info"></div>
+        <button class="primary" id="next">Review next record</button>
+        <div class="actions">
+          <button id="undo">Undo</button>
+          <button id="reset">Restart</button>
+        </div>
+      </aside>
+    </div>
+    <details>
+      <summary>How the selection works and all fictional profiles</summary>
+      <p>For each point, find the most similar profile already reviewed. Average these similarities over the entire pool to measure coverage. Choose the next profile with the largest increase. The process uses only the two expression scores.</p>
+      <p>Similarity is exp(−d² / 2σ²), where d is Euclidean distance and σ is the median positive distance between profiles. This exercise uses the displayed scores directly. Switching the policy restarts both strategies from the same two profiles.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Fictional profile values">
+        <table id="toy-table"><caption>Fictional exercise. Outcomes appear only after review.</caption></table>
+      </div>
+    </details>
+  </section>
+
+  <section id="methods" class="section two" aria-labelledby="methods-title">
+    <div>
+      <p class="eyebrow">05 &nbsp; / &nbsp; Methods and limits</p>
+      <h2 id="methods-title">How to read this study</h2>
+      <p>The original study measured tissue on microarrays. Each profile is summarized by the relative ranks of genes linked to cell division and inflammation. A ridge Cox model uses those two scores to rank earlier versus later events.</p>
+    </div>
+    <div>
+      <p>The simulation assumes every expression profile in the training pool already exists. The cost is reviewing historical records. It cannot measure assay savings, shorten follow-up or establish the fate of a particular cell.</p>
+      <p>These arrays were normalized together before release. The study is small and selected. None of the 13 external groups reviewed qualified for independent survival testing. We rehearsed that procedure with synthetic data. Specialist review is pending.</p>
+      <p><a href="../reports/METHODS.md">Methods report</a> · <a href="../reports/BUDGET.md">60% study</a> · <a href="../reports/VALIDATION_READINESS.md">Validation gaps</a></p>
+      <p><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26549">GEO cohort</a> · <a href="https://doi.org/10.1158/1940-6207.CAPR-10-0155">Original study</a> · <a href="https://www.gsea-msigdb.org/gsea/msigdb/">MSigDB Hallmarks</a></p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>OncoPredict · Local study preview</span><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>

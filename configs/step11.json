@@ -1,0 +1,14 @@
+{
+  "version": "residual-pairs-v1",
+  "base_seed": 951700,
+  "primary_replications": 400,
+  "matched_replications": 100,
+  "prefix": 13,
+  "budgets": [25, 38, 62],
+  "policies": ["random", "coverage", "diversity", "logdet", "sign_only", "product", "proposed", "static"],
+  "primary": ["pca", "nonlinear", "proposed", 38],
+  "minimum_gain": 0.005,
+  "mean_loss_margin": 0.010,
+  "large_loss": 0.020,
+  "external_scoring": false
+}

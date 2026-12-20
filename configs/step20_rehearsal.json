@@ -1,0 +1,12 @@
+{
+  "scope": "invented_profiles_and_times_only",
+  "cohorts": 50,
+  "profiles": 62,
+  "seed": 206201,
+  "settings": ["rav_signal", "pathway_signal", "null"],
+  "signal_strength": 5.0,
+  "log_hazard": [0.7, -0.4],
+  "censoring_scale": 0.45,
+  "partition_rule": "one_per_cohort_cycling_3101_to_3110",
+  "starts": [8101,8102,8103,8104,8105]
+}

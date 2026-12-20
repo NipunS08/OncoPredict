@@ -1,0 +1,27 @@
+{
+  "version": "forecast-blend-v1",
+  "conditions": ["base", "independent", "selective"],
+  "prefix": 13,
+  "reviews": 38,
+  "pool": 62,
+  "test": 2000,
+  "ridge": 1.0,
+  "gh_order": 7,
+  "independent_order": 64,
+  "endpoint": "truth",
+  "external_scoring": false,
+  "oracle": {
+    "offset": 991700,
+    "draws": 800,
+    "policies": ["static", "pooled", "individual", "oracle", "latent"],
+    "contrasts": ["oracle-pooled", "oracle-individual", "latent-pooled"],
+    "family": 9
+  },
+  "pilot": {
+    "offset": 1001700,
+    "draws": 200,
+    "policies": ["static", "pooled", "individual", "blend"],
+    "contrasts": ["blend-pooled", "blend-individual", "blend-static"],
+    "family": 1
+  }
+}

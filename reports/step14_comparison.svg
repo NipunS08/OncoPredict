@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" role="img" aria-labelledby="t d">
+<title id="t">What did individual event forecasts add over pooling?</title>
+<desc id="d">The feature oracle reduced concordance in two settings. All three pilot intervals for the adaptive blend crossed zero. The mean individual weight stayed below 25 percent.</desc>
+<rect width="1200" height="940" fill="#fbfcfe"/>
+<g font-family="system-ui,sans-serif" fill="#18334b">
+<text x="31" y="44" font-size="27" font-weight="700">What did individual event forecasts add over pooling?</text>
+<text x="31" y="79" font-size="17">Change in correctly ranked pairs per 1,000 · 38 reviews · Complete simulated event times</text>
+<text x="33" y="120" font-size="15" font-weight="600">Follow-up</text>
+<text x="879" y="120" font-size="15" font-weight="600">Mean [95% interval]</text>
+<rect x="15" y="136" width="1170" height="183" fill="#ebf2f8" rx="8"/>
+<text x="32" y="164" font-size="17" font-weight="650">Feature oracle − pooled  ·  800 draws  ·  simultaneous intervals</text>
+<path d="M264.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="264.0" y="120" font-size="15" text-anchor="middle">−10</text>
+<path d="M337.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="337.0" y="120" font-size="15" text-anchor="middle">−8</text>
+<path d="M410.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="410.0" y="120" font-size="15" text-anchor="middle">−6</text>
+<path d="M483.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="483.0" y="120" font-size="15" text-anchor="middle">−4</text>
+<path d="M556.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="556.0" y="120" font-size="15" text-anchor="middle">−2</text>
+<path d="M629.0 174 v145" stroke="#334d65" stroke-width="2"/>
+<text x="629.0" y="120" font-size="15" text-anchor="middle">0</text>
+<path d="M702.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="702.0" y="120" font-size="15" text-anchor="middle">+2</text>
+<path d="M775.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="775.0" y="120" font-size="15" text-anchor="middle">+4</text>
+<path d="M848.0 174 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="848.0" y="120" font-size="15" text-anchor="middle">+6</text>
+<text x="32" y="207" font-size="16" fill="#156c63">Original</text>
+<path d="M368.02 201 H522.12 M368.02 196 v10 M522.12 196 v10" stroke="#156c63" stroke-width="3"/>
+<circle cx="445.07" cy="201" r="6.3" fill="#156c63" stroke="white" stroke-width="1.4"/>
+<text x="879" y="207" font-family="monospace" font-size="16">−5.04 [−7.15, −2.93]</text>
+<text x="32" y="253" font-size="16" fill="#3b5dae">Short independent</text>
+<path d="M306.24 247 H509.60 M306.24 242 v10 M509.60 242 v10" stroke="#3b5dae" stroke-width="3"/>
+<circle cx="407.92" cy="247" r="6.3" fill="#3b5dae" stroke="white" stroke-width="1.4"/>
+<text x="879" y="253" font-family="monospace" font-size="16">−6.06 [−8.84, −3.27]</text>
+<text x="32" y="299" font-size="16" fill="#ac451b">Short selective</text>
+<path d="M489.36 293 H712.55 M489.36 288 v10 M712.55 288 v10" stroke="#ac451b" stroke-width="3"/>
+<circle cx="600.95" cy="293" r="6.3" fill="#ac451b" stroke="white" stroke-width="1.4"/>
+<text x="879" y="299" font-family="monospace" font-size="16">−0.77 [−3.83, +2.29]</text>
+<rect x="15" y="332" width="1170" height="183" fill="#ebf2f8" rx="8"/>
+<text x="32" y="360" font-size="17" font-weight="650">Adaptive blend − pooled  ·  200 new pilot draws  ·  pointwise intervals</text>
+<path d="M264.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M337.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M410.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M483.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M556.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M629.0 370 v145" stroke="#334d65" stroke-width="2"/>
+<path d="M702.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M775.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<path d="M848.0 370 v145" stroke="#ccdae4" stroke-width="1"/>
+<text x="32" y="403" font-size="16" fill="#156c63">Original</text>
+<path d="M600.19 397 H691.23 M600.19 392 v10 M691.23 392 v10" stroke="#156c63" stroke-width="3"/>
+<circle cx="645.71" cy="397" r="6.3" fill="#156c63" stroke="white" stroke-width="1.4"/>
+<text x="879" y="403" font-family="monospace" font-size="16">+0.46 [−0.79, +1.70]</text>
+<text x="32" y="449" font-size="16" fill="#3b5dae">Short independent</text>
+<path d="M582.43 443 H664.93 M582.43 438 v10 M664.93 438 v10" stroke="#3b5dae" stroke-width="3"/>
+<circle cx="623.68" cy="443" r="6.3" fill="#3b5dae" stroke="white" stroke-width="1.4"/>
+<text x="879" y="449" font-family="monospace" font-size="16">−0.15 [−1.28, +0.98]</text>
+<text x="32" y="495" font-size="16" fill="#ac451b">Short selective</text>
+<path d="M583.46 489 H678.36 M583.46 484 v10 M678.36 484 v10" stroke="#ac451b" stroke-width="3"/>
+<circle cx="630.91" cy="489" r="6.3" fill="#ac451b" stroke="white" stroke-width="1.4"/>
+<text x="879" y="495" font-family="monospace" font-size="16">+0.05 [−1.25, +1.35]</text>
+<text x="32" y="554" font-size="21" font-weight="650">How much weight did the blend give individual forecasts?</text>
+<text x="32" y="583" font-size="16">Pilot means just before each review. The pooled forecast receives the remaining weight.</text>
+<path d="M89 826.0 H873" stroke="#c8d6de"/>
+<text x="75" y="831.0" font-size="15" text-anchor="end">0%</text>
+<path d="M89 783.0 H873" stroke="#c8d6de"/>
+<text x="75" y="788.0" font-size="15" text-anchor="end">5%</text>
+<path d="M89 740.0 H873" stroke="#c8d6de"/>
+<text x="75" y="745.0" font-size="15" text-anchor="end">10%</text>
+<path d="M89 697.0 H873" stroke="#c8d6de"/>
+<text x="75" y="702.0" font-size="15" text-anchor="end">15%</text>
+<path d="M89 654.0 H873" stroke="#c8d6de"/>
+<text x="75" y="659.0" font-size="15" text-anchor="end">20%</text>
+<path d="M89 611.0 H873" stroke="#c8d6de"/>
+<text x="75" y="616.0" font-size="15" text-anchor="end">25%</text>
+<text x="90.0" y="851" font-size="15" text-anchor="middle">14</text>
+<text x="220.4" y="851" font-size="15" text-anchor="middle">18</text>
+<text x="350.8" y="851" font-size="15" text-anchor="middle">22</text>
+<text x="481.20000000000005" y="851" font-size="15" text-anchor="middle">26</text>
+<text x="611.6" y="851" font-size="15" text-anchor="middle">30</text>
+<text x="742.0" y="851" font-size="15" text-anchor="middle">34</text>
+<text x="872.4000000000001" y="851" font-size="15" text-anchor="middle">38</text>
+<polyline points="90.0,826.00 122.6,775.95 155.2,754.46 187.8,743.53 220.4,733.30 253.0,729.01 285.6,722.31 318.2,714.67 350.8,713.11 383.4,709.01 416.0,709.09 448.6,706.73 481.2,706.98 513.8,703.51 546.4,698.21 579.0,694.83 611.6,693.68 644.2,687.82 676.8,687.95 709.4,686.63 742.0,686.57 774.6,682.86 807.2,678.88 839.8,677.02 872.4,673.78" fill="none" stroke="#156c63" stroke-linejoin="round" stroke-width="3.4"/>
+<circle cx="872.4" cy="673.78" r="4.5" fill="#156c63"/>
+<text x="909" y="652" font-size="16" font-weight="600" fill="#156c63">Original</text>
+<text x="909" y="675" font-size="16" fill="#156c63">17.7% at review 38</text>
+<polyline points="90.0,826.00 122.6,793.39 155.2,780.51 187.8,782.04 220.4,779.75 253.0,773.08 285.6,773.60 318.2,771.76 350.8,767.58 383.4,764.66 416.0,761.93 448.6,762.34 481.2,760.11 513.8,758.13 546.4,756.29 579.0,751.58 611.6,753.02 644.2,753.79 676.8,753.83 709.4,755.21 742.0,753.48 774.6,754.97 807.2,750.95 839.8,747.98 872.4,750.25" fill="none" stroke="#3b5dae" stroke-linejoin="round" stroke-width="3.4"/>
+<circle cx="872.4" cy="750.25" r="4.5" fill="#3b5dae"/>
+<text x="909" y="715" font-size="16" font-weight="600" fill="#3b5dae">Short independent</text>
+<text x="909" y="738" font-size="16" fill="#3b5dae">8.8% at review 38</text>
+<polyline points="90.0,826.00 122.6,806.60 155.2,799.39 187.8,797.80 220.4,796.93 253.0,788.58 285.6,786.65 318.2,786.13 350.8,781.90 383.4,780.06 416.0,775.03 448.6,776.62 481.2,776.78 513.8,779.35 546.4,776.55 579.0,775.77 611.6,774.13 644.2,773.75 676.8,774.71 709.4,774.62 742.0,775.69 774.6,771.97 807.2,773.73 839.8,771.68 872.4,773.29" fill="none" stroke="#ac451b" stroke-linejoin="round" stroke-width="3.4"/>
+<circle cx="872.4" cy="773.29" r="4.5" fill="#ac451b"/>
+<text x="909" y="778" font-size="16" font-weight="600" fill="#ac451b">Short selective</text>
+<text x="909" y="801" font-size="16" fill="#ac451b">6.1% at review 38</text>
+<text x="482" y="881" font-size="16" text-anchor="middle">Review number, including the initial 13 records</text>
+<text x="32" y="920" font-size="15" fill="#475e71">OncoPredict · Step 14 · Separate simulation and development samples · No human records</text></g></svg>

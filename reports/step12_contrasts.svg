@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1170 730">
+<title id="title">What did adapting the review order add?</title>
+<desc id="desc">Mean change in correctly ranked pairs per thousand for adaptive minus feature-only selection. All eight upper bounds fall below five. All four intervals under shorter selective follow-up lie below zero.</desc>
+<rect width="1170" height="730" fill="#fbfcff"/>
+<g font-family="system-ui, sans-serif" fill="#142f46">
+<text x="28" y="44" font-size="27" font-weight="700">What did adapting the review order add?</text>
+<text x="28" y="77" font-size="17">Correctly ranked pairs per 1,000 · Adaptive minus feature-only · 38 of 62 reviews · 800 matched simulations</text>
+<rect x="16" y="136" width="1138" height="219" rx="8" fill="#eaf4f4"/>
+<rect x="16" y="370" width="1138" height="219" rx="8" fill="#f8efea"/>
+<g font-size="15" font-weight="600">
+<text x="32" y="118">Profile measurements</text>
+<text x="854" y="118">Mean [simultaneous 95% interval]</text>
+<text x="32" y="163" fill="#006963">Original follow-up</text>
+<text x="32" y="397" fill="#8b451c">Short selective follow-up</text></g>
+<path d="M302.0 136 V355 M302.0 370 V589" stroke="#c8d3dc" stroke-width="1"/>
+<text x="302.0" y="118" text-anchor="middle" font-size="15">−10</text>
+<path d="M387.0 136 V355 M387.0 370 V589" stroke="#c8d3dc" stroke-width="1"/>
+<text x="387.0" y="118" text-anchor="middle" font-size="15">−7.5</text>
+<path d="M472.0 136 V355 M472.0 370 V589" stroke="#c8d3dc" stroke-width="1"/>
+<text x="472.0" y="118" text-anchor="middle" font-size="15">−5</text>
+<path d="M557.0 136 V355 M557.0 370 V589" stroke="#c8d3dc" stroke-width="1"/>
+<text x="557.0" y="118" text-anchor="middle" font-size="15">−2.5</text>
+<path d="M642.0 136 V355 M642.0 370 V589" stroke="#364f64" stroke-width="2"/>
+<text x="642.0" y="118" text-anchor="middle" font-size="15">0</text>
+<path d="M727.0 136 V355 M727.0 370 V589" stroke="#c8d3dc" stroke-width="1"/>
+<text x="727.0" y="118" text-anchor="middle" font-size="15">+2.5</text>
+<path d="M812.0 136 V355 M812.0 370 V589" stroke="#a06000" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="812.0" y="118" text-anchor="middle" font-size="15">+5</text>
+<text x="32" y="207" font-size="17">Standard</text>
+<path d="M532.76 201 H692.70 M532.76 195 v12 M692.70 195 v12" stroke="#006963" stroke-width="3"/>
+<circle cx="612.73" cy="201" r="6.8" fill="#006963" stroke="white" stroke-width="1.5"/>
+<text x="854" y="207" font-family="monospace" font-size="17">−0.86 [−3.21, +1.49]</text>
+<text x="32" y="251" font-size="17">Noise</text>
+<path d="M554.39 245 H691.01 M554.39 239 v12 M691.01 239 v12" stroke="#006963" stroke-width="3"/>
+<circle cx="622.70" cy="245" r="6.8" fill="#006963" stroke="white" stroke-width="1.5"/>
+<text x="854" y="251" font-family="monospace" font-size="17">−0.57 [−2.58, +1.44]</text>
+<text x="32" y="295" font-size="17">Rare subgroup</text>
+<path d="M516.65 289 H669.08 M516.65 283 v12 M669.08 283 v12" stroke="#006963" stroke-width="3"/>
+<circle cx="592.86" cy="289" r="6.8" fill="#006963" stroke="white" stroke-width="1.5"/>
+<text x="854" y="295" font-family="monospace" font-size="17">−1.45 [−3.69, +0.80]</text>
+<text x="32" y="339" font-size="17">Noise + rare subgroup</text>
+<path d="M545.14 333 H675.89 M545.14 327 v12 M675.89 327 v12" stroke="#006963" stroke-width="3"/>
+<circle cx="610.51" cy="333" r="6.8" fill="#006963" stroke="white" stroke-width="1.5"/>
+<text x="854" y="339" font-family="monospace" font-size="17">−0.93 [−2.85, +1.00]</text>
+<text x="32" y="441" font-size="17">Standard</text>
+<path d="M344.54 435 H596.60 M344.54 429 v12 M596.60 429 v12" stroke="#9c431e" stroke-width="3"/>
+<circle cx="470.57" cy="435" r="6.8" fill="#9c431e" stroke="white" stroke-width="1.5"/>
+<text x="854" y="441" font-family="monospace" font-size="17">−5.04 [−8.75, −1.34]</text>
+<text x="32" y="485" font-size="17">Noise</text>
+<path d="M426.43 479 H625.34 M426.43 473 v12 M625.34 473 v12" stroke="#9c431e" stroke-width="3"/>
+<circle cx="525.89" cy="479" r="6.8" fill="#9c431e" stroke="white" stroke-width="1.5"/>
+<text x="854" y="485" font-family="monospace" font-size="17">−3.42 [−6.34, −0.49]</text>
+<text x="32" y="529" font-size="17">Rare subgroup</text>
+<path d="M337.81 523 H572.52 M337.81 517 v12 M572.52 517 v12" stroke="#9c431e" stroke-width="3"/>
+<circle cx="455.17" cy="523" r="6.8" fill="#9c431e" stroke="white" stroke-width="1.5"/>
+<text x="854" y="529" font-family="monospace" font-size="17">−5.50 [−8.95, −2.04]</text>
+<text x="32" y="573" font-size="17">Noise + rare subgroup</text>
+<path d="M403.57 567 H591.08 M403.57 561 v12 M591.08 561 v12" stroke="#9c431e" stroke-width="3"/>
+<circle cx="497.32" cy="567" r="6.8" fill="#9c431e" stroke="white" stroke-width="1.5"/>
+<text x="854" y="573" font-family="monospace" font-size="17">−4.26 [−7.01, −1.50]</text>
+<path d="M34 613 v24" stroke="#a06000" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="50" y="631" font-size="16">The dashed line marks the research target of five additional correct rankings per 1,000 pairs.</text>
+<text x="29" y="667" font-size="16">Intervals left of zero favour feature-only selection. The intervals cover the eight conditions and three switch effects jointly.</text>
+<text x="29" y="702" font-size="15" fill="#475e71">OncoPredict · Step 12 · Complete simulated event times · No clinical data</text>
+</g></svg>

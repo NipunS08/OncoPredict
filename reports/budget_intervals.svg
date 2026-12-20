@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="title desc">
+<title id="title">Change in concordance with 60% of records reviewed</title>
+<desc id="desc">Paired 95% percentile intervals by policy and gene reference. The vertical line at zero marks full performance. The shaded region represents losses exceeding the provisional 0.020 tolerance. Exact values appear in the tables.</desc>
+<rect width="960" height="426" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#152c41">
+<text x="25" y="33" font-size="22" font-weight="700">60% review minus full review</text>
+<text x="25" y="57" font-size="14">Held-out concordance · Paired 95% bootstrap intervals</text>
+<circle cx="592" cy="33" r="6" fill="#00685e"/><text x="606" y="38" font-size="15">Original genes</text>
+<rect x="749" y="27" width="12" height="12" fill="#6249a5"/><text x="771" y="38" font-size="15">Shared genes</text>
+<rect x="225" y="82" width="295.71" height="260" fill="#fbede2"/>
+<path d="M 225.0 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="225.0" y="365" font-size="13" text-anchor="middle">−0.08</text>
+<path d="M 323.57 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="323.57" y="365" font-size="13" text-anchor="middle">−0.06</text>
+<path d="M 422.14 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="422.14" y="365" font-size="13" text-anchor="middle">−0.04</text>
+<path d="M 520.71 82 V 342" stroke="#b36427" stroke-width="1"/>
+<text x="520.71" y="365" font-size="13" text-anchor="middle">−0.02</text>
+<path d="M 619.29 82 V 342" stroke="#203346" stroke-width="2"/>
+<text x="619.29" y="365" font-size="13" text-anchor="middle">0</text>
+<path d="M 717.86 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="717.86" y="365" font-size="13" text-anchor="middle">+0.02</text>
+<path d="M 816.43 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="816.43" y="365" font-size="13" text-anchor="middle">+0.04</text>
+<path d="M 915.0 82 V 342" stroke="#d5dfe5" stroke-width="1"/>
+<text x="915.0" y="365" font-size="13" text-anchor="middle">+0.06</text>
+<text x="25" y="120" font-size="17" font-weight="600">Random</text>
+<path d="M 25 147 H 915" stroke="#e4e9ec"/>
+<text x="25" y="185" font-size="17" font-weight="600">Coverage</text>
+<path d="M 25 212 H 915" stroke="#e4e9ec"/>
+<text x="25" y="250" font-size="17" font-weight="600">Farthest-first</text>
+<path d="M 25 277 H 915" stroke="#e4e9ec"/>
+<text x="25" y="315" font-size="17" font-weight="600">Order + coverage</text>
+<path d="M 252.13 105 H 716.04 M 252.13 100 v10 M 716.04 100 v10" stroke="#00685e" stroke-width="2.3"/>
+<circle cx="529.46" cy="105" r="6" fill="#00685e"/>
+<path d="M 251.6 125 H 692.05 M 251.6 120 v10 M 692.05 120 v10" stroke="#6249a5" stroke-width="2.3"/>
+<rect x="498.37" y="119.5" width="11" height="11" fill="#6249a5"/>
+<path d="M 330.85 170 H 796.66 M 330.85 165 v10 M 796.66 165 v10" stroke="#00685e" stroke-width="2.3"/>
+<circle cx="631.02" cy="170" r="6" fill="#00685e"/>
+<path d="M 342.11 190 H 758.09 M 342.11 185 v10 M 758.09 185 v10" stroke="#6249a5" stroke-width="2.3"/>
+<rect x="609.99" y="184.5" width="11" height="11" fill="#6249a5"/>
+<path d="M 318.74 235 H 855.35 M 318.74 230 v10 M 855.35 230 v10" stroke="#00685e" stroke-width="2.3"/>
+<circle cx="658.64" cy="235" r="6" fill="#00685e"/>
+<path d="M 364.86 255 H 838.36 M 364.86 250 v10 M 838.36 250 v10" stroke="#6249a5" stroke-width="2.3"/>
+<rect x="638.82" y="249.5" width="11" height="11" fill="#6249a5"/>
+<path d="M 284.42 300 H 815.11 M 284.42 295 v10 M 815.11 295 v10" stroke="#00685e" stroke-width="2.3"/>
+<circle cx="610.47" cy="300" r="6" fill="#00685e"/>
+<path d="M 319.0 320 H 768.58 M 319.0 315 v10 M 768.58 315 v10" stroke="#6249a5" stroke-width="2.3"/>
+<rect x="604.43" y="314.5" width="11" height="11" fill="#6249a5"/>
+<rect x="25" y="390" width="15" height="15" fill="#fbede2" stroke="#b36427"/>
+<text x="49" y="403" font-size="14">Loss greater than 0.020</text>
+<text x="913" y="403" font-size="14" text-anchor="end">Positive values favour partial review →</text>
+</g></svg>

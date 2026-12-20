@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 700" role="img" aria-labelledby="t d">
+<title id="t">What changed when the algorithm chose 38 reviews?</title>
+<desc id="d">Proposed minus each reference in 400 nonlinear PCA simulations. The two primary intervals straddle their prespecified thresholds. Differences from sign-only and geometry-only selection are uncertain.</desc>
+<rect width="1160" height="700" fill="white"/>
+<g font-family="system-ui,sans-serif" fill="#16344c">
+<text x="30" y="44" font-size="26" font-weight="700">What changed when the algorithm chose 38 reviews?</text>
+<text x="30" y="77" font-size="17">Proposed minus comparison  ·  Change in concordance × 1,000  ·  PCA, 400 nonlinear simulations</text>
+<rect x="14" y="133" width="1132" height="128" fill="#e9f4f7" rx="6"/>
+<text x="31" y="117" font-size="15" font-weight="650">Comparison · reviews</text>
+<text x="853" y="117" font-size="15" font-weight="650">Mean [95% simulation interval]</text>
+<text x="31" y="298" font-size="16" font-weight="650">Other selection methods at the same budget</text>
+<path d="M276.0 133 V261 M276.0 315 V600" stroke="#cddce2" stroke-width="1"/>
+<text x="276.0" y="117" font-size="15" text-anchor="middle">-15</text>
+<path d="M376.0 133 V261 M376.0 315 V600" stroke="#cddce2" stroke-width="1"/>
+<text x="376.0" y="117" font-size="15" text-anchor="middle">-10</text>
+<path d="M476.0 133 V261 M476.0 315 V600" stroke="#cddce2" stroke-width="1"/>
+<text x="476.0" y="117" font-size="15" text-anchor="middle">-5</text>
+<path d="M576.0 133 V261 M576.0 315 V600" stroke="#3d5269" stroke-width="2"/>
+<text x="576.0" y="117" font-size="15" text-anchor="middle">0</text>
+<path d="M676.0 133 V261 M676.0 315 V600" stroke="#cddce2" stroke-width="1"/>
+<text x="676.0" y="117" font-size="15" text-anchor="middle">5</text>
+<path d="M776.0 133 V261 M776.0 315 V600" stroke="#cddce2" stroke-width="1"/>
+<text x="776.0" y="117" font-size="15" text-anchor="middle">10</text>
+<text x="31" y="173" font-size="17" font-weight="650">Random · 38</text>
+<path d="M650.05 167 H794.70 M650.05 161 v12 M794.70 161 v12" stroke="#006a62" stroke-width="3"/>
+<circle cx="722.38" cy="167" r="6.5" fill="#006a62" stroke="white" stroke-width="1.5"/>
+<text x="853" y="173" font-family="monospace" font-size="16">+7.32 [+3.70, +10.94]</text>
+<path d="M676.0 147 v40" stroke="#b0440e" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="31" y="234" font-size="17" font-weight="650">Full review · 62</text>
+<path d="M284.35 228 H381.45 M284.35 222 v12 M381.45 222 v12" stroke="#006a62" stroke-width="3"/>
+<circle cx="332.90" cy="228" r="6.5" fill="#006a62" stroke="white" stroke-width="1.5"/>
+<text x="853" y="234" font-family="monospace" font-size="16">-12.16 [-14.58, -9.73]</text>
+<path d="M376.0 208 v40" stroke="#b0440e" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="31" y="343" font-size="17" font-weight="450">Coverage · 38</text>
+<path d="M581.78 337 H700.14 M581.78 331 v12 M700.14 331 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="640.96" cy="337" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="343" font-family="monospace" font-size="16">+3.25 [+0.29, +6.21]</text>
+<text x="31" y="391" font-size="17" font-weight="450">Farthest-first · 38</text>
+<path d="M564.49 385 H667.96 M564.49 379 v12 M667.96 379 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="616.23" cy="385" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="391" font-family="monospace" font-size="16">+2.01 [-0.58, +4.60]</text>
+<text x="31" y="439" font-size="17" font-weight="450">Log determinant · 38</text>
+<path d="M595.93 433 H663.40 M595.93 427 v12 M663.40 427 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="629.67" cy="433" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="439" font-family="monospace" font-size="16">+2.68 [+1.00, +4.37]</text>
+<text x="31" y="487" font-size="17" font-weight="450">Sign only · 38</text>
+<path d="M573.02 481 H622.72 M573.02 475 v12 M622.72 475 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="597.87" cy="481" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="487" font-family="monospace" font-size="16">+1.09 [-0.15, +2.34]</text>
+<text x="31" y="535" font-size="17" font-weight="450">Step 8 product · 38</text>
+<path d="M572.21 529 H643.04 M572.21 523 v12 M643.04 523 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="607.63" cy="529" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="535" font-family="monospace" font-size="16">+1.58 [-0.19, +3.35]</text>
+<text x="31" y="583" font-size="17" font-weight="450">Geometry only · 38</text>
+<path d="M529.60 577 H628.37 M529.60 571 v12 M628.37 571 v12" stroke="#3e6196" stroke-width="3"/>
+<circle cx="578.99" cy="577" r="6.5" fill="#3e6196" stroke="white" stroke-width="1.5"/>
+<text x="853" y="583" font-family="monospace" font-size="16">+0.15 [-2.32, +2.62]</text>
+<path d="M33 619 v24" stroke="#b0440e" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="49" y="636" font-size="16">Target threshold. Both primary intervals must lie entirely to the right of their own dashed line.</text>
+<text x="30" y="672" font-size="16">Zero indicates equal mean ranking performance. Positive differences favour the proposed selection rule.</text>
+</g></svg>

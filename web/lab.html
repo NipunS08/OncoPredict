@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Explore how choosing which follow-up records to review affected event ranking in 800 simulations under 12 conditions.">
+  <title>OncoPredict · Simulation lab</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="lab-data.js"></script>
+  <script defer src="lab.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to experiment</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="OncoPredict study home">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="2.2">
+          <ellipse cx="18" cy="18" rx="15" ry="9" transform="rotate(-45 18 18)"/>
+          <ellipse cx="18" cy="18" rx="15" ry="9" transform="rotate(45 18 18)"/>
+        </g>
+        <circle cx="18" cy="18" r="3.3" fill="currentColor"/>
+      </svg>
+      OncoPredict
+    </a>
+    <nav aria-label="Simulation lab">
+      <a href="#curves">Curves</a>
+      <a href="#conditions">Conditions</a>
+      <a href="#changes">Trade-offs</a>
+      <a href="#decision">Decision</a>
+    </nav>
+    <span class="flag">Synthetic data only</span>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="intro" aria-labelledby="title">
+    <div>
+      <p class="kicker">Simulation lab &nbsp; / &nbsp; OncoPredict</p>
+      <h1 id="title">Can we learn from <em>fewer records?</em></h1>
+      <p>Which follow-up records should a researcher review first? Each review reveals an event or the end of observation. Explore how five strategies rank future events in fictional data.</p>
+    </div>
+    <div id="review-meter" hidden>
+      <div class="meter-line">
+        <span><strong id="count"></strong> / 62 reviewed</span>
+        <span id="unread"></span>
+      </div>
+      <svg id="strip" viewBox="0 0 370 30" aria-hidden="true"></svg>
+      <p><i class="swatch"></i>13 shared &nbsp; <i class="swatch extra"></i><span id="additional"></span> selected &nbsp; <i class="swatch off"></i>Unread</p>
+    </div>
+  </section>
+
+  <section id="missing" class="notice" role="alert">
+    <h2>Interactive data unavailable</h2>
+    <p>The explorer needs JavaScript and the local simulation summary. Read the <a href="../reports/STEP15.md">validation report</a> for the results.</p>
+  </section>
+
+  <div id="explorer" hidden>
+    <section class="panel" id="curves" aria-labelledby="curve-title">
+      <div class="controls">
+        <label class="control">Condition
+          <select id="scenario">
+            <option value="all">All 12 conditions</option>
+          </select>
+        </label>
+        <label class="control">Compare blend with
+          <select id="reference">
+            <option value="pooled" selected>Pooled</option>
+            <option value="random">Random</option>
+            <option value="static">Feature-only</option>
+            <option value="individual">Individual</option>
+            <option value="full">All 62 reviews</option>
+          </select>
+        </label>
+        <fieldset>
+          <legend>Records reviewed</legend>
+          <div class="choices budgets">
+            <label><input name="budget" value="25" type="radio"><span>25</span></label>
+            <label><input name="budget" value="38" type="radio" checked><span>38</span></label>
+            <label><input name="budget" value="50" type="radio"><span>50</span></label>
+          </div>
+        </fieldset>
+        <button type="button" id="reset">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 4v5h5M3.1 9a7 7 0 1 1 1.5 5"/>
+          </svg> Reset
+        </button>
+      </div>
+      <div class="workspace">
+        <div class="plot">
+          <div class="plot-head">
+            <h2 id="curve-title">Learning curves</h2>
+            <fieldset>
+              <legend class="sr-only">Which event times should the evaluator use?</legend>
+              <div class="choices metrics">
+                <label><input name="metric" value="truth" type="radio" checked><span>Complete times</span></label>
+                <label><input name="metric" value="observed" type="radio"><span>Observed pairs</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="legend" aria-hidden="true">
+            <span><i class="line"></i>Blend</span>
+            <span><i class="line reference"></i><span id="reference-name"></span></span>
+            <span><i class="line shared"></i>Shared fit</span>
+          </div>
+          <figure>
+            <svg id="curve" role="img" aria-labelledby="graph-title graph-desc"></svg>
+            <figcaption id="chart-note"></figcaption>
+          </figure>
+        </div>
+        <aside class="result" aria-label="Selected comparison">
+          <div aria-live="polite" aria-atomic="true">
+            <p class="kicker" id="comparison"></p>
+            <p class="delta" id="delta"></p>
+            <p id="pairs"></p>
+            <dl class="scores">
+              <div><dt>Blend</dt><dd id="blend-score"></dd></div>
+              <div><dt id="reference-label"></dt><dd id="reference-score"></dd></div>
+            </dl>
+            <p class="interval-label">Pointwise 95% interval</p>
+            <p id="band"></p>
+          </div>
+          <svg id="interval" aria-hidden="true"></svg>
+          <p id="interpretation"></p>
+        </aside>
+      </div>
+      <div class="explainer">
+        <p id="reference-help"></p>
+        <p><strong>Concordance</strong> measures how often the model ranks the earlier event first. Tied scores earn half credit. Chance ranking scores 0.50.</p>
+      </div>
+      <details>
+        <summary>Compare all five rules at every budget</summary>
+        <div class="scroll" tabindex="0" role="region" aria-label="Concordance values">
+          <table id="curve-table"></table>
+        </div>
+        <p>All five methods use the same random start. At 62 reviews they share the same complete training set. Shared fits appear once. The lines connect tested budgets only. The selected comparison uses unrounded values.</p>
+      </details>
+    </section>
+
+    <section id="conditions" aria-labelledby="conditions-title">
+      <div class="section-head">
+        <p class="kicker">12 matched conditions &nbsp; / &nbsp; 800 independent draws</p>
+        <h2 id="conditions-title">When does the blend help?</h2>
+        <p id="matrix-info"></p>
+      </div>
+      <div class="matrix-grid">
+        <div class="matrix-container">
+          <table id="matrix" aria-describedby="matrix-info">
+            <thead><tr><th scope="col">Follow-up</th><th scope="col">Neither</th><th scope="col">Noise</th><th scope="col">Group</th><th scope="col">Both</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <div class="matrix-footer">
+            <button type="button" data-scenario="all">All 12 conditions</button>
+            <span><span class="loss">− Lower</span><span class="gain">+ Higher</span></span>
+          </div>
+        </div>
+        <div class="slice" aria-live="polite" aria-atomic="true">
+          <h3 id="slice-title"></h3>
+          <p id="slice-result"></p>
+          <p id="slice-events"></p>
+          <p id="slice-group"></p>
+          <a href="#curves">View selected curves ↑</a>
+        </div>
+      </div>
+      <details>
+        <summary>What changed between simulations?</summary>
+        <p>Short independent follow-up ends sooner by chance. Short selective follow-up ends sooner for certain risk profiles. Added noise makes measurements less precise. The artificial subgroup has a 5% chance of membership, shifted measurements and a higher event rate. Group membership is hidden from the selector.</p>
+        <p>Each draw has 10,000 unlabelled source profiles, 62 training records and 2,000 separate test profiles. The 12 conditions share the same underlying draw. We average the paired differences within each draw before computing uncertainty across draws.</p>
+        <p>Eight principal components summarize 64 fictional measurements. The same ridge Cox model learns from the reviewed records under each rule. With too few observed events, it assigns the same score to everyone. These fits stay in the averages.</p>
+        <p id="slice-fits"></p>
+      </details>
+    </section>
+
+    <section class="panel changes" id="changes" aria-labelledby="changes-title">
+      <div class="change-copy">
+        <p class="kicker">Exploratory analysis &nbsp; / &nbsp; Blend vs pooled</p>
+        <h2 id="changes-title">What does the average hide?</h2>
+        <p id="changes-counts"></p>
+        <p id="changes-overlap"></p>
+        <a href="#curves">Change the condition or budget ↑</a>
+      </div>
+      <div class="change-figure">
+        <h3 id="change-scope"></h3>
+        <p>Change in correctly ranked pairs per 1,000</p>
+        <svg id="changes-bars" viewBox="0 0 500 112" role="img" aria-labelledby="contribution-title"></svg>
+        <dl class="change-totals">
+          <div><dt>Net change</dt><dd id="change-net"></dd></div>
+          <div><dt>Mean absolute change</dt><dd id="change-abs"></dd></div>
+        </dl>
+      </div>
+      <p class="footnote">This comparison always uses pooling and complete simulated times. Each bar averages over all comparisons, counting zero when the change goes the other way. Subtract the loss magnitude from the gain for the net change. Add them for the mean absolute change. The same underlying draws appear in multiple conditions.</p>
+    </section>
+
+    <section id="decision" class="panel decision" aria-labelledby="decision-title">
+      <div>
+        <p class="kicker">Fixed study decision &nbsp; / &nbsp; 38 of 62 reviews</p>
+        <h2 id="decision-title">Can we justify 24 fewer reviews?</h2>
+        <p class="verdict" id="verdict"></p>
+        <p>We set two targets before running the study. The blend had to gain over 0.005 against random selection and lose less than 0.010 against full review. Each interval had to lie entirely above its target.</p>
+        <p class="primary-result" id="primary-result"></p>
+      </div>
+      <div id="gates"></div>
+      <p class="footnote">This decision always uses all 12 conditions and complete simulated times. Its simultaneous 95% intervals account for nine planned comparisons. The pointwise intervals above describe one comparison at a time. Selecting a favourable condition after the study cannot change the decision.</p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Research demonstration only. Simulations cannot establish individual cancer risk or clinical utility.</p>
+    <div><a href="index.html">Study home</a><a href="../reports/STEP15.md">Validation report</a><a href="../reports/STEP16.md">Cohort audit</a><a href="../reports/STEP17.md">Gains and losses</a></div>
+  </div>
+</footer>
+</body>
+</html>

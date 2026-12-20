@@ -1,0 +1,18 @@
+{
+  "version": "GSE26549-GSE305747-shared-ranks-v1",
+  "source": "GSE26549",
+  "source_baseline": 62,
+  "source_symbols": 19036,
+  "reference_file": "GSE305747_s40_preprocessed.txt.gz",
+  "reference_libraries": 40,
+  "reference_rows": 25275,
+  "common_symbols": 11879,
+  "common_members": [188, 150],
+  "pathways": ["HALLMARK_E2F_TARGETS", "HALLMARK_INFLAMMATORY_RESPONSE"],
+  "min_members": 20,
+  "min_fraction": 0.7,
+  "extreme_flag": -100,
+  "bootstrap_draws": 1000,
+  "external_outcomes_allowed": false,
+  "external_predictions_allowed": false
+}

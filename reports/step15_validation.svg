@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="676" viewBox="0 0 1100 676" role="img" aria-labelledby="title desc">
+<title id="title">How much does blending improve simulated event ranking?</title>
+<desc id="desc">Each row compares blending with the named reference. Dots are mean changes per thousand pairs. Lines are simultaneous 95% intervals. Diamonds mark the required lower limits. The accompanying table gives exact estimates.</desc>
+<rect width="1100" height="676" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="36" fill="#006c62" font-size="14" font-weight="700" text-anchor="start">ONCOPREDICT   /   STEP 15     •     SIMULATION</text>
+<text x="34" y="77" fill="#142d43" font-size="29" font-weight="700" text-anchor="start">Does blending improve the ranking of future events?</text>
+<text x="34" y="108" fill="#4b6275" font-size="18" font-weight="400" text-anchor="start">Change in correctly ordered pairs per 1,000    ·    800 fresh draws    ·    Positive values favour the blend</text>
+<text x="34" y="155" fill="#142d43" font-size="16" font-weight="700" text-anchor="start">Reference</text>
+<text x="858" y="155" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">Mean</text>
+<text x="943" y="155" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">Target</text>
+<text x="974" y="155" fill="#142d43" font-size="16" font-weight="700" text-anchor="start">Result</text>
+<rect x="20" y="170" width="1060" height="44" fill="#eaf1f6" rx="5"/>
+<rect x="20" y="395" width="1060" height="44" fill="#eaf1f6" rx="5"/>
+<rect x="20" y="485" width="1060" height="44" fill="#eaf1f6" rx="5"/>
+<text x="303.0" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">−15</text>
+<line x1="303.0" y1="169" x2="303.0" y2="575" stroke="#d1dae3" stroke-width="1" stroke-linecap="round"/>
+<text x="399.6" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">−10</text>
+<line x1="399.6" y1="169" x2="399.6" y2="575" stroke="#d1dae3" stroke-width="1" stroke-linecap="round"/>
+<text x="496.2" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">−5</text>
+<line x1="496.2" y1="169" x2="496.2" y2="575" stroke="#d1dae3" stroke-width="1" stroke-linecap="round"/>
+<text x="592.8" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">0</text>
+<line x1="592.8" y1="169" x2="592.8" y2="575" stroke="#879bad" stroke-width="1.8" stroke-linecap="round"/>
+<text x="689.4" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">+5</text>
+<line x1="689.4" y1="169" x2="689.4" y2="575" stroke="#d1dae3" stroke-width="1" stroke-linecap="round"/>
+<text x="786.0" y="155" fill="#4b6275" font-size="15" font-weight="400" text-anchor="middle">+10</text>
+<line x1="786.0" y1="169" x2="786.0" y2="575" stroke="#d1dae3" stroke-width="1" stroke-linecap="round"/>
+<text x="34" y="197" fill="#142d43" font-size="17" font-weight="700" text-anchor="start">Pooled</text>
+<line x1="587.55" y1="192" x2="598.84" y2="192" stroke="#ae481c" stroke-width="3" stroke-linecap="round"/>
+<line x1="587.55" y1="187" x2="587.55" y2="197" stroke="#ae481c" stroke-width="2" stroke-linecap="round"/>
+<line x1="598.84" y1="187" x2="598.84" y2="197" stroke="#ae481c" stroke-width="2" stroke-linecap="round"/>
+<circle cx="593.19" cy="192" r="5.5" fill="#ae481c"/>
+<path d="M 689.4 173 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="197" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+0.02</text>
+<text x="943" y="197" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">+5.00</text>
+<text x="974" y="197" fill="#ae481c" font-size="16" font-weight="700" text-anchor="start">Below</text>
+<text x="34" y="242" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Feature-only</text>
+<line x1="586.23" y1="237" x2="614.17" y2="237" stroke="#ae481c" stroke-width="3" stroke-linecap="round"/>
+<line x1="586.23" y1="232" x2="586.23" y2="242" stroke="#ae481c" stroke-width="2" stroke-linecap="round"/>
+<line x1="614.17" y1="232" x2="614.17" y2="242" stroke="#ae481c" stroke-width="2" stroke-linecap="round"/>
+<circle cx="600.2" cy="237" r="5.5" fill="#ae481c"/>
+<path d="M 689.4 218 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="242" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+0.38</text>
+<text x="943" y="242" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">+5.00</text>
+<text x="974" y="242" fill="#ae481c" font-size="16" font-weight="700" text-anchor="start">Below</text>
+<text x="34" y="287" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Individual</text>
+<line x1="614.69" y1="282" x2="664.51" y2="282" stroke="#006c62" stroke-width="3" stroke-linecap="round"/>
+<line x1="614.69" y1="277" x2="614.69" y2="287" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<line x1="664.51" y1="277" x2="664.51" y2="287" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="639.6" cy="282" r="5.5" fill="#006c62"/>
+<path d="M 592.8 263 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="287" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+2.42</text>
+<text x="943" y="287" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">0</text>
+<text x="974" y="287" fill="#006c62" font-size="16" font-weight="700" text-anchor="start">Above</text>
+<text x="34" y="332" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Random</text>
+<line x1="664.85" y1="327" x2="759.27" y2="327" stroke="#486585" stroke-width="3" stroke-linecap="round"/>
+<line x1="664.85" y1="322" x2="664.85" y2="332" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<line x1="759.27" y1="322" x2="759.27" y2="332" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<circle cx="712.06" cy="327" r="5.5" fill="#486585"/>
+<path d="M 689.4 308 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="332" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+6.17</text>
+<text x="943" y="332" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">+5.00</text>
+<text x="974" y="332" fill="#486585" font-size="16" font-weight="700" text-anchor="start">Unclear</text>
+<text x="34" y="377" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">All 62 records</text>
+<line x1="366.59" y1="372" x2="423.12" y2="372" stroke="#486585" stroke-width="3" stroke-linecap="round"/>
+<line x1="366.59" y1="367" x2="366.59" y2="377" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<line x1="423.12" y1="367" x2="423.12" y2="377" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<circle cx="394.86" cy="372" r="5.5" fill="#486585"/>
+<path d="M 399.6 353 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="377" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">−10.25</text>
+<text x="943" y="377" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">−10.00</text>
+<text x="974" y="377" fill="#486585" font-size="16" font-weight="700" text-anchor="start">Unclear</text>
+<text x="34" y="422" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Individual · selective only</text>
+<line x1="606.22" y1="417" x2="751.62" y2="417" stroke="#006c62" stroke-width="3" stroke-linecap="round"/>
+<line x1="606.22" y1="412" x2="606.22" y2="422" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<line x1="751.62" y1="412" x2="751.62" y2="422" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="678.92" cy="417" r="5.5" fill="#006c62"/>
+<path d="M 592.8 398 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="422" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+4.46</text>
+<text x="943" y="422" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">0</text>
+<text x="974" y="422" fill="#006c62" font-size="16" font-weight="700" text-anchor="start">Above</text>
+<text x="34" y="467" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Individual · all three shifts</text>
+<line x1="603.12" y1="462" x2="700.25" y2="462" stroke="#006c62" stroke-width="3" stroke-linecap="round"/>
+<line x1="603.12" y1="457" x2="603.12" y2="467" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<line x1="700.25" y1="457" x2="700.25" y2="467" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="651.69" cy="462" r="5.5" fill="#006c62"/>
+<path d="M 592.8 443 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="467" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+3.05</text>
+<text x="943" y="467" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">0</text>
+<text x="974" y="467" fill="#006c62" font-size="16" font-weight="700" text-anchor="start">Above</text>
+<text x="34" y="512" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Pooled · curve area</text>
+<line x1="590.19" y1="507" x2="595.75" y2="507" stroke="#486585" stroke-width="3" stroke-linecap="round"/>
+<line x1="590.19" y1="502" x2="590.19" y2="512" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<line x1="595.75" y1="502" x2="595.75" y2="512" stroke="#486585" stroke-width="2" stroke-linecap="round"/>
+<circle cx="592.97" cy="507" r="5.5" fill="#486585"/>
+<path d="M 592.8 488 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="512" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+0.01</text>
+<text x="943" y="512" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">0</text>
+<text x="974" y="512" fill="#486585" font-size="16" font-weight="700" text-anchor="start">Unclear</text>
+<text x="34" y="557" fill="#142d43" font-size="17" font-weight="400" text-anchor="start">Pooled · within subgroup</text>
+<line x1="588.91" y1="552" x2="606.05" y2="552" stroke="#006c62" stroke-width="3" stroke-linecap="round"/>
+<line x1="588.91" y1="547" x2="588.91" y2="557" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<line x1="606.05" y1="547" x2="606.05" y2="557" stroke="#006c62" stroke-width="2" stroke-linecap="round"/>
+<circle cx="597.48" cy="552" r="5.5" fill="#006c62"/>
+<path d="M 399.6 533 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="858" y="557" fill="#142d43" font-size="16" font-weight="700" text-anchor="end">+0.24</text>
+<text x="943" y="557" fill="#4b6275" font-size="16" font-weight="400" text-anchor="end">−10.00</text>
+<text x="974" y="557" fill="#006c62" font-size="16" font-weight="700" text-anchor="start">Above</text>
+<line x1="33" y1="597" x2="1066" y2="597" stroke="#cad6dd" stroke-width="1" stroke-linecap="round"/>
+<path d="M 42 616 l 6 6 -6 6 -6 -6 z" fill="white" stroke="#142d43" stroke-width="1.8"/>
+<text x="59" y="628" fill="#142d43" font-size="16" font-weight="400" text-anchor="start">Target</text>
+<line x1="157" y1="622" x2="190" y2="622" stroke="#142d43" stroke-width="3" stroke-linecap="round"/>
+<circle cx="173" cy="622" r="5" fill="#142d43"/>
+<text x="203" y="628" fill="#142d43" font-size="16" font-weight="400" text-anchor="start">Mean and simultaneous 95% interval</text>
+<text x="539" y="628" fill="#4b6275" font-size="16" font-weight="400" text-anchor="start">Above requires the entire interval to exceed the target.</text>
+<text x="34" y="654" fill="#4b6275" font-size="15" font-weight="400" text-anchor="start">38 reviews unless labelled otherwise. Curve area averages the gain from 13 to 62 reviews. All profiles are fictional.</text>
+</g>
+</svg>

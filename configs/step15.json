@@ -1,0 +1,32 @@
+{
+  "version": "frozen-validation-v1",
+  "seed_offset": 1011700,
+  "draws": 800,
+  "conditions": ["base", "independent", "selective"],
+  "noise": [0, 1],
+  "rare": [0, 1],
+  "policies": ["random", "static", "pooled", "individual", "blend"],
+  "pool": 62,
+  "test": 2000,
+  "budgets": [4, 7, 13, 25, 38, 50, 62],
+  "prefix": 13,
+  "primary_budget": 38,
+  "primary_reference": "pooled",
+  "endpoint": "truth",
+  "thresholds": {
+    "pooled": 0.005,
+    "static": 0.005,
+    "individual": 0.0,
+    "random": 0.005,
+    "full": -0.010,
+    "selective": 0.0,
+    "joint": 0.0,
+    "area": 0.0,
+    "subgroup": -0.010
+  },
+  "alpha": 0.05,
+  "large_loss": 0.020,
+  "blend_sha256": "2395674921981635b7ff299ea04ed57e71022740e3c0ad5fda9c36ed15a15187",
+  "oracle": false,
+  "external_scoring": false
+}

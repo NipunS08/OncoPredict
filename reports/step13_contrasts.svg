@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1170 994" role="img" aria-labelledby="t d">
+<title id="t">Which part of adaptive selection changed the ranking?</title>
+<desc id="d">Adaptive minus feature-only concordance per 1,000 pairs. The candidate forecast has a negative contribution with original and short selective follow-up. The other components have intervals spanning zero.</desc>
+<rect width="1170" height="994" fill="#fbfcfe"/>
+<g font-family="system-ui,sans-serif" fill="#18334b">
+<text x="28" y="44" font-size="27" font-weight="700">Which part of adaptive selection changed the ranking?</text>
+<text x="28" y="78" font-size="17">Change in correct rankings per 1,000 pairs · 38 reviews · 800 matched simulations</text>
+<text x="31" y="119" font-size="15" font-weight="600">Follow-up and component</text>
+<text x="846" y="119" font-size="15" font-weight="600">Mean [simultaneous 95% interval]</text>
+<rect x="16" y="138" width="1138" height="237" rx="8" fill="#edf3f8"/>
+<text x="31" y="164" font-size="18" font-weight="650">Original</text>
+<path d="M30 220 H1138" stroke="#bdcdd8"/>
+<path d="M315.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="315.0" y="119" text-anchor="middle" font-size="15">−10</text>
+<path d="M392.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="392.0" y="119" text-anchor="middle" font-size="15">−8</text>
+<path d="M469.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="469.0" y="119" text-anchor="middle" font-size="15">−6</text>
+<path d="M546.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="546.0" y="119" text-anchor="middle" font-size="15">−4</text>
+<path d="M623.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="623.0" y="119" text-anchor="middle" font-size="15">−2</text>
+<path d="M700.0 138 v237" stroke="#384f62" stroke-width="1.8"/>
+<text x="700.0" y="119" text-anchor="middle" font-size="15">0</text>
+<path d="M777.0 138 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="777.0" y="119" text-anchor="middle" font-size="15">+2</text>
+<text x="31" y="203" font-size="16" font-weight="600" fill="#18334b">Adaptive − feature-only</text>
+<path d="M551.95 198 H718.45 M551.95 193 v10 M718.45 193 v10" stroke="#18334b" stroke-width="3"/>
+<circle cx="635.20" cy="198" r="5.5" fill="#18334b" stroke="white" stroke-width="1.2"/>
+<text x="846" y="203" font-family="monospace" font-size="16">−1.68 [−3.85, +0.48]</text>
+<text x="31" y="250" font-size="16" font-weight="400" fill="#a14420">Candidate event forecast</text>
+<path d="M545.53 245 H690.79 M545.53 240 v10 M690.79 240 v10" stroke="#a14420" stroke-width="2.5"/>
+<circle cx="618.16" cy="245" r="5.5" fill="#a14420" stroke="white" stroke-width="1.2"/>
+<text x="846" y="250" font-family="monospace" font-size="16">−2.13 [−4.01, −0.24]</text>
+<text x="31" y="285" font-size="16" font-weight="400" fill="#14665f">Precision matrix</text>
+<path d="M679.32 280 H750.68 M679.32 275 v10 M750.68 275 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="715.00" cy="280" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="285" font-family="monospace" font-size="16">+0.39 [−0.54, +1.32]</text>
+<text x="31" y="320" font-size="16" font-weight="400" fill="#14665f">Pair margin</text>
+<path d="M686.44 315 H727.13 M686.44 310 v10 M727.13 310 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="706.78" cy="315" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="320" font-family="monospace" font-size="16">+0.18 [−0.35, +0.70]</text>
+<text x="31" y="355" font-size="16" font-weight="400" fill="#14665f">Pair observability</text>
+<path d="M677.84 350 H712.67 M677.84 345 v10 M712.67 345 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="695.26" cy="350" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="355" font-family="monospace" font-size="16">−0.12 [−0.58, +0.33]</text>
+<rect x="16" y="388" width="1138" height="237" rx="8" fill="#edf3f8"/>
+<text x="31" y="414" font-size="18" font-weight="650">Short independent</text>
+<path d="M30 470 H1138" stroke="#bdcdd8"/>
+<path d="M315.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M392.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M469.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M546.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M623.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M700.0 388 v237" stroke="#384f62" stroke-width="1.8"/>
+<path d="M777.0 388 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="31" y="453" font-size="16" font-weight="600" fill="#18334b">Adaptive − feature-only</text>
+<path d="M497.12 448 H733.22 M497.12 443 v10 M733.22 443 v10" stroke="#18334b" stroke-width="3"/>
+<circle cx="615.17" cy="448" r="5.5" fill="#18334b" stroke="white" stroke-width="1.2"/>
+<text x="846" y="453" font-family="monospace" font-size="16">−2.20 [−5.27, +0.86]</text>
+<text x="31" y="500" font-size="16" font-weight="400" fill="#a14420">Candidate event forecast</text>
+<path d="M526.27 495 H724.06 M526.27 490 v10 M724.06 490 v10" stroke="#a14420" stroke-width="2.5"/>
+<circle cx="625.16" cy="495" r="5.5" fill="#a14420" stroke="white" stroke-width="1.2"/>
+<text x="846" y="500" font-family="monospace" font-size="16">−1.94 [−4.51, +0.62]</text>
+<text x="31" y="535" font-size="16" font-weight="400" fill="#14665f">Precision matrix</text>
+<path d="M639.11 530 H738.03 M639.11 525 v10 M738.03 525 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="688.57" cy="530" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="535" font-family="monospace" font-size="16">−0.30 [−1.58, +0.99]</text>
+<text x="31" y="570" font-size="16" font-weight="400" fill="#14665f">Pair margin</text>
+<path d="M680.02 565 H727.28 M680.02 560 v10 M727.28 560 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="703.65" cy="565" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="570" font-family="monospace" font-size="16">+0.09 [−0.52, +0.71]</text>
+<text x="31" y="605" font-size="16" font-weight="400" fill="#14665f">Pair observability</text>
+<path d="M672.91 600 H722.66 M672.91 595 v10 M722.66 595 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="697.78" cy="600" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="605" font-family="monospace" font-size="16">−0.06 [−0.70, +0.59]</text>
+<rect x="16" y="638" width="1138" height="237" rx="8" fill="#edf3f8"/>
+<text x="31" y="664" font-size="18" font-weight="650">Short selective</text>
+<path d="M30 720 H1138" stroke="#bdcdd8"/>
+<path d="M315.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M392.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M469.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M546.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M623.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<path d="M700.0 638 v237" stroke="#384f62" stroke-width="1.8"/>
+<path d="M777.0 638 v237" stroke="#cfdae2" stroke-width="1"/>
+<text x="31" y="703" font-size="16" font-weight="600" fill="#18334b">Adaptive − feature-only</text>
+<path d="M371.98 698 H639.51 M371.98 693 v10 M639.51 693 v10" stroke="#18334b" stroke-width="3"/>
+<circle cx="505.75" cy="698" r="5.5" fill="#18334b" stroke="white" stroke-width="1.2"/>
+<text x="846" y="703" font-family="monospace" font-size="16">−5.05 [−8.52, −1.57]</text>
+<text x="31" y="750" font-size="16" font-weight="400" fill="#a14420">Candidate event forecast</text>
+<path d="M375.19 745 H615.18 M375.19 740 v10 M615.18 740 v10" stroke="#a14420" stroke-width="2.5"/>
+<circle cx="495.19" cy="745" r="5.5" fill="#a14420" stroke="white" stroke-width="1.2"/>
+<text x="846" y="750" font-family="monospace" font-size="16">−5.32 [−8.44, −2.20]</text>
+<text x="31" y="785" font-size="16" font-weight="400" fill="#14665f">Precision matrix</text>
+<path d="M669.18 780 H778.63 M669.18 775 v10 M778.63 775 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="723.90" cy="780" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="785" font-family="monospace" font-size="16">+0.62 [−0.80, +2.04]</text>
+<text x="31" y="820" font-size="16" font-weight="400" fill="#14665f">Pair margin</text>
+<path d="M675.03 815 H731.30 M675.03 810 v10 M731.30 810 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="703.17" cy="815" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="820" font-family="monospace" font-size="16">+0.08 [−0.65, +0.81]</text>
+<text x="31" y="855" font-size="16" font-weight="400" fill="#14665f">Pair observability</text>
+<path d="M652.75 850 H714.24 M652.75 845 v10 M714.24 845 v10" stroke="#14665f" stroke-width="2.5"/>
+<circle cx="683.49" cy="850" r="5.5" fill="#14665f" stroke="white" stroke-width="1.2"/>
+<text x="846" y="855" font-family="monospace" font-size="16">−0.43 [−1.23, +0.37]</text>
+<text x="29" y="915" font-size="16">The top row in each group shows the total difference. The four contributions below it add to that total before rounding.</text>
+<text x="29" y="946" font-size="16">Negative values favour the feature-only setting. Each contribution averages over all 24 orders of enabling the switches.</text>
+<text x="29" y="976" font-size="15" fill="#52677a">OncoPredict · Step 13 · Complete simulated event times · No clinical data</text></g></svg>

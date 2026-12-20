@@ -1,0 +1,15 @@
+{
+  "version": "synthetic-development-1",
+  "master": 701283,
+  "settings": ["null", "independent", "selective", "enriched"],
+  "target_censor": [0.6612903225806451, 0.70, 0.70, 0.80],
+  "n": 62,
+  "reference": 4096,
+  "outer": 160,
+  "boot": 1000,
+  "early": 199,
+  "larger": [124, 248],
+  "growth_reps": 400,
+  "time_unit": 0.01,
+  "external_scoring": false
+}

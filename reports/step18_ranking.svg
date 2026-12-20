@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="t d">
+<title id="t">Does ranking earlier events directly improve concordance?</title>
+<desc id="d">Eleven paired estimates with simultaneous 95% Monte Carlo intervals. Positive values favour the first method. Each orange diamond marks a prespecified threshold. The accompanying report tabulates all intervals and decisions.</desc>
+<rect width="1200" height="860" fill="#fff"/>
+<g font-family="system-ui, Helvetica, sans-serif">
+<text x="32" y="39" font-size="14" fill="#007464" font-weight="700" text-anchor="start">ONCOPREDICT    /    STEP 18     •     SYNTHETIC DATA</text>
+<text x="32" y="85" font-size="31" fill="#122e43" font-weight="700" text-anchor="start">Does ranking earlier events directly improve concordance?</text>
+<text x="32" y="117" font-size="17" fill="#425f73" font-weight="400" text-anchor="start">400 independent draws   ·   12 matched conditions   ·   38 feature-only reviews unless specified   ·   Complete event times</text>
+<path d="M32.00 150 L64.00 150" stroke="#007464" stroke-width="3"/>
+<circle cx="48" cy="150" r="5" fill="#007464"/>
+<text x="76" y="156" font-size="15" fill="#122e43" font-weight="400" text-anchor="start">Mean and simultaneous 95% interval</text>
+<path d="M399.00 143l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="416" y="156" font-size="15" fill="#122e43" font-weight="400" text-anchor="start">Decision threshold</text>
+<text x="1170" y="156" font-size="15" fill="#425f73" font-weight="500" text-anchor="end">Positive values favour the first method</text>
+<text x="32" y="198" font-size="15" fill="#425f73" font-weight="600" text-anchor="start">Comparison</text>
+<text x="650" y="185" font-size="14" fill="#425f73" font-weight="600" text-anchor="middle">Change in C × 1,000</text>
+<text x="1040" y="198" font-size="15" fill="#425f73" font-weight="600" text-anchor="middle">Change in C   [95% interval]</text>
+<text x="431.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">−12</text>
+<text x="504.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">−8</text>
+<text x="577.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">−4</text>
+<text x="650.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">0</text>
+<text x="723.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">4</text>
+<text x="796.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">8</text>
+<text x="869.0" y="207" font-size="14" fill="#425f73" font-weight="500" text-anchor="middle">12</text>
+<rect x="18" y="222" width="1164" height="34" rx="5" fill="#eaf1f5"/>
+<text x="32" y="245" font-size="16" fill="#122e43" font-weight="700" text-anchor="start">01    Changing the training objective</text>
+<path d="M431.00 256 L431.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M504.00 256 L504.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M577.00 256 L577.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M650.00 256 L650.00 456" stroke="#425f73" stroke-width="1.6"/>
+<path d="M723.00 256 L723.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M796.00 256 L796.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M869.00 256 L869.00 456" stroke="#dbe4e9" stroke-width="1"/>
+<text x="32" y="282" font-size="16" fill="#122e43" font-weight="650" text-anchor="start">Balanced − Cox</text>
+<path d="M619.02 276 L645.46 276" stroke="#007464" stroke-width="3"/>
+<path d="M619.02 270 L619.02 282" stroke="#007464" stroke-width="2"/>
+<path d="M645.46 270 L645.46 282" stroke="#007464" stroke-width="2"/>
+<circle cx="632.24" cy="276" r="5.3" fill="#007464"/>
+<path d="M741.25 266 L741.25 274" stroke="#b35914" stroke-width="1"/>
+<path d="M741.25 257l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="282" font-size="16" fill="#122e43" font-weight="600" text-anchor="middle">−0.00097   [−0.00170, −0.00025]</text>
+<text x="32" y="322" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − uniform pairs</text>
+<path d="M666.65 316 L736.82 316" stroke="#007464" stroke-width="3"/>
+<path d="M666.65 310 L666.65 322" stroke="#007464" stroke-width="2"/>
+<path d="M736.82 310 L736.82 322" stroke="#007464" stroke-width="2"/>
+<circle cx="701.73" cy="316" r="5.3" fill="#007464"/>
+<path d="M650.00 306 L650.00 314" stroke="#b35914" stroke-width="1"/>
+<path d="M650.00 297l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="322" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">+0.00283   [+0.00091, +0.00476]</text>
+<text x="32" y="362" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Neural ranking − neural Cox</text>
+<path d="M671.37 356 L707.17 356" stroke="#007464" stroke-width="3"/>
+<path d="M671.37 350 L671.37 362" stroke="#007464" stroke-width="2"/>
+<path d="M707.17 350 L707.17 362" stroke="#007464" stroke-width="2"/>
+<circle cx="689.27" cy="356" r="5.3" fill="#007464"/>
+<path d="M650.00 346 L650.00 354" stroke="#b35914" stroke-width="1"/>
+<path d="M650.00 337l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="362" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">+0.00215   [+0.00117, +0.00313]</text>
+<text x="32" y="402" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Neural ranking − balanced</text>
+<path d="M501.91 396 L566.14 396" stroke="#345d93" stroke-width="3"/>
+<path d="M501.91 390 L501.91 402" stroke="#345d93" stroke-width="2"/>
+<path d="M566.14 390 L566.14 402" stroke="#345d93" stroke-width="2"/>
+<circle cx="534.02" cy="396" r="5.3" fill="#345d93"/>
+<path d="M650.00 386 L650.00 394" stroke="#b35914" stroke-width="1"/>
+<path d="M650.00 377l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="402" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00636   [−0.00811, −0.00460]</text>
+<text x="32" y="442" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Neural ranking − Cox</text>
+<path d="M486.32 436 L546.21 436" stroke="#345d93" stroke-width="3"/>
+<path d="M486.32 430 L486.32 442" stroke="#345d93" stroke-width="2"/>
+<path d="M546.21 430 L546.21 442" stroke="#345d93" stroke-width="2"/>
+<circle cx="516.26" cy="436" r="5.3" fill="#345d93"/>
+<path d="M741.25 426 L741.25 434" stroke="#b35914" stroke-width="1"/>
+<path d="M741.25 417l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="442" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00733   [−0.00897, −0.00569]</text>
+<rect x="18" y="463" width="1164" height="34" rx="5" fill="#eaf1f5"/>
+<text x="32" y="486" font-size="16" fill="#122e43" font-weight="700" text-anchor="start">02    Changing the review strategy</text>
+<path d="M431.00 497 L431.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M504.00 497 L504.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M577.00 497 L577.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M650.00 497 L650.00 617" stroke="#425f73" stroke-width="1.6"/>
+<path d="M723.00 497 L723.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M796.00 497 L796.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M869.00 497 L869.00 617" stroke="#dbe4e9" stroke-width="1"/>
+<text x="32" y="523" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − Cox, average over budgets</text>
+<path d="M631.03 517 L650.60 517" stroke="#345d93" stroke-width="3"/>
+<path d="M631.03 511 L631.03 523" stroke="#345d93" stroke-width="2"/>
+<path d="M650.60 511 L650.60 523" stroke="#345d93" stroke-width="2"/>
+<circle cx="640.81" cy="517" r="5.3" fill="#345d93"/>
+<path d="M650.00 507 L650.00 515" stroke="#b35914" stroke-width="1"/>
+<path d="M650.00 498l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="523" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00050   [−0.00104, +0.00003]</text>
+<text x="32" y="563" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − Cox, pooled selection</text>
+<path d="M620.71 557 L646.15 557" stroke="#345d93" stroke-width="3"/>
+<path d="M620.71 551 L620.71 563" stroke="#345d93" stroke-width="2"/>
+<path d="M646.15 551 L646.15 563" stroke="#345d93" stroke-width="2"/>
+<circle cx="633.43" cy="557" r="5.3" fill="#345d93"/>
+<path d="M741.25 547 L741.25 555" stroke="#b35914" stroke-width="1"/>
+<path d="M741.25 538l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="563" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00091   [−0.00160, −0.00021]</text>
+<text x="32" y="603" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Change in gain, feature-only vs random</text>
+<path d="M635.79 597 L660.96 597" stroke="#345d93" stroke-width="3"/>
+<path d="M635.79 591 L635.79 603" stroke="#345d93" stroke-width="2"/>
+<path d="M660.96 591 L660.96 603" stroke="#345d93" stroke-width="2"/>
+<circle cx="648.37" cy="597" r="5.3" fill="#345d93"/>
+<path d="M650.00 587 L650.00 595" stroke="#b35914" stroke-width="1"/>
+<path d="M650.00 578l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="603" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00009   [−0.00078, +0.00060]</text>
+<rect x="18" y="624" width="1164" height="34" rx="5" fill="#eaf1f5"/>
+<text x="32" y="647" font-size="16" fill="#122e43" font-weight="700" text-anchor="start">03    Testing the review budget</text>
+<path d="M431.00 658 L431.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M504.00 658 L504.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M577.00 658 L577.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M650.00 658 L650.00 778" stroke="#425f73" stroke-width="1.6"/>
+<path d="M723.00 658 L723.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M796.00 658 L796.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<path d="M869.00 658 L869.00 778" stroke="#dbe4e9" stroke-width="1"/>
+<text x="32" y="684" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − balanced, random selection</text>
+<path d="M717.52 678 L840.91 678" stroke="#345d93" stroke-width="3"/>
+<path d="M717.52 672 L717.52 684" stroke="#345d93" stroke-width="2"/>
+<path d="M840.91 672 L840.91 684" stroke="#345d93" stroke-width="2"/>
+<circle cx="779.22" cy="678" r="5.3" fill="#345d93"/>
+<path d="M741.25 668 L741.25 676" stroke="#b35914" stroke-width="1"/>
+<path d="M741.25 659l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="684" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">+0.00708   [+0.00370, +0.01046]</text>
+<text x="32" y="724" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − balanced with all 62</text>
+<path d="M458.92 718 L535.71 718" stroke="#345d93" stroke-width="3"/>
+<path d="M458.92 712 L458.92 724" stroke="#345d93" stroke-width="2"/>
+<path d="M535.71 712 L535.71 724" stroke="#345d93" stroke-width="2"/>
+<circle cx="497.31" cy="718" r="5.3" fill="#345d93"/>
+<path d="M467.50 708 L467.50 716" stroke="#b35914" stroke-width="1"/>
+<path d="M467.50 699l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="724" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00837   [−0.01047, −0.00626]</text>
+<text x="32" y="764" font-size="16" fill="#122e43" font-weight="400" text-anchor="start">Balanced − Cox with all 62</text>
+<path d="M436.79 758 L515.44 758" stroke="#345d93" stroke-width="3"/>
+<path d="M436.79 752 L436.79 764" stroke="#345d93" stroke-width="2"/>
+<path d="M515.44 752 L515.44 764" stroke="#345d93" stroke-width="2"/>
+<circle cx="476.12" cy="758" r="5.3" fill="#345d93"/>
+<path d="M467.50 748 L467.50 756" stroke="#b35914" stroke-width="1"/>
+<path d="M467.50 739l7 7 -7 7 -7 -7Z" stroke="white" stroke-width="1.4" fill="#b35914"/>
+<text x="1040" y="764" font-size="16" fill="#122e43" font-weight="400" text-anchor="middle">−0.00953   [−0.01168, −0.00737]</text>
+<text x="32" y="816" font-size="16" fill="#425f73" font-weight="400" text-anchor="start">Cox and balanced refer to the linear models. Balanced gives each eligible event the same total weight.</text>
+<text x="32" y="841" font-size="15" fill="#425f73" font-weight="400" text-anchor="start">The scale at the top uses thousandths. The numbers on the right are in concordance units. All results apply to this simulator.</text>
+</g></svg>

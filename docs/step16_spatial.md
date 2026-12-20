@@ -1,0 +1,18 @@
+# Step 16 · Can the spatial studies supply time to invasive oral cancer?
+
+**15 December 2026 · Keep both studies unscored.** Public evidence narrows the interpretation of the discovery cohort. Neither study supplies a verified link from each eligible index sample to an event flag and elapsed time. The [cohort assignments](../configs/cohort_roles.tsv) remain unchanged.
+
+## GSE351967 · Xenium
+
+**Published evidence.** [Qiu et al., SITC 2026 abstract 79](https://doi.org/10.1136/jitc-2026-sitc2026.0079) ([indexed abstract text](https://openalex.org/works/W7225165133)) describe 32 people, a 480-gene panel, 23 progressors with a median 7.9 years to cancer and nine nonprogressors with median follow-up of 14.9 years. The [conference account](https://www.sitcancer.org/blogs/keegan-mager/2026/11/07/sitc-2026-science-coverage-nov-6) describes invasive oral squamous cell carcinoma and follow-up after dysplasia diagnosis. The abstract counts 169 specimens. The [GEO design and processing notes](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE351nnn/GSE351967/matrix/GSE351967-GPL33762_series_matrix.txt.gz) count 156 discovery samples and describe filtered analysis objects. The specimen difference remains unexplained.
+
+**Independent checks.** Using the [pinned metadata ranges](../configs/spatial_ranges.tsv) from the [two GEO objects](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE351nnn/GSE351967/suppl/), we counted each key once within release. For timing we used only the unique numeric value at `first_dys`. We checked for cancer tissue separately to audit group meaning.
+
+- Discovery has 16 P, seven LP and nine NP keys. All 23 P or LP keys have a first dysplasia value. Their combined median is 7.8685. Cancer tissue appears for 13 P, six LP and zero NP keys. Three NP keys lack an explicit first dysplasia. The six available NP values have median 15.11, so the abstract's nine-person summary cannot be reproduced from this subset.
+- Across discovery and validation, all 50 eligible field values multiplied by 365 fall within 0.000000001 of an integer. This supports a years scale derived from days. The 21-key validation release has a different panel and lacks LP. The abstract does not establish its coding.
+
+**Interpretation.** P and LP together plausibly denote progression in discovery. Neither numerical agreement nor later tissue establishes the meaning of LP, the first invasive event at the index site, whether diagnosis coincided with the profiled biopsy, or the last observation rule for NP. Searches by accession, authors and exact field names found no public manuscript, preprint or software dictionary explicitly defining `P_LP_NP` and `years_until_event_update`. Keep the fields isolated. Even confirmed labels would require a [separate panel design](../reports/FOLLOWUP_AUDIT.md#new-lead-in-the-spatial-data).
+
+## GSE347584 · Toronto GeoMx
+
+[Lavoie et al., preprint v1, Methods](https://www.biorxiv.org/content/10.64898/2026.01.07.697832v1.full) required same-site serial biopsies. Progressors developed carcinoma at least six months after initial biopsy. Nonprogressors had stable dysplasia grade and no carcinoma for at least 60 months. These are eligibility thresholds. The [published abstract](https://pubmed.ncbi.nlm.nih.gov/42808889/) reports 24 progressing and 23 matched nonprogressing cases. The [GEO region table](https://ftp.ncbi.nlm.nih.gov/geo/series/GSE347nnn/GSE347584/suppl/GSE347584_metadata.csv.gz) lacks elapsed times and explicit progression flags. Reconcile the 37 quality-filtered baseline keys with the study groups and obtain documented event or censoring intervals before reconsideration. Never assign 60 months to every control or infer nonprogression from absent tumour tissue.

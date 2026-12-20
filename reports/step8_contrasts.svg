@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 642" role="img" aria-labelledby="title desc">
+<title id="title">Proposed policy minus coverage at 60% review</title>
+<desc id="desc">Points are the mean paired differences in concordance multiplied by 1,000. Lines show 95% Monte Carlo intervals. The primary interval includes zero. Data are tabulated in the report.</desc>
+<rect width="1100" height="642" fill="#ffffff"/>
+<g font-family="system-ui, sans-serif" fill="#142f44">
+<text x="32" y="43" font-size="26" font-weight="700">Does the new rule improve the ranking?</text>
+<text x="32" y="77" font-size="17">Proposed minus coverage at 60% review  ·  Mean change in concordance × 1,000</text>
+<rect x="17" y="133" width="1066" height="47" rx="6" fill="#e0f2ef"/>
+<text x="32" y="117" font-size="15" font-weight="600">Simulation setting</text>
+<text x="818" y="117" font-size="15" font-weight="600">Mean [95% simulation interval]</text>
+<path d="M246.00 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="246.00" y="117" font-size="15" text-anchor="middle">-6</text>
+<path d="M312.88 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="312.88" y="117" font-size="15" text-anchor="middle">-4</text>
+<path d="M379.75 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="379.75" y="117" font-size="15" text-anchor="middle">-2</text>
+<path d="M446.62 131 V551" stroke="#31495c" stroke-width="2"/>
+<text x="446.62" y="117" font-size="15" text-anchor="middle">0</text>
+<path d="M513.50 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="513.50" y="117" font-size="15" text-anchor="middle">2</text>
+<path d="M580.38 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="580.38" y="117" font-size="15" text-anchor="middle">4</text>
+<path d="M647.25 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="647.25" y="117" font-size="15" text-anchor="middle">6</text>
+<path d="M714.12 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="714.12" y="117" font-size="15" text-anchor="middle">8</text>
+<path d="M781.00 131 V551" stroke="#d5e0e7" stroke-width="1"/>
+<text x="781.00" y="117" font-size="15" text-anchor="middle">10</text>
+<text x="32" y="162" font-size="17" font-weight="700">Heavy censoring</text>
+<path d="M424.76 156 H717.57 M424.76 150 v12 M717.57 150 v12" stroke="#006356" stroke-width="2.6"/>
+<circle cx="571.17" cy="156" r="6.5" fill="#006356" stroke="white" stroke-width="1.4"/>
+<text x="818" y="162" font-family="monospace" font-size="16">+3.72 [-0.65, +8.10]</text>
+<text x="32" y="208" font-size="17" font-weight="450">No signal</text>
+<path d="M408.63 202 H457.11 M408.63 196 v12 M457.11 196 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="432.87" cy="202" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="208" font-family="monospace" font-size="16">-0.41 [-1.14, +0.31]</text>
+<text x="32" y="254" font-size="17" font-weight="450">Linear</text>
+<path d="M512.24 248 H730.29 M512.24 242 v12 M730.29 242 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="621.27" cy="248" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="254" font-family="monospace" font-size="16">+5.22 [+1.96, +8.48]</text>
+<text x="32" y="300" font-size="17" font-weight="450">Strong signal</text>
+<path d="M483.66 294 H577.23 M483.66 288 v12 M577.23 288 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="530.44" cy="294" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="300" font-family="monospace" font-size="16">+2.51 [+1.11, +3.91]</text>
+<text x="32" y="346" font-size="17" font-weight="450">Selective censoring</text>
+<path d="M405.31 340 H648.61 M405.31 334 v12 M648.61 334 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="526.96" cy="340" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="346" font-family="monospace" font-size="16">+2.40 [-1.24, +6.04]</text>
+<text x="32" y="392" font-size="17" font-weight="450">Rare subgroup</text>
+<path d="M435.17 386 H655.08 M435.17 380 v12 M655.08 380 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="545.12" cy="386" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="392" font-family="monospace" font-size="16">+2.95 [-0.34, +6.23]</text>
+<text x="32" y="438" font-size="17" font-weight="450">Crossing hazards</text>
+<path d="M300.39 432 H636.88 M300.39 426 v12 M636.88 426 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="468.64" cy="432" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="438" font-family="monospace" font-size="16">+0.66 [-4.37, +5.69]</text>
+<text x="32" y="484" font-size="17" font-weight="450">Event enrichment</text>
+<path d="M424.53 478 H698.19 M424.53 472 v12 M698.19 472 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="561.36" cy="478" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="484" font-family="monospace" font-size="16">+3.43 [-0.66, +7.52]</text>
+<text x="32" y="530" font-size="17" font-weight="450">Follow-up shift</text>
+<path d="M422.85 524 H716.75 M422.85 518 v12 M716.75 518 v12" stroke="#315d88" stroke-width="2.6"/>
+<circle cx="569.80" cy="524" r="6.5" fill="#315d88" stroke="white" stroke-width="1.4"/>
+<text x="818" y="530" font-family="monospace" font-size="16">+3.68 [-0.71, +8.08]</text>
+<text x="246" y="576" font-size="15">← Favours coverage</text>
+<text x="781" y="576" font-size="15" text-anchor="end">Favours proposed →</text>
+<text x="32" y="617" font-size="16">400 independent experiments per row. Only heavy censoring was primary. Intervals measure simulation error.</text>
+</g></svg>

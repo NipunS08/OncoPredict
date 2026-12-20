@@ -1,0 +1,4 @@
+file	sha256	url
+GSE26549_series_matrix.txt.gz	fe5ae24aafc2a2c479d08b5f7ec795c2b0c544189fd8c410e31d767493928388	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE26nnn/GSE26549/matrix/GSE26549_series_matrix.txt.gz
+GPL6244.annot.gz	99ee70f87e02c75ff1c8dc57b6c40c0482c7ef2760e004301315ac34344ac6dc	https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6244/annot/GPL6244.annot.gz
+h.all.v2025.1.Hs.symbols.gmt	f22066af72e215ccb7b89d88e492c07e1eef17534c2ca7b0f9902cfecbbdd8e9	https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2025.1.Hs/h.all.v2025.1.Hs.symbols.gmt

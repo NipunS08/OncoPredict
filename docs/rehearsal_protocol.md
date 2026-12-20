@@ -1,0 +1,28 @@
+# Step 5 preparation · Synthetic validation rehearsal
+
+**14 December 2026 · Numerical experiment only.** [Step 4](../reports/BUDGET.md) found an imprecise difference at 60% review. All [external cohort assignments](../configs/cohort_roles.tsv) currently exclude survival scoring. This rehearsal checks software, pairing and uncertainty with known simulated mechanisms. It neither selects nor tests a real external cohort. No gene expression files, follow-up ledgers, participant identifiers, external requests or clinical predictions enter this workflow. The [separate status question](status_only_protocol.md) remains unresolved.
+
+## Freeze before evaluating
+
+1. Apply the current eligibility check. Require the [settings](../configs/rehearsal.json) to specify synthetic work only. Use the existing [survival generator](../src/oncopredict/simulation.py) with a new master seed of 50617. No inputs may be supplied by URL, uploaded patient record or command-line data path. Record hashes for the source code and settings.
+2. Generate two independent training pools of 62 synthetic people. The first uses a linear log-hazard and heavy independent censoring (approximately 70%). The second is a null control with no predictive signal and about 50% censoring. Inputs are two synthetic real-valued predictors, not measured molecular profiles. Use the same correlated feature generator as Step 4.
+3. Fit the four Step 4 selectors at 40%, 60% and 80%, with a shared 100% model. Use the existing five initial permutations, a common ceil-rounded 20% start (13), one charge per distinct reviewed record and the same Cox fit, coverage and order-committee settings. The partial budgets are 25, 38 and 50. Full review is 62. Scaling may use only the training pool. Preserve failed partial fits as constant scores and count them. A failed full reference would prevent substantive interpretation. Do not tune.
+4. Persist both frozen bundles with scaling, model names, coefficients, checksums and aggregate logs. A later stage verifies the bundles from disk before drawing independent test patients. These synthetic objects have no patient-facing use. Never substitute biological files or the original study's learned coefficients in the rehearsal.
+
+## Four held-out illustrations
+
+Use distinct reproducible simulation streams for training, evaluation, test resampling, large-sample reference estimation and repeated interval checks. Generate 120 new test observations in each illustration. Apply the heavy-censoring training bundle under matched conditions, under selective censoring coupled to latent risk, and under hazards whose feature effects reverse after time 0.5. Apply the null bundle to an independent null cohort. The latter two shifted mechanisms change more than one feature of the data distribution. They are stress tests, not causal comparisons.
+
+All policies, budgets and starts share the **same test participants** within each illustration. Freeze coefficients, compute rankings from test features alone, then evaluate with observed time and status. Strict concordance compares an earlier event with a strictly longer observation and gives half for tied predictions. Average concordances across starts, keeping the shared full reference. The principal contrast is mean coverage at 60% minus full review. Also show every method's change from full review and coverage minus random at 60%. Do not pick a winning model, use a clinical threshold or infer performance in humans. Treat a full reference at or below 0.55 as weak.
+
+Bootstrap test people with replacement 2,000 times. Apply the **same multiplicity vector** to every policy and start per draw, weight pairs by the product of patient multiplicities, and exclude self-pairs and tied times. Omit draws with no comparable observations and report their count. Fail if the original test cohort or all draws are unscorable. Within each valid draw take differences before calculating 2.5th and 97.5th percentiles. These intervals describe test sampling conditional on one trained set of models, including fixed starts. They omit development and acquisition uncertainty. The [Step 4 retraining bootstrap](budget_protocol.md) asks a different question.
+
+## Does this interval work in a known setting?
+
+Fix the first training bundle. Estimate the population difference for coverage at 60% versus full review in the **matched** heavy-censoring mechanism using 200 independent reference batches of 2,000 people. Report the batch mean and Monte Carlo standard error (sample SD divided by the square root of 200). This approximation has simulation error and finite-batch ratio bias. Use the same strict metric for each start.
+
+Draw 200 fresh test cohorts at each of 60, 120 and 240 people. For each, compute 500 paired test bootstrap replicates. Report evaluable cohorts and draws, observed event counts, mean estimated difference, empirical SD, median interval width, fraction of intervals containing the independent reference estimate, and Monte Carlo error on that fraction. For reference sensitivity also count coverage for the reference mean shifted by ±1.96 reference standard errors. These are checks on one training draw and one generator. They cannot supply a minimum real-world sample size, a clinically acceptable loss, or general interval coverage guarantees.
+
+## Exit rule
+
+Rebuild all frozen coefficients from synthetic inputs, reproduce all four demonstrations, verify calibration arithmetic and refit deterministic calibration examples offline. Keep reporting the real external test as **blocked**. The rehearsal cannot establish external validity, prove label savings or authorize use of any patient records.

@@ -1,0 +1,16 @@
+{
+  "version": "synthetic-transfer-v1",
+  "base_seed": 931701,
+  "initialization_offset": 4000000,
+  "replicates": 100,
+  "primary": ["nonlinear", "pretrained", "scratch"],
+  "architecture": [64, 32, 8, 1],
+  "source_steps": 60,
+  "source_lr": 0.01,
+  "target_steps": 20,
+  "target_lr": 0.002,
+  "slow_lr": 0.0002,
+  "l2": 0.001,
+  "ridge": 1.0,
+  "real_records": 0
+}

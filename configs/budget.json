@@ -1,0 +1,22 @@
+{
+  "version": "GSE26549-review-budget-v1",
+  "source": "GSE26549",
+  "reference_sha256": "38a982dd1533df6c2570145d2c3855cc5f0fde11e29b63eed93140bb0bbb2cfd",
+  "policies": ["random", "coverage", "diversity", "order"],
+  "principal_policy": "coverage",
+  "principal_reference": "original",
+  "review_percent": 60,
+  "reference_percent": 100,
+  "tolerances": [0.01, 0.02, 0.03],
+  "provisional_tolerance": 0.02,
+  "full_guard": 0.55,
+  "max_fit_failure": 0.25,
+  "max_unscorable": 0.10,
+  "bootstraps": 1000,
+  "adaptive_bootstraps": 250,
+  "simulation_repetitions": 200,
+  "simulation_pool_sizes": [42, 60],
+  "simulation_test_size": 2000,
+  "simulation_scenarios": ["null", "linear", "heavy", "rare", "selective", "crossing", "enrichment"],
+  "external_scoring": false
+}
