@@ -6,9 +6,9 @@ import hashlib
 import re
 from html.parser import HTMLParser
 
+from .blend_analysis import analyze
 from .lab import LAB, render
-from .step9 import require
-from .step15_analysis import analyze
+from .pretraining import require
 from .synthetic import ROOT
 
 OUTPUT = ROOT / "reports/OncoPredict.html"
@@ -100,14 +100,14 @@ def package(html, css, data, script):
     html = html.replace(">Study home</a>", ">Back to top</a>")
     html = html.replace(
         "The explorer needs JavaScript and the local simulation summary. Read the "
-        '<a href="../reports/STEP15.md">validation report</a> for the results.',
+        '<a href="../reports/BLEND.md">validation report</a> for the results.',
         "Open this file in a browser with JavaScript enabled. "
         "The simulated results are included in this file.",
     )
     for source, fragment, label in (
-        ("STEP15", "decision", "Study decision"),
-        ("STEP16", "conditions", "Simulation conditions"),
-        ("STEP17", "curves", "Learning curves"),
+        ("BLEND", "decision", "Study decision"),
+        ("LEADS", "conditions", "Simulation conditions"),
+        ("DECOMPOSITION", "curves", "Learning curves"),
     ):
         html = re.sub(
             rf'<a href="\.\./reports/{source}\.md">[^<]*</a>',

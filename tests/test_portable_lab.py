@@ -14,7 +14,7 @@ HTML = """<!doctype html><html><head><meta charset="utf-8">
 <script defer src="lab-data.js"></script>
 <script defer src="lab.js"></script></head>
 <body><main id="main"><a href="index.html">Study home</a>
-<a href="../reports/STEP15.md">Report</a><a href="../reports/STEP16.md">Audit</a>
+<a href="../reports/BLEND.md">Report</a><a href="../reports/LEADS.md">Audit</a>
 <section id="decision"></section><section id="conditions"></section></main></body></html>
 """
 CSS = "body { color: black; }\r\n"

@@ -8,7 +8,7 @@ This checklist lists what must be true before the repository goes public. Automa
 
 Run `make release-check` for the privacy rules, which every push also runs. Run `.venv/bin/python -I scripts/check_release.py --release` to make open owner decisions fail too.
 
-- [x] No raw downloads, caches, environments or real-data ledgers are tracked. `runs/step8/source.json` is never committed.
+- [x] No raw downloads, caches, environments or real-data ledgers are tracked. `runs/ordering/source.json` is never committed.
 - [x] Every tracked file under `runs/` is on the synthetic allowlist.
 - [x] No local home-directory paths, email addresses, GEO sample identifiers or credential-like strings appear in tracked text files.
 - [x] No tracked file exceeds 50 MB.

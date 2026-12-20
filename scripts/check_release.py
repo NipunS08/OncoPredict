@@ -15,6 +15,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 # Synthetic run records the offline audits read. Real-data ledgers live elsewhere under runs/.
 ALLOWED_RUNS = (
+    "runs/intervals/",
+    "runs/ordering/generated/",
+    "runs/ordering/summary.json",
+    "runs/ordering/simulation.json",
+    "runs/pretraining/results.csv",
+    "runs/pretraining/summary.json",
+    "runs/active/results.csv",
+    "runs/active/summary.json",
+    "runs/validation_size/",
+)
+# The same synthetic records under the folder names used before the 2026-12-20 rename.
+# They appear only in git history.
+FORMER_RUNS = (
     "runs/step7/",
     "runs/step8/generated/",
     "runs/step8/summary.json",
@@ -23,9 +36,15 @@ ALLOWED_RUNS = (
     "runs/step9/summary.json",
     "runs/step11/results.csv",
     "runs/step11/summary.json",
-    "runs/validation_size/",
 )
-FORBIDDEN = ("data/raw/", "data/cache/", ".cache/", ".venv/", "runs/step8/source.json")
+FORBIDDEN = (
+    "data/raw/",
+    "data/cache/",
+    ".cache/",
+    ".venv/",
+    "runs/ordering/source.json",
+    "runs/step8/source.json",
+)
 SECRET_NAMES = re.compile(r"(^|/)(\.env(\..*)?|.*\.pem|.*\.key|id_rsa.*|credentials\.json)$")
 MAX_BYTES = 50 * 1024 * 1024
 TEXT = re.compile(r"\.(md|py|txt|tsv|csv|json|toml|yml|yaml|cff|html|js|css|svg|cfg|ini)$|Makefile")
@@ -62,7 +81,7 @@ def history(root):
 def location(name):
     if name.startswith(FORBIDDEN):
         return "private location"
-    if name.startswith("runs/") and not name.startswith(ALLOWED_RUNS):
+    if name.startswith("runs/") and not name.startswith(ALLOWED_RUNS + FORMER_RUNS):
         return "run record outside the synthetic allowlist"
     if SECRET_NAMES.search(name):
         return "credential-like file name"

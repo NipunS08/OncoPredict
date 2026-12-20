@@ -14,15 +14,18 @@ NEEDED = (
     "reports/SUMMARY.md",
     "docs/status.md",
     "manuscript/manuscript.md",
-    "reports/step23_model.json",
-    "runs/step8/summary.json",
-    *(f"reports/step{n}_contrasts.csv" for n in (15, 18, 19, 20, 21)),
-    "reports/step17_decomposition.csv",
-    "reports/step18_curves.csv",
-    "reports/step19_curves.csv",
-    "reports/step20_checks.json",
-    "reports/step21_curves.csv",
-    "reports/step23_precision.csv",
+    "reports/frozen_model.json",
+    "runs/ordering/summary.json",
+    *(
+        f"reports/{n}_contrasts.csv"
+        for n in ("blend", "ranking", "hybrid", "foundation", "centered")
+    ),
+    "reports/decomposition_decomposition.csv",
+    "reports/ranking_curves.csv",
+    "reports/hybrid_curves.csv",
+    "reports/foundation_checks.json",
+    "reports/centered_curves.csv",
+    "reports/frozen_precision.csv",
 )
 
 

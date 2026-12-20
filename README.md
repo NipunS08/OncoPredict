@@ -6,7 +6,7 @@
 
 > Research and learning project. It is not a medical device and must not be used for decisions about anyone's health.
 
-[Methods report](reports/METHODS.md) · [Technical write-up](manuscript/manuscript.md) · [Interactive demo](web/index.html) · [Simulation explorer](reports/OncoPredict.html) · [Data statement](docs/data_statement.md)
+[Study summary](reports/SUMMARY.md) · [Methods report](reports/METHODS.md) · [Technical write-up](manuscript/manuscript.md) · [Interactive demo](web/index.html) · [Simulation explorer](reports/OncoPredict.html) · [Data statement](docs/data_statement.md)
 
 ## What it does
 
@@ -39,10 +39,10 @@ Intervals are 95%. Rows marked "in simulation" use generated data with a known a
 
 ## Use the model
 
-The trained model is frozen in [reports/step23_model.json](reports/step23_model.json). A standalone script that needs only Python and NumPy applies it to new data.
+The trained model is frozen in [reports/frozen_model.json](reports/frozen_model.json). A standalone script that needs only Python and NumPy applies it to new data.
 
 ```sh
-python scripts/step23_score.py --model reports/step23_model.json \
+python scripts/frozen_score.py --model reports/frozen_model.json \
     --expression expression.tsv --scores scores.tsv
 ```
 
@@ -75,9 +75,9 @@ The [methods report](reports/METHODS.md) covers the real-data study in detail, a
 | Topic | Reports |
 |---|---|
 | Real-data study | [Main experiment](reports/RESULTS.md) · [Smaller review budget](reports/BUDGET.md) · [Shared gene reference](reports/COMPATIBILITY.md) · [Model comparisons](reports/comparators.md) · [Endpoint audit](reports/CLINICAL_CLAIMS.md) |
-| Active learning in simulation | [Uncertainty-based selection](reports/STEP8.md) · [Active selection](reports/STEP11.md) · [When adaptivity helps](reports/STEP12.md) · [Why it lost accuracy](reports/STEP13.md) · [Individual forecasts](reports/STEP14.md) · [Final blend](reports/STEP15.md) · [What the average hides](reports/STEP17.md) |
-| Deep learning in simulation | [Pretraining and transfer](reports/TRANSFER.md) · [Self-supervised learning](reports/STEP9.md) · [Ranking losses](reports/STEP18.md) · [Neural hybrid](reports/STEP19.md) · [Foundation-model axes](reports/STEP20.md) · [Removing the expression shift](reports/STEP21.md) |
-| Statistics and validation | [Interval methods](reports/STATISTICAL_VALIDATION.md) · [Validation rehearsal](reports/VALIDATION_REHEARSAL.md) · [External test planning](reports/STEP23.md) · [Reproducibility audit](reports/STEP24.md) · [Cohort search](reports/STEP16.md) |
+| Active learning in simulation | [Uncertainty-based selection](reports/ORDERING.md) · [Active selection](reports/ACTIVE.md) · [When adaptivity helps](reports/ADAPTIVITY.md) · [Why it lost accuracy](reports/ABLATION.md) · [Individual forecasts](reports/FORECAST.md) · [Final blend](reports/BLEND.md) · [What the average hides](reports/DECOMPOSITION.md) |
+| Deep learning in simulation | [Pretraining and transfer](reports/TRANSFER.md) · [Self-supervised learning](reports/PRETRAINING.md) · [Ranking losses](reports/RANKING.md) · [Neural hybrid](reports/HYBRID.md) · [Foundation-model axes](reports/FOUNDATION.md) · [Removing the expression shift](reports/CENTERED.md) |
+| Statistics and validation | [Interval methods](reports/STATISTICAL_VALIDATION.md) · [Validation rehearsal](reports/VALIDATION_REHEARSAL.md) · [External test planning](reports/FROZEN.md) · [Reproducibility audit](reports/REPRODUCIBILITY.md) · [Cohort search](reports/LEADS.md) |
 | Overview | [Study summary](reports/SUMMARY.md) · [Execution record](docs/status.md) · [Model card](docs/model_card.md) |
 
 ## Reproduce locally

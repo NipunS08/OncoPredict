@@ -4,7 +4,7 @@
 
 This study estimates how the order of reviewing follow-up records affects held-out ranking. The model family is fixed across the primary comparisons. It is an evaluation pipeline with repeated research fits. There is no deployable patient predictor.
 
-[Step 8](../reports/STEP8.md) adds an exploratory [record selection rule](step8_derivation.md) that uses two auxiliary models to decide which follow-up outcome to review. It leaves the predictor and historical benchmark below unchanged. The primary simulation did not establish an advantage over coverage.
+[Step 8](../reports/ORDERING.md) adds an exploratory [record selection rule](ordering_derivation.md) that uses two auxiliary models to decide which follow-up outcome to review. It leaves the predictor and historical benchmark below unchanged. The primary simulation did not establish an advantage over coverage.
 
 ## Population and label
 

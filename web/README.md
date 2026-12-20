@@ -4,7 +4,7 @@ Open [index.html](index.html) directly in a browser with JavaScript enabled. Kee
 
 ## Simulation explorer
 
-Open [OncoPredict.html](../reports/OncoPredict.html) for a self-contained, offline copy. No installation is needed to use that file. The [source page](lab.html) also links to the project reports. The two pages use the same 818 aggregate rows from [Step 15](../reports/STEP15.md) and [Step 17](../reports/STEP17.md). Neither reads patient files. The decision panel always uses the prespecified complete-time comparison at 38 reviews. The trade-offs section follows the selected condition and budget while keeping the comparator and endpoint fixed.
+Open [OncoPredict.html](../reports/OncoPredict.html) for a self-contained, offline copy. No installation is needed to use that file. The [source page](lab.html) also links to the project reports. The two pages use the same 818 aggregate rows from [Step 15](../reports/BLEND.md) and [Step 17](../reports/DECOMPOSITION.md). Neither reads patient files. The decision panel always uses the prespecified complete-time comparison at 38 reviews. The trade-offs section follows the selected condition and budget while keeping the comparator and endpoint fixed.
 
 After generating the Step 15 results and Step 17 summaries, run `make lab-portable` to refresh both versions. Run `make lab-verify lab-portable-verify` to compare the saved assets with the source experiment. The [exporter](../src/oncopredict/lab.py) only allows the defined numeric summaries and planned study keys. The [packager](../src/oncopredict/portable_lab.py) embeds those aggregates, styles and scripts with an offline content security policy.
 

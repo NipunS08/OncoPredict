@@ -7,10 +7,10 @@ import json
 import math
 from itertools import product
 
-from .step9 import require
-from .step15_analysis import analyze
-from .step15_stats import ACTIVE, CELLS, CHECKPOINTS, THRESHOLDS
-from .step17 import run as decomposition
+from .blend_analysis import analyze
+from .blend_stats import ACTIVE, CELLS, CHECKPOINTS, THRESHOLDS
+from .decomposition import run as decomposition
+from .pretraining import require
 from .synthetic import ROOT
 
 LAB = ROOT / "web/lab-data.js"
@@ -141,7 +141,7 @@ def render(summary):
         rows = summary[name]
         validate(name, rows)
         # Never copy labels or identifiers from a CSV into executable JS.
-        source = ROOT / f"reports/step15_{name}.csv"
+        source = ROOT / f"reports/blend_{name}.csv"
         reader = csv.DictReader(io.StringIO(source.read_text()))
         require(
             set(reader.fieldnames) == columns and len(reader.fieldnames) == len(columns),

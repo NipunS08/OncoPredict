@@ -13,25 +13,25 @@ export UV_CACHE_DIR := $(CURDIR)/.cache/uv
 .PHONY: budget budget-points budget-bootstrap budget-committee budget-simulation budget-report budget-verify
 .PHONY: readiness rehearsal rehearsal-verify
 .PHONY: review review-verify review-replay review-replay-verify review-browser
-.PHONY: step7 step7-engine step7-development step7-report step7-verify step7-audit validation-size validation-size-verify
-.PHONY: step8 step8-simulation step8-source step8-report step8-verify step8-audit
+.PHONY: intervals intervals-engine intervals-development intervals-report intervals-verify intervals-audit validation-size validation-size-verify
+.PHONY: ordering ordering-simulation ordering-source ordering-report ordering-verify ordering-audit
 .PHONY: synthetic synthetic-verify
 .PHONY: transfer transfer-train transfer-report transfer-verify transfer-audit
-.PHONY: step9 step9-train step9-report step9-verify step9-audit
-.PHONY: step11 step11-train step11-report step11-verify step11-audit
-.PHONY: step12 step12-train step12-control step12-report step12-verify step12-audit
-.PHONY: step13 step13-train step13-report step13-verify step13-audit
-.PHONY: step14 step14-oracle step14-pilot step14-report step14-verify step14-audit
-.PHONY: step15 step15-train step15-report step15-verify step15-audit
-.PHONY: step16 step16-fetch step16-verify lab lab-verify lab-browser
-.PHONY: step17 step17-verify lab-portable lab-portable-verify lab-portable-browser
-.PHONY: step18 step18-train step18-report step18-audit step18-verify
-.PHONY: step19 step19-development step19-evaluation step19-report step19-audit step19-verify
-.PHONY: step20-screen step20-screen-fetch step20-screen-verify
-.PHONY: step20-env step20-fetch step20-check step20 step20-report step20-audit step20-verify
-.PHONY: step21 step21-report step21-audit step21-verify
-.PHONY: step23 step23-verify claims release-check
-STEP20_PYTHON := PYTHONPATH=.cache/step20-libs:src $(PYTHON)
+.PHONY: pretraining pretraining-train pretraining-report pretraining-verify pretraining-audit
+.PHONY: active active-train active-report active-verify active-audit
+.PHONY: adaptivity adaptivity-train adaptivity-control adaptivity-report adaptivity-verify adaptivity-audit
+.PHONY: ablation ablation-train ablation-report ablation-verify ablation-audit
+.PHONY: forecast forecast-oracle forecast-pilot forecast-report forecast-verify forecast-audit
+.PHONY: blend blend-train blend-report blend-verify blend-audit
+.PHONY: leads leads-fetch leads-verify lab lab-verify lab-browser
+.PHONY: decomposition decomposition-verify lab-portable lab-portable-verify lab-portable-browser
+.PHONY: ranking ranking-train ranking-report ranking-audit ranking-verify
+.PHONY: hybrid hybrid-development hybrid-evaluation hybrid-report hybrid-audit hybrid-verify
+.PHONY: foundation-screen foundation-screen-fetch foundation-screen-verify
+.PHONY: foundation-env foundation-fetch foundation-check foundation foundation-report foundation-audit foundation-verify
+.PHONY: centered centered-report centered-audit centered-verify
+.PHONY: frozen frozen-verify claims release-check
+FOUNDATION_PYTHON := PYTHONPATH=.cache/foundation-libs:src $(PYTHON)
 help:
 	@echo "make setup         create the locked Python environment"
 	@echo "make fetch         fetch missing public files and verify all input hashes"
@@ -56,54 +56,54 @@ help:
 	@echo "make review-replay   refit the main analyses in a clean offline environment"
 	@echo "make review-replay-verify  compare the saved replay record to current files"
 	@echo "make review-browser  test the offline demo with Node 20+ and Chromium"
-	@echo "make step7           run both synthetic statistical studies and verify results"
-	@echo "make step7-development  compile and run the paired interval and training-size study"
+	@echo "make intervals           run both synthetic statistical studies and verify results"
+	@echo "make intervals-development  compile and run the paired interval and training-size study"
 	@echo "make validation-size    simulate independent test sizes for frozen models"
-	@echo "make step7-verify    verify both Step 7 ledgers and reports with refit checks"
-	@echo "make step7-audit     independently recount Step 7 numeric records without refitting"
-	@echo "make step8            compare the candidate, then run the descriptive source check"
-	@echo "make step8-simulation  run the fixed simulation grid without biological data"
-	@echo "make step8-audit       independently recount saved simulation and source scores"
-	@echo "make step8-verify      check the ledgers, mathematical approximation and refits"
+	@echo "make intervals-verify    verify both Step 7 ledgers and reports with refit checks"
+	@echo "make intervals-audit     independently recount Step 7 numeric records without refitting"
+	@echo "make ordering            compare the candidate, then run the descriptive source check"
+	@echo "make ordering-simulation  run the fixed simulation grid without biological data"
+	@echo "make ordering-audit       independently recount saved simulation and source scores"
+	@echo "make ordering-verify      check the ledgers, mathematical approximation and refits"
 	@echo "make synthetic         generate a stand-alone fictional dataset for small-sample learning"
 	@echo "make synthetic-verify  replay and compare all synthetic files and their ZIP archive"
 	@echo "make transfer          train and compare neural networks with and without pretraining"
 	@echo "make transfer-verify   reload saved weights and independently check the synthetic study"
-	@echo "make step9             run masked pretraining and all seven label budgets (Steps 9 and 10)"
-	@echo "make step9-verify      check trained models and independently recount the learning curves"
-	@echo "make step11            run and verify the synthetic active-learning experiment"
-	@echo "make step11-verify     rescore saved models, replay selected draws and audit results"
-	@echo "make step12            stress-test frozen selectors across eight matched conditions"
-	@echo "make step12-verify     rescore, replay and audit the synthetic stress experiment"
-	@echo "make step13            isolate the four adaptive selection components and verify results"
-	@echo "make step13-verify     check frozen fits, forecasts, attributions and report"
-	@echo "make step14            run the simulator diagnostic, then the adaptive blend pilot"
-	@echo "make step14-verify     rescore the two stages and check the blend histories"
-	@echo "make step15            validate the frozen blend at seven review budgets"
-	@echo "make step15-verify     rescore the frozen validation study and recount decisions"
-	@echo "make step16            audit the 29 public metadata and supplementary files offline"
-	@echo "make step16-fetch      retrieve and check missing public Step 16 inputs"
-	@echo "make step16-verify     verify review decisions, typed table linkage and permission checks"
-	@echo "make step17            decompose simulated gains and losses at 25, 38 and 50 reviews"
-	@echo "make step17-verify     compare all 39 summaries with the original study"
-	@echo "make step18            compare five survival models on matched simulated follow-up"
-	@echo "make step18-verify     replay all archived scores and independently recount the results"
-	@echo "make step18-audit      check the two exported ranking tables using only Python"
-	@echo "make step19            select, freeze and test neural survival models on synthetic data"
-	@echo "make step19-verify     rescore both stages and verify the frozen choice and reports"
-	@echo "make step19-audit      recount model selection and 13 paired comparisons from CSVs"
-	@echo "make step20-screen-verify   check public RAVmodel project IDs from cached metadata"
-	@echo "make step20-screen-fetch    fetch missing study metadata and verify the screen"
-	@echo "make step20-env step20-fetch   install optional R data reader and fetch pinned inputs"
-	@echo "make step20-check      verify checkpoint, package examples and platform coverage"
-	@echo "make step20            run the transfer study on fictional profiles and check tables"
-	@echo "make step20-audit      recount transfer results from aggregate exports offline"
-	@echo "make step20-verify     regenerate and compare both simulation studies and figures"
-	@echo "make step21            run the centered-expression and shift study on fictional profiles"
-	@echo "make step21-audit      recount Step 21 curves, shifts and 8 contrasts from CSVs"
-	@echo "make step21-verify     replay the Step 21 simulation, summaries and figure byte for byte"
-	@echo "make step23            freeze the full-review model and simulate external test precision"
-	@echo "make step23-verify     reproduce the frozen model and precision table byte for byte"
+	@echo "make pretraining             run masked pretraining and all seven label budgets (Steps 9 and 10)"
+	@echo "make pretraining-verify      check trained models and independently recount the learning curves"
+	@echo "make active            run and verify the synthetic active-learning experiment"
+	@echo "make active-verify     rescore saved models, replay selected draws and audit results"
+	@echo "make adaptivity            stress-test frozen selectors across eight matched conditions"
+	@echo "make adaptivity-verify     rescore, replay and audit the synthetic stress experiment"
+	@echo "make ablation            isolate the four adaptive selection components and verify results"
+	@echo "make ablation-verify     check frozen fits, forecasts, attributions and report"
+	@echo "make forecast            run the simulator diagnostic, then the adaptive blend pilot"
+	@echo "make forecast-verify     rescore the two stages and check the blend histories"
+	@echo "make blend            validate the frozen blend at seven review budgets"
+	@echo "make blend-verify     rescore the frozen validation study and recount decisions"
+	@echo "make leads            audit the 29 public metadata and supplementary files offline"
+	@echo "make leads-fetch      retrieve and check missing public Step 16 inputs"
+	@echo "make leads-verify     verify review decisions, typed table linkage and permission checks"
+	@echo "make decomposition            decompose simulated gains and losses at 25, 38 and 50 reviews"
+	@echo "make decomposition-verify     compare all 39 summaries with the original study"
+	@echo "make ranking            compare five survival models on matched simulated follow-up"
+	@echo "make ranking-verify     replay all archived scores and independently recount the results"
+	@echo "make ranking-audit      check the two exported ranking tables using only Python"
+	@echo "make hybrid            select, freeze and test neural survival models on synthetic data"
+	@echo "make hybrid-verify     rescore both stages and verify the frozen choice and reports"
+	@echo "make hybrid-audit      recount model selection and 13 paired comparisons from CSVs"
+	@echo "make foundation-screen-verify   check public RAVmodel project IDs from cached metadata"
+	@echo "make foundation-screen-fetch    fetch missing study metadata and verify the screen"
+	@echo "make foundation-env foundation-fetch   install optional R data reader and fetch pinned inputs"
+	@echo "make foundation-check      verify checkpoint, package examples and platform coverage"
+	@echo "make foundation            run the transfer study on fictional profiles and check tables"
+	@echo "make foundation-audit      recount transfer results from aggregate exports offline"
+	@echo "make foundation-verify     regenerate and compare both simulation studies and figures"
+	@echo "make centered            run the centered-expression and shift study on fictional profiles"
+	@echo "make centered-audit      recount Step 21 curves, shifts and 8 contrasts from CSVs"
+	@echo "make centered-verify     replay the Step 21 simulation, summaries and figure byte for byte"
+	@echo "make frozen            freeze the full-review model and simulate external test precision"
+	@echo "make frozen-verify     reproduce the frozen model and precision table byte for byte"
 	@echo "make claims            check headline numbers in README, summary, status and manuscript"
 	@echo "make release-check     check tracked files and history for private data before any release"
 	@echo "make lab               export verified simulation aggregates for the offline explorer"
@@ -207,16 +207,16 @@ review-replay-verify:
 review-browser:
 	"$(NODE)" scripts/check_demo.mjs
 
-step7-engine:
-	$(PYTHON) -m oncopredict.step7_engine
-	$(PYTHON) -m pytest -q tests/test_step7_parity.py
+intervals-engine:
+	$(PYTHON) -m oncopredict.intervals_engine
+	$(PYTHON) -m pytest -q tests/test_intervals_parity.py
 
-step7-development: step7-engine
-	$(PYTHON) -m oncopredict.step7 --workers $(WORKERS)
-	$(MAKE) step7-report
+intervals-development: intervals-engine
+	$(PYTHON) -m oncopredict.intervals --workers $(WORKERS)
+	$(MAKE) intervals-report
 
-step7-report:
-	$(PYTHON) -m oncopredict.step7_report
+intervals-report:
+	$(PYTHON) -m oncopredict.intervals_report
 
 validation-size:
 	$(PYTHON) -m oncopredict.validation_size
@@ -224,40 +224,40 @@ validation-size:
 validation-size-verify:
 	$(PYTHON) -m oncopredict.validation_size --verify
 
-step7-audit:
-	$(PYTHON) -I scripts/audit_step7.py
+intervals-audit:
+	$(PYTHON) -I scripts/audit_intervals.py
 
-step7-verify:
-	$(PYTHON) -m oncopredict.step7_report --verify
+intervals-verify:
+	$(PYTHON) -m oncopredict.intervals_report --verify
 	$(MAKE) validation-size-verify
-	$(MAKE) step7-audit
+	$(MAKE) intervals-audit
 
-step7:
-	$(MAKE) step7-development
+intervals:
+	$(MAKE) intervals-development
 	$(MAKE) validation-size
-	$(MAKE) step7-verify
+	$(MAKE) intervals-verify
 
-step8-simulation:
-	$(PYTHON) -m oncopredict.step8 --workers $(WORKERS)
+ordering-simulation:
+	$(PYTHON) -m oncopredict.ordering --workers $(WORKERS)
 
-step8-source:
-	$(PYTHON) -m oncopredict.step8_source --workers $(WORKERS)
+ordering-source:
+	$(PYTHON) -m oncopredict.ordering_source --workers $(WORKERS)
 
-step8-report:
-	$(PYTHON) -m oncopredict.step8_report
+ordering-report:
+	$(PYTHON) -m oncopredict.ordering_report
 
-step8-audit:
-	$(PYTHON) scripts/audit_step8.py
+ordering-audit:
+	$(PYTHON) scripts/audit_ordering.py
 
-step8-verify:
-	$(PYTHON) -m oncopredict.step8_report --verify
-	$(MAKE) step8-audit
+ordering-verify:
+	$(PYTHON) -m oncopredict.ordering_report --verify
+	$(MAKE) ordering-audit
 
-step8:
-	$(MAKE) step8-simulation
-	$(MAKE) step8-source
-	$(MAKE) step8-report
-	$(MAKE) step8-verify
+ordering:
+	$(MAKE) ordering-simulation
+	$(MAKE) ordering-source
+	$(MAKE) ordering-report
+	$(MAKE) ordering-verify
 
 synthetic:
 	$(PYTHON) -m oncopredict.synthetic
@@ -283,238 +283,238 @@ transfer:
 	$(MAKE) transfer-report
 	$(MAKE) transfer-verify
 
-step9-train:
-	$(PYTHON) -m oncopredict.step9 --workers $(WORKERS)
+pretraining-train:
+	$(PYTHON) -m oncopredict.pretraining --workers $(WORKERS)
 
-step9-report:
-	$(PYTHON) -m oncopredict.step9_report
+pretraining-report:
+	$(PYTHON) -m oncopredict.pretraining_report
 
-step9-audit:
-	$(PYTHON) scripts/audit_step9.py
+pretraining-audit:
+	$(PYTHON) scripts/audit_pretraining.py
 
-step9-verify:
-	$(PYTHON) -m oncopredict.step9_report --verify
-	$(MAKE) step9-audit
+pretraining-verify:
+	$(PYTHON) -m oncopredict.pretraining_report --verify
+	$(MAKE) pretraining-audit
 
-step9:
-	$(MAKE) step9-train
-	$(MAKE) step9-report
-	$(MAKE) step9-verify
+pretraining:
+	$(MAKE) pretraining-train
+	$(MAKE) pretraining-report
+	$(MAKE) pretraining-verify
 
-step11-train:
-	$(PYTHON) -m oncopredict.step11 --workers $(WORKERS)
+active-train:
+	$(PYTHON) -m oncopredict.active --workers $(WORKERS)
 
-step11-report:
-	$(PYTHON) -m oncopredict.step11_report
+active-report:
+	$(PYTHON) -m oncopredict.active_report
 
-step11-audit:
-	$(PYTHON) scripts/audit_step11.py
+active-audit:
+	$(PYTHON) scripts/audit_active.py
 
-step11-verify:
-	$(PYTHON) -m oncopredict.step11_report --verify
-	$(MAKE) step11-audit
+active-verify:
+	$(PYTHON) -m oncopredict.active_report --verify
+	$(MAKE) active-audit
 
-step11:
-	$(MAKE) step11-train
-	$(MAKE) step11-report
-	$(MAKE) step11-verify
+active:
+	$(MAKE) active-train
+	$(MAKE) active-report
+	$(MAKE) active-verify
 
-step12-train:
-	$(PYTHON) -m oncopredict.step12 --workers $(WORKERS)
+adaptivity-train:
+	$(PYTHON) -m oncopredict.adaptivity --workers $(WORKERS)
 
-step12-control:
-	$(PYTHON) -m oncopredict.step12_followup --workers $(WORKERS)
+adaptivity-control:
+	$(PYTHON) -m oncopredict.adaptivity_followup --workers $(WORKERS)
 
-step12-report:
-	$(PYTHON) -m oncopredict.step12_report
+adaptivity-report:
+	$(PYTHON) -m oncopredict.adaptivity_report
 
-step12-audit:
-	$(PYTHON) scripts/audit_step12.py
+adaptivity-audit:
+	$(PYTHON) scripts/audit_adaptivity.py
 
-step12-verify:
-	$(PYTHON) -m oncopredict.step12_followup --verify --workers $(WORKERS)
-	$(PYTHON) -m oncopredict.step12_report --verify --workers $(WORKERS)
-	$(MAKE) step12-audit
+adaptivity-verify:
+	$(PYTHON) -m oncopredict.adaptivity_followup --verify --workers $(WORKERS)
+	$(PYTHON) -m oncopredict.adaptivity_report --verify --workers $(WORKERS)
+	$(MAKE) adaptivity-audit
 
-step12:
-	$(MAKE) step12-train
-	$(MAKE) step12-control
-	$(MAKE) step12-report
-	$(MAKE) step12-verify
+adaptivity:
+	$(MAKE) adaptivity-train
+	$(MAKE) adaptivity-control
+	$(MAKE) adaptivity-report
+	$(MAKE) adaptivity-verify
 
-step13-train:
-	$(PYTHON) -m oncopredict.step13 --workers $(WORKERS)
+ablation-train:
+	$(PYTHON) -m oncopredict.ablation --workers $(WORKERS)
 
-step13-report:
-	$(PYTHON) -m oncopredict.step13_report
+ablation-report:
+	$(PYTHON) -m oncopredict.ablation_report
 
-step13-audit:
-	$(PYTHON) scripts/audit_step13.py
+ablation-audit:
+	$(PYTHON) scripts/audit_ablation.py
 
-step13-verify:
-	$(PYTHON) -m oncopredict.step13_report --verify --workers $(WORKERS)
-	$(MAKE) step13-audit
+ablation-verify:
+	$(PYTHON) -m oncopredict.ablation_report --verify --workers $(WORKERS)
+	$(MAKE) ablation-audit
 
-step13:
-	$(MAKE) step13-train
-	$(MAKE) step13-report
-	$(MAKE) step13-verify
+ablation:
+	$(MAKE) ablation-train
+	$(MAKE) ablation-report
+	$(MAKE) ablation-verify
 
-step14-oracle:
-	$(PYTHON) -m oncopredict.step14 oracle --workers $(WORKERS)
+forecast-oracle:
+	$(PYTHON) -m oncopredict.forecast oracle --workers $(WORKERS)
 
-step14-pilot:
-	$(PYTHON) -m oncopredict.step14 pilot --workers $(WORKERS)
+forecast-pilot:
+	$(PYTHON) -m oncopredict.forecast pilot --workers $(WORKERS)
 
-step14-report:
-	$(PYTHON) -m oncopredict.step14_report
+forecast-report:
+	$(PYTHON) -m oncopredict.forecast_report
 
-step14-audit:
-	$(PYTHON) scripts/audit_step14.py
+forecast-audit:
+	$(PYTHON) scripts/audit_forecast.py
 
-step14-verify:
-	$(PYTHON) -m oncopredict.step14_report --verify --workers $(WORKERS)
-	$(MAKE) step14-audit
+forecast-verify:
+	$(PYTHON) -m oncopredict.forecast_report --verify --workers $(WORKERS)
+	$(MAKE) forecast-audit
 
-step14:
-	$(MAKE) step14-oracle
-	$(MAKE) step14-pilot
-	$(MAKE) step14-report
-	$(MAKE) step14-verify
+forecast:
+	$(MAKE) forecast-oracle
+	$(MAKE) forecast-pilot
+	$(MAKE) forecast-report
+	$(MAKE) forecast-verify
 
-step15-train:
-	$(PYTHON) -m oncopredict.step15 --workers $(WORKERS)
+blend-train:
+	$(PYTHON) -m oncopredict.blend --workers $(WORKERS)
 
-step15-report:
-	$(PYTHON) -m oncopredict.step15_report
+blend-report:
+	$(PYTHON) -m oncopredict.blend_report
 
-step15-audit:
-	$(PYTHON) scripts/audit_step15.py
+blend-audit:
+	$(PYTHON) scripts/audit_blend.py
 
-step15-verify:
-	$(PYTHON) -m oncopredict.step15_report --verify --workers $(WORKERS)
-	$(MAKE) step15-audit
+blend-verify:
+	$(PYTHON) -m oncopredict.blend_report --verify --workers $(WORKERS)
+	$(MAKE) blend-audit
 
-step15:
-	$(MAKE) step15-train
-	$(MAKE) step15-report
-	$(MAKE) step15-verify
+blend:
+	$(MAKE) blend-train
+	$(MAKE) blend-report
+	$(MAKE) blend-verify
 
-step16:
-	$(PYTHON) -m oncopredict.step16
+leads:
+	$(PYTHON) -m oncopredict.leads
 
-step16-fetch:
-	$(PYTHON) -m oncopredict.step16 --fetch --verify
+leads-fetch:
+	$(PYTHON) -m oncopredict.leads --fetch --verify
 
-step16-verify:
-	$(PYTHON) -m oncopredict.step16 --verify
+leads-verify:
+	$(PYTHON) -m oncopredict.leads --verify
 	$(MAKE) readiness
 
-step17:
-	$(PYTHON) -m oncopredict.step17_report
+decomposition:
+	$(PYTHON) -m oncopredict.decomposition_report
 
-step17-verify:
-	$(PYTHON) -m oncopredict.step17_report --verify
+decomposition-verify:
+	$(PYTHON) -m oncopredict.decomposition_report --verify
 
-step18-train:
-	$(PYTHON) -m oncopredict.step18 --workers $(WORKERS)
+ranking-train:
+	$(PYTHON) -m oncopredict.ranking --workers $(WORKERS)
 
-step18-report:
-	$(PYTHON) -m oncopredict.step18_report
+ranking-report:
+	$(PYTHON) -m oncopredict.ranking_report
 
-step18-audit:
-	$(PYTHON) scripts/audit_step18.py
+ranking-audit:
+	$(PYTHON) scripts/audit_ranking.py
 
-step18-verify:
-	$(PYTHON) -m oncopredict.step18_report --verify --workers $(WORKERS)
-	$(MAKE) step18-audit
+ranking-verify:
+	$(PYTHON) -m oncopredict.ranking_report --verify --workers $(WORKERS)
+	$(MAKE) ranking-audit
 
-step18:
-	$(MAKE) step18-train
-	$(MAKE) step18-report
-	$(MAKE) step18-verify
+ranking:
+	$(MAKE) ranking-train
+	$(MAKE) ranking-report
+	$(MAKE) ranking-verify
 
-step19-development:
-	$(PYTHON) -m oncopredict.step19 development --workers $(WORKERS)
+hybrid-development:
+	$(PYTHON) -m oncopredict.hybrid development --workers $(WORKERS)
 
-step19-evaluation:
-	$(PYTHON) -m oncopredict.step19 evaluation --workers $(WORKERS)
+hybrid-evaluation:
+	$(PYTHON) -m oncopredict.hybrid evaluation --workers $(WORKERS)
 
-step19-report:
-	$(PYTHON) -m oncopredict.step19_report
+hybrid-report:
+	$(PYTHON) -m oncopredict.hybrid_report
 
-step19-audit:
-	$(PYTHON) scripts/audit_step19.py
+hybrid-audit:
+	$(PYTHON) scripts/audit_hybrid.py
 
-step19-verify:
-	$(PYTHON) -m oncopredict.step19_report --verify --workers $(WORKERS)
-	$(MAKE) step19-audit
+hybrid-verify:
+	$(PYTHON) -m oncopredict.hybrid_report --verify --workers $(WORKERS)
+	$(MAKE) hybrid-audit
 
-step19:
-	$(MAKE) step19-development
-	$(MAKE) step19-evaluation
-	$(MAKE) step19-report
-	$(MAKE) step19-verify
+hybrid:
+	$(MAKE) hybrid-development
+	$(MAKE) hybrid-evaluation
+	$(MAKE) hybrid-report
+	$(MAKE) hybrid-verify
 
-step20-screen:
-	$(PYTHON) -m oncopredict.step20_metadata
+foundation-screen:
+	$(PYTHON) -m oncopredict.foundation_metadata
 
-step20-screen-fetch:
-	$(PYTHON) -m oncopredict.step20_metadata --fetch --verify
+foundation-screen-fetch:
+	$(PYTHON) -m oncopredict.foundation_metadata --fetch --verify
 
-step20-screen-verify:
-	$(PYTHON) -m oncopredict.step20_metadata --verify
+foundation-screen-verify:
+	$(PYTHON) -m oncopredict.foundation_metadata --verify
 
-step20-env:
-	uv pip install --python $(PYTHON) --target .cache/step20-libs --no-deps rdata==1.0.0 xarray==2025.12.0
+foundation-env:
+	uv pip install --python $(PYTHON) --target .cache/foundation-libs --no-deps rdata==1.0.0 xarray==2025.12.0
 
-step20-fetch:
-	$(PYTHON) -m oncopredict.step20_sources --fetch
+foundation-fetch:
+	$(PYTHON) -m oncopredict.foundation_sources --fetch
 
-step20-check:
-	$(STEP20_PYTHON) -m oncopredict.step20_model
+foundation-check:
+	$(FOUNDATION_PYTHON) -m oncopredict.foundation_model
 
-step20:
-	$(STEP20_PYTHON) -m oncopredict.step20 --workers $(WORKERS)
-	$(STEP20_PYTHON) -m oncopredict.step20_offset
-	$(MAKE) step20-report
-	$(MAKE) step20-audit
+foundation:
+	$(FOUNDATION_PYTHON) -m oncopredict.foundation --workers $(WORKERS)
+	$(FOUNDATION_PYTHON) -m oncopredict.foundation_offset
+	$(MAKE) foundation-report
+	$(MAKE) foundation-audit
 
-step20-report:
-	$(PYTHON) -m oncopredict.step20_report
+foundation-report:
+	$(PYTHON) -m oncopredict.foundation_report
 
-step20-audit:
-	$(PYTHON) scripts/audit_step20.py
+foundation-audit:
+	$(PYTHON) scripts/audit_foundation.py
 
-step20-verify:
-	$(STEP20_PYTHON) -m oncopredict.step20 --workers $(WORKERS) --verify
-	$(STEP20_PYTHON) -m oncopredict.step20_offset --verify
-	$(PYTHON) -m oncopredict.step20_report --verify
-	$(MAKE) step20-audit
+foundation-verify:
+	$(FOUNDATION_PYTHON) -m oncopredict.foundation --workers $(WORKERS) --verify
+	$(FOUNDATION_PYTHON) -m oncopredict.foundation_offset --verify
+	$(PYTHON) -m oncopredict.foundation_report --verify
+	$(MAKE) foundation-audit
 
-step21:
-	$(STEP20_PYTHON) -m oncopredict.step21 --workers $(WORKERS)
-	$(MAKE) step21-report
-	$(MAKE) step21-audit
+centered:
+	$(FOUNDATION_PYTHON) -m oncopredict.centered --workers $(WORKERS)
+	$(MAKE) centered-report
+	$(MAKE) centered-audit
 
-step21-report:
-	$(PYTHON) -m oncopredict.step21_report
+centered-report:
+	$(PYTHON) -m oncopredict.centered_report
 
-step21-audit:
-	$(PYTHON) scripts/audit_step21.py
+centered-audit:
+	$(PYTHON) scripts/audit_centered.py
 
-step21-verify:
-	$(STEP20_PYTHON) -m oncopredict.step21 --workers $(WORKERS) --verify
-	$(PYTHON) -m oncopredict.step21_report --verify
-	$(MAKE) step21-audit
+centered-verify:
+	$(FOUNDATION_PYTHON) -m oncopredict.centered --workers $(WORKERS) --verify
+	$(PYTHON) -m oncopredict.centered_report --verify
+	$(MAKE) centered-audit
 
-step23:
-	$(PYTHON) -m oncopredict.step23
-	$(PYTHON) -m oncopredict.step23_precision
+frozen:
+	$(PYTHON) -m oncopredict.frozen
+	$(PYTHON) -m oncopredict.frozen_precision
 
-step23-verify:
-	$(PYTHON) -m oncopredict.step23 --verify
-	$(PYTHON) -m oncopredict.step23_precision --verify
+frozen-verify:
+	$(PYTHON) -m oncopredict.frozen --verify
+	$(PYTHON) -m oncopredict.frozen_precision --verify
 
 claims:
 	$(PYTHON) -I scripts/check_claims.py

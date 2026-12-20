@@ -1,0 +1,56 @@
+{
+  "version": "ranking-1",
+  "draws": 400,
+  "offset": 1021700,
+  "conditions": [
+    "base",
+    "independent",
+    "selective"
+  ],
+  "budgets": [
+    4,
+    7,
+    13,
+    25,
+    38,
+    50,
+    62
+  ],
+  "policies": [
+    "random",
+    "static",
+    "pooled"
+  ],
+  "models": [
+    "cox",
+    "pair",
+    "balanced",
+    "neural_cox",
+    "neural_rank"
+  ],
+  "units": 8,
+  "primary_budget": 38,
+  "selector": "static",
+  "endpoint": "truth",
+  "penalty": 1,
+  "network": {
+    "steps": 48,
+    "lr": 0.02,
+    "penalty": 0.02
+  },
+  "alpha": 0.05,
+  "targets": {
+    "primary": 0.005,
+    "uniform": 0,
+    "neural": 0,
+    "capacity": 0,
+    "neural_vs_cox": 0.005,
+    "area": 0,
+    "random": 0.005,
+    "full": -0.01,
+    "pooled": 0.005,
+    "interaction": 0,
+    "full_cox": -0.01
+  },
+  "external_scoring": false
+}

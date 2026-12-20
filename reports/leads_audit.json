@@ -1,0 +1,544 @@
+{
+  "catalogue": {
+    "added": 32,
+    "matrices": 23,
+    "new_matrices": 10,
+    "overlap": 53,
+    "previous": 164,
+    "returned": 85,
+    "union": 196
+  },
+  "external_evaluations_run": 0,
+  "field_checks": {
+    "GSE131567": {
+      "counts": {
+        "fresh": 12
+      },
+      "field": "time"
+    },
+    "GSE213346": {
+      "counts": {
+        "REOLP": 10,
+        "SOLP": 30
+      },
+      "field": "clinical type (oral mucosa at one-year follow-up)"
+    },
+    "GSE319719": {
+      "counts": {
+        "Denovo OSCC": 8,
+        "OSMF to OSCC": 5
+      },
+      "field": "genotype"
+    }
+  },
+  "gan_supplements": {
+    "duration_agrees_with_last_followup": 12,
+    "known_progression": 12,
+    "leukoplakia": 98,
+    "matched_samples": 127,
+    "max_months": 50,
+    "min_months": 2,
+    "missing_rna_assignment": 4,
+    "moderate_oed": 4,
+    "no_progression": 10,
+    "prior_oscc_no": 9,
+    "prior_oscc_unknown": 2,
+    "prior_oscc_yes": 1,
+    "progressed_to_oscc": 2,
+    "rna_experiment_leukoplakia": 31,
+    "severe_oed": 8,
+    "unknown_progression": 19
+  },
+  "geo_review": {
+    "GSE101761": {
+      "fields": [
+        "patient",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Eight copy-number array records from two cancer patients. Published follow-up for the larger cohort does not supply paired tissue mRNA and times.",
+      "records": 8,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE101761"
+    },
+    "GSE114378": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Experimental model or perturbation study",
+      "records": 2,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114378"
+    },
+    "GSE119035": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Experimental model or perturbation study",
+      "records": 6,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119035"
+    },
+    "GSE125866": {
+      "fields": [
+        "condition",
+        "sex",
+        "tissue"
+      ],
+      "in_expansion": false,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 18,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125866"
+    },
+    "GSE127770": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Experimental model or perturbation study",
+      "records": 6,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127770"
+    },
+    "GSE131567": {
+      "fields": [
+        "disease state",
+        "time",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Circular RNA study, time denotes fresh material",
+      "records": 12,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE131567"
+    },
+    "GSE185248": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 5,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185248"
+    },
+    "GSE185249": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 5,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185249"
+    },
+    "GSE185250": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "SuperSeries, inspect constituent studies separately",
+      "records": 10,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE185250"
+    },
+    "GSE189107": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Study of a different condition, tissue or biological question",
+      "records": 4,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189107"
+    },
+    "GSE1935": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Study of a different condition, tissue or biological question",
+      "records": 24,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1935"
+    },
+    "GSE196296": {
+      "fields": [
+        "diagnosis",
+        "histopathological diagnosis",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Biopsies from regions of a single lesion",
+      "records": 3,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196296"
+    },
+    "GSE198315": {
+      "fields": [
+        "patient id",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 36,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198315"
+    },
+    "GSE198811": {
+      "fields": [
+        "age at baseline (years)",
+        "ethnicity",
+        "grade",
+        "lesion site",
+        "sex",
+        "smoking status"
+      ],
+      "in_expansion": false,
+      "in_previous": true,
+      "reason": "Microbiome assay and composite progression endpoint",
+      "records": 90,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198811"
+    },
+    "GSE204663": {
+      "fields": [
+        "condition",
+        "tissue",
+        "treatment"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 19,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE204663"
+    },
+    "GSE211630": {
+      "fields": [
+        "age",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 6,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211630"
+    },
+    "GSE213345": {
+      "fields": [
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Spatial lichen planus study of mucosal erosion. No verified invasive cancer endpoint.",
+      "records": 3,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213345"
+    },
+    "GSE213346": {
+      "fields": [
+        "cell type",
+        "clinical type (oral mucosa at one-year follow-up)",
+        "clinical type (oral mucosa at time of biopsy)",
+        "genotype"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "One-year lichen planus course, no invasive cancer endpoint in the field",
+      "records": 40,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213346"
+    },
+    "GSE213349": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "SuperSeries, inspect constituent studies separately",
+      "records": 43,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213349"
+    },
+    "GSE220609": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Experimental model or perturbation study",
+      "records": 9,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220609"
+    },
+    "GSE227029": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Experimental model or perturbation study",
+      "records": 6,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE227029"
+    },
+    "GSE243121": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Study of a different condition, tissue or biological question",
+      "records": 22,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243121"
+    },
+    "GSE246050": {
+      "fields": [
+        "group",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 24,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246050"
+    },
+    "GSE25925": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Study of a different condition, tissue or biological question",
+      "records": 324,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25925"
+    },
+    "GSE274202": {
+      "fields": [
+        "tissue"
+      ],
+      "in_expansion": false,
+      "in_previous": true,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 4,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274202"
+    },
+    "GSE274203": {
+      "fields": [
+        "tissue"
+      ],
+      "in_expansion": false,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 6,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274203"
+    },
+    "GSE303468": {
+      "fields": [
+        "cell type",
+        "disease state",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 42,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE303468"
+    },
+    "GSE307821": {
+      "fields": [
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Pooled biopsies from different disease stages. Individual expression profiles cannot be recovered from a pool.",
+      "records": 2,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307821"
+    },
+    "GSE31021": {
+      "fields": [
+        "age",
+        "dysplasia",
+        "gender",
+        "smoking status",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 10,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31021"
+    },
+    "GSE313834": {
+      "fields": [
+        "batch",
+        "genotype",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 19,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313834"
+    },
+    "GSE319719": {
+      "fields": [
+        "genotype",
+        "tissue"
+      ],
+      "in_expansion": false,
+      "in_previous": true,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 13,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE319719"
+    },
+    "GSE33299": {
+      "fields": [
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Small RNA assay without a compatible mRNA endpoint",
+      "records": 30,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33299"
+    },
+    "GSE336948": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 6,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336948"
+    },
+    "GSE337030": {
+      "fields": [
+        "tissue",
+        "treatment"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 13,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE337030"
+    },
+    "GSE33788": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 120,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33788"
+    },
+    "GSE38615": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Small RNA assay without a compatible mRNA endpoint",
+      "records": 14,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38615"
+    },
+    "GSE38616": {
+      "fields": [
+        "disease state",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 14,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38616"
+    },
+    "GSE38617": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "SuperSeries, inspect constituent studies separately",
+      "records": 28,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE38617"
+    },
+    "GSE45238": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 80,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45238"
+    },
+    "GSE48265": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Cancer already present in the study population or sampled tumour contrast",
+      "records": 4,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE48265"
+    },
+    "GSE52130": {
+      "fields": [
+        "gender",
+        "tissue"
+      ],
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 23,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52130"
+    },
+    "GSE68406": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Small RNA assay without a compatible mRNA endpoint",
+      "records": 2,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68406"
+    },
+    "GSE68407": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "Small RNA assay without a compatible mRNA endpoint",
+      "records": 2,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68407"
+    },
+    "GSE68408": {
+      "in_expansion": true,
+      "in_previous": false,
+      "reason": "SuperSeries, inspect constituent studies separately",
+      "records": 4,
+      "review": "series summary",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68408"
+    },
+    "GSE85195": {
+      "fields": [
+        "age",
+        "gender",
+        "site",
+        "stage"
+      ],
+      "in_expansion": true,
+      "in_previous": true,
+      "reason": "Disease state, tissue or treatment comparison without a linked future cancer time",
+      "records": 50,
+      "review": "matrix header",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85195"
+    }
+  },
+  "input_sha256": {
+    "cohort_roles.tsv": "85983a3b539239463738b8adf1f786e14b1ca0776dcc62745a0708f58989ddd3",
+    "compatibility.json": "6467d442c58e0ef55e83b84a8eed6d062eaa2c3e41720da543af3535c0b2fe5f",
+    "geo_search.tsv": "e1b3d99f18f81d689324b09a86606d3dc491b0b63a439bf1dc61f155b5231d50",
+    "leads_decisions.json": "16afab7a2f019e9323affe7525e0cf533aef54da8f79ece51024a7e23f10d50f",
+    "leads_sources.json": "20184e95d9b117938aa0e0f7bc66dbdc2a350686a13028ceb463f31997e6184d"
+  },
+  "previous_registry": {
+    "eligible": 0,
+    "external_groups": 13,
+    "external_outcomes_allowed": false,
+    "external_predictions_allowed": false,
+    "external_survival_allowed": false,
+    "external_training_allowed": false,
+    "status": "blocked",
+    "training_cohort": "GSE26549_baseline",
+    "verified_external_time_event_links": 0
+  },
+  "quoted_phrases_not_found": [
+    "\"potentially premalignant\"",
+    "\"leucoplakia\"",
+    "\"oral precursors\"",
+    "\"oral mucosal lesions\"",
+    "\"oral preneoplasia\""
+  ],
+  "snapshot": "2026-12-15"
+}

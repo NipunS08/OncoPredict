@@ -52,7 +52,7 @@ def _number(v):
 def precision_minimum(true_c, width):
     hits = [
         int(r["nominal_events"])
-        for r in load("reports/step23_precision.csv")
+        for r in load("reports/frozen_precision.csv")
         if float(r["true_c"]) == true_c and float(r["half_width"]) <= width
     ]
     return min(hits)
@@ -62,21 +62,21 @@ def claims():
     """(documents, rendered fragment, local ledgers needed)."""
     unc = lambda: load("runs/uncertainty.json")
     bud = lambda: load("runs/budget/study.json")["results"]["original"]["policies"]["coverage"]
-    s8 = load("runs/step8/summary.json")["synthetic"]["heavy"]["methods"]["coverage"]["paired"]
-    s15p = row("reports/step15_contrasts.csv", contrast="pooled")
-    s15f = row("reports/step15_contrasts.csv", contrast="full")
-    s15r = row("reports/step15_contrasts.csv", contrast="random")
-    s17 = row("reports/step17_decomposition.csv", condition="all", budget="38")
+    s8 = load("runs/ordering/summary.json")["synthetic"]["heavy"]["methods"]["coverage"]["paired"]
+    s15p = row("reports/blend_contrasts.csv", contrast="pooled")
+    s15f = row("reports/blend_contrasts.csv", contrast="full")
+    s15r = row("reports/blend_contrasts.csv", contrast="random")
+    s17 = row("reports/decomposition_decomposition.csv", condition="all", budget="38")
     c18 = {
-        m: row("reports/step18_curves.csv", condition="all", budget="38", policy="static", model=m)
+        m: row("reports/ranking_curves.csv", condition="all", budget="38", policy="static", model=m)
         for m in ("cox", "balanced")
     }
-    s18 = row("reports/step18_contrasts.csv", contrast="primary")
-    s19 = row("reports/step19_contrasts.csv", contrast="primary")
-    s19r = row("reports/step19_contrasts.csv", contrast="recovery")
-    chk20 = load("reports/step20_checks.json")["source"]
+    s18 = row("reports/ranking_contrasts.csv", contrast="primary")
+    s19 = row("reports/hybrid_contrasts.csv", contrast="primary")
+    s19r = row("reports/hybrid_contrasts.csv", contrast="recovery")
+    chk20 = load("reports/foundation_checks.json")["source"]
     k21 = {
-        (w, c): row("reports/step21_contrasts.csv", world=w, control=c)
+        (w, c): row("reports/centered_contrasts.csv", world=w, control=c)
         for w in ("reserved", "pathway")
         for c in ("pca", "hallmark", "full")
     }
@@ -260,7 +260,7 @@ def claims():
         (),
     )
     yield ([readme, paper], f"{chk20['axes_pass']} of 4,764 axes passed", ())
-    frozen = load("reports/step23_model.json")
+    frozen = load("reports/frozen_model.json")
     beta, weights = frozen["beta_standardized"], frozen["weights"]
     yield (
         [paper],
@@ -269,7 +269,7 @@ def claims():
     )
     yield ([paper], f"raw rank means were {s(weights[0], 4)} and {s(weights[1], 4)}", ())
     width = {
-        (r["nominal_events"], float(r["true_c"])): r for r in load("reports/step23_precision.csv")
+        (r["nominal_events"], float(r["true_c"])): r for r in load("reports/frozen_precision.csv")
     }
     for events in sorted({e for e, _ in width}, key=int):
         cells = [width[events, c] for c in (0.6, 0.65, 0.7)]

@@ -2,7 +2,7 @@
 
 **OncoPredict · Statistical validation with simulated data · 14 December 2026**
 
-[Development results and figure](STEP7_DEVELOPMENT.md) · [Independent test-size calculations](VALIDATION_SIZE.md) · [Statistical evidence](../docs/statistical_sources.md) · [Original methods report](METHODS.md)
+[Development results and figure](INTERVALS_DEVELOPMENT.md) · [Independent test-size calculations](VALIDATION_SIZE.md) · [Statistical evidence](../docs/statistical_sources.md) · [Original methods report](METHODS.md)
 
 **Keep the current results exploratory.** The bootstrap intervals were unusually wide across four simulated settings. They included the target every time, but left both a modest benefit and a meaningful loss plausible. The simulations give no basis to shorten the intervals reported for real people or to recommend reviewing fewer records.
 
@@ -25,11 +25,11 @@ Imagine running the same study repeatedly with 62 new people each time. The targ
 - In an exploratory check added after inspecting partial results, the lower endpoint **never** exceeded zero for the equal-budget gain or −0.020 for the difference from full review. The latter threshold is illustrative. This check cannot determine the power of a formal noninferiority study.
 - Reflecting the percentile intervals around each estimate gave inclusion frequencies ranging from 138/160 to 152/160. This alternative was less consistent across settings. We retained the original method and reported both.
 
-![Intervals contain every target in these experiments. The average bootstrap standard deviation exceeds the variation observed in new cohorts.](step7_intervals.svg)
+![Intervals contain every target in these experiments. The average bootstrap standard deviation exceeds the variation observed in new cohorts.](intervals_coverage.svg)
 
 **A plausible explanation is the loss of distinct training candidates.** Across the 640,000 bootstrap attempts, drawing 62 records with replacement left about 39.38 distinct people on average. That gives a training fold roughly 26 candidates to choose from. Across settings, constant-score fallbacks for partial fits rose from 0.94%–2.36% in the original simulated cohorts to 8.16%–12.97% in resamples. Multiplicity weights restore frequency, while the pool still contains fewer different people. This association does not isolate the cause of excess width. A controlled comparison that preserves the number of distinct candidates would help separate that mechanism from other resampling effects.
 
-78 bootstrap draws lacked support across the four settings. All 640 outer cohorts had enough supported draws for interval evaluation. The [full tables](STEP7_DEVELOPMENT.md) include both tails, first-199 sensitivity, reference uncertainty and selection tie checks. The scope is limited to the two-feature pipeline, its fixed seeds and these generators. Separate scenarios stress informative follow-up and outcome enrichment with rounded times. Their joint effect in actual patients remains unknown.
+78 bootstrap draws lacked support across the four settings. All 640 outer cohorts had enough supported draws for interval evaluation. The [full tables](INTERVALS_DEVELOPMENT.md) include both tails, first-199 sensitivity, reference uncertainty and selection tie checks. The scope is limited to the two-feature pipeline, its fixed seeds and these generators. Separate scenarios stress informative follow-up and outcome enrichment with rounded times. Their joint effect in actual patients remains unknown.
 
 ## Does a larger development cohort help?
 
@@ -42,7 +42,7 @@ In the three settings with a signal, the observed loss from reviewing 60% instea
 | Outcome enrichment and rounded times | 771/4,096 (18.8%) | 14/400 (3.5%) | 0/400 |
 | No predictive signal | 815/4,096 (19.9%) | 57/400 (14.2%) | 30/400 (7.5%) |
 
-These frequencies describe observed results in generated studies, including noise in the held-out rankings. Zero observed losses in 400 repetitions cannot establish zero probability. The no-signal comparison is a useful warning. Full-review ranking stays near 0.5 even as large differences become less frequent. Merely matching a weak model would have little value. The [training curves](STEP7_DEVELOPMENT.md#what-happens-as-the-development-sample-grows) include all means, event counts and numerical uncertainty. We did not test interval inclusion at the larger sizes.
+These frequencies describe observed results in generated studies, including noise in the held-out rankings. Zero observed losses in 400 repetitions cannot establish zero probability. The no-signal comparison is a useful warning. Full-review ranking stays near 0.5 even as large differences become less frequent. Merely matching a weak model would have little value. The [training curves](INTERVALS_DEVELOPMENT.md#what-happens-as-the-development-sample-grows) include all means, event counts and numerical uncertainty. We did not test interval inclusion at the larger sizes.
 
 ## What does it take to measure a frozen model?
 
@@ -67,20 +67,20 @@ Shorter observation roughly halved the event fraction. The first passing sample 
 
 ## Reproduction and checks
 
-The [development protocol](../docs/step7_protocol.md) and [sizing protocol](../docs/validation_size_protocol.md) are local specifications. The test-size conclusions depend on the chosen synthetic generators. The development protocol records a numerical amendment. These studies have no public preregistration or independent human review.
+The [development protocol](../docs/intervals_protocol.md) and [sizing protocol](../docs/validation_size_protocol.md) are local specifications. The test-size conclusions depend on the chosen synthetic generators. The development protocol records a numerical amendment. These studies have no public preregistration or independent human review.
 
-From the project root use the locked Python environment and a C++17 compiler. No biological downloads, accelerator hardware, paid service or running website are needed. For a full run after `make setup`, use `make step7 WORKERS=5`. To check this prepared workspace without repeating the full simulation, run
+From the project root use the locked Python environment and a C++17 compiler. No biological downloads, accelerator hardware, paid service or running website are needed. For a full run after `make setup`, use `make intervals WORKERS=5`. To check this prepared workspace without repeating the full simulation, run
 
 ```sh
 make lint test
-make step7-verify
+make intervals-verify
 ```
 
-- `make step7-engine` builds the optimized evaluator and runs its parity tests. If interrupted after a successful checkpoint, `PYTHONPATH=src .venv/bin/python -m oncopredict.step7 --workers 5 --resume` checks the recorded design, build and block digests. Use the same binary and environment. Then use `make step7-report`. A changed design requires a fresh run.
-- `make validation-size` runs the fixed-model study separately. `make step7-audit` runs the [standalone recount](../scripts/audit_step7.py) on the completed numerical records without importing the project code. This is a second arithmetic check of shared outputs, with no external replication implied.
-- Keep `runs/step7/`, `runs/validation_size/` and `.cache/` local. These new ledgers contain simulation outputs. Other project directories contain individual study records and must remain private.
+- `make intervals-engine` builds the optimized evaluator and runs its parity tests. If interrupted after a successful checkpoint, `PYTHONPATH=src .venv/bin/python -m oncopredict.intervals --workers 5 --resume` checks the recorded design, build and block digests. Use the same binary and environment. Then use `make intervals-report`. A changed design requires a fresh run.
+- `make validation-size` runs the fixed-model study separately. `make intervals-audit` runs the [standalone recount](../scripts/audit_intervals.py) on the completed numerical records without importing the project code. This is a second arithmetic check of shared outputs, with no external replication implied.
+- Keep `runs/intervals/`, `runs/validation_size/` and `.cache/` local. These new ledgers contain simulation outputs. Other project directories contain individual study records and must remain private.
 
 ## Two implementation findings
 
-- **Selection ties matter.** Floating-point addition sometimes separated equal gains by less than 10⁻¹⁸. The new simulation chooses the first record in the common random order within 10⁻¹² of the maximum. Switching to a strict maximum moved at least one aggregate contrast in each of the 640 generated cohorts. The mean absolute shift in the 60% comparison ranged from 0.0012 to 0.0019 by setting, with a maximum of 0.0095. The [numerical checks](STEP7_DEVELOPMENT.md#numerical-sensitivity) compare both native calculations and the earlier Python implementation. The previous study and separate sizing analysis retain their original selection logic. Prespecify the tie rule in any new replication.
-- **One hard fit needed a retry.** The first run stopped at null cohort 91, draw 413 using zero-based indices. The optimized evaluator now repeats the whole affected draw through the original Python optimizer, including its BFGS retry. After the [documented amendment](../docs/step7_protocol.md#numerical-amendment-during-the-first-run) we restarted with the same seeds. All 304 previously checkpointed blocks matched byte for byte. The final run used one Python retry and kept that draw. The [regression tests](../tests/test_step7_parity.py) cover this case and check all training sizes against a separate Python calculation.
+- **Selection ties matter.** Floating-point addition sometimes separated equal gains by less than 10⁻¹⁸. The new simulation chooses the first record in the common random order within 10⁻¹² of the maximum. Switching to a strict maximum moved at least one aggregate contrast in each of the 640 generated cohorts. The mean absolute shift in the 60% comparison ranged from 0.0012 to 0.0019 by setting, with a maximum of 0.0095. The [numerical checks](INTERVALS_DEVELOPMENT.md#numerical-sensitivity) compare both native calculations and the earlier Python implementation. The previous study and separate sizing analysis retain their original selection logic. Prespecify the tie rule in any new replication.
+- **One hard fit needed a retry.** The first run stopped at null cohort 91, draw 413 using zero-based indices. The optimized evaluator now repeats the whole affected draw through the original Python optimizer, including its BFGS retry. After the [documented amendment](../docs/intervals_protocol.md#numerical-amendment-during-the-first-run) we restarted with the same seeds. All 304 previously checkpointed blocks matched byte for byte. The final run used one Python retry and kept that draw. The [regression tests](../tests/test_intervals_parity.py) cover this case and check all training sizes against a separate Python calculation.

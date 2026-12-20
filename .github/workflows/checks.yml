@@ -30,11 +30,11 @@ jobs:
         run: make release-check
       - name: Offline audits from committed records
         run: |
-          for t in step7-audit step9-audit step11-audit step12-audit step13-audit \
-                   step14-audit step15-audit step18-audit step19-audit step20-audit step21-audit; do
+          for t in intervals-audit pretraining-audit active-audit adaptivity-audit ablation-audit \
+                   forecast-audit blend-audit ranking-audit hybrid-audit foundation-audit centered-audit; do
             echo "::group::$t"; make -s "$t"; echo "::endgroup::"
           done
       - name: Public inputs and frozen model reproduction
         run: |
           make fetch
-          make step23-verify
+          make frozen-verify

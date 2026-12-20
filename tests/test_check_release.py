@@ -34,7 +34,7 @@ CLEAN = {
     "docs/data_statement.md": "Data.\n",
     "docs/release_checklist.md": "Checklist.\n",
     "LICENSE": "MIT\n",
-    "runs/step9/results.csv": "synthetic\n",
+    "runs/pretraining/results.csv": "synthetic\n",
 }
 
 
@@ -52,7 +52,7 @@ def test_clean_release_passes(tmp_path, monkeypatch, capsys):
 @pytest.mark.parametrize(
     ("name", "text", "label"),
     [
-        ("runs/step8/source.json", "{}", "private location"),
+        ("runs/ordering/source.json", "{}", "private location"),
         ("runs/primary.json", "{}", "outside the synthetic allowlist"),
         ("data/raw/matrix.txt", "x", "private location"),
         (".env", "X=1", "credential-like file name"),
@@ -68,11 +68,11 @@ def test_privacy_problem_fails(tmp_path, monkeypatch, capsys, name, text, label)
 
 
 def test_file_removed_but_left_in_history_fails(tmp_path, monkeypatch, capsys):
-    root = repo(tmp_path, {**CLEAN, "runs/step8/source.json": "{}"})
-    git(root, "rm", "-q", "runs/step8/source.json")
+    root = repo(tmp_path, {**CLEAN, "runs/ordering/source.json": "{}"})
+    git(root, "rm", "-q", "runs/ordering/source.json")
     git(root, "commit", "-q", "-m", "remove")
     assert run(monkeypatch, root) == 1
-    assert "runs/step8/source.json (history)" in capsys.readouterr().err
+    assert "runs/ordering/source.json (history)" in capsys.readouterr().err
 
 
 def test_open_owner_decisions_fail_only_with_release(tmp_path, monkeypatch, capsys):

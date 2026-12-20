@@ -20,12 +20,12 @@ Every download is pinned by SHA-256 in [data/sources.tsv](../data/sources.tsv) a
 - **Code, locked protocols and configurations** for every step.
 - **Aggregate results.** These are concordance summaries, contrasts and intervals, and counts of selected records. No table reports a score, prediction or outcome for an identifiable participant.
 - **Synthetic run records** under `runs/` that the offline audits read. They come from generators, not from people. The allowed paths are listed in [scripts/check_release.py](../scripts/check_release.py).
-- **The frozen model** in [reports/step23_model.json](../reports/step23_model.json). It holds two coefficients, the source mean and standard deviation of each feature, the cohort counts (62 participants, 21 events), the 19,036 gene symbols measured on the source platform and the symbols of the two Hallmark sets. It holds nothing about individual participants.
+- **The frozen model** in [reports/frozen_model.json](../reports/frozen_model.json). It holds two coefficients, the source mean and standard deviation of each feature, the cohort counts (62 participants, 21 events), the 19,036 gene symbols measured on the source platform and the symbols of the two Hallmark sets. It holds nothing about individual participants.
 
 ## What it deliberately leaves out
 
 - Raw GEO downloads, local caches and environments.
-- Real-data run ledgers. These contain row indices, review orders and held-out predictions for individual participants. This includes `runs/step8/source.json`, which holds per-participant source scores and is never committed.
+- Real-data run ledgers. These contain row indices, review orders and held-out predictions for individual participants. This includes `runs/ordering/source.json`, which holds per-participant source scores and is never committed.
 - Any patient-level data in the demo, screenshots or correspondence.
 
 `make release-check` enforces these rules on every tracked file. It also scans for local paths, email addresses, GEO sample identifiers and credential-like strings. The continuous checks run it on every push.
@@ -38,4 +38,4 @@ The expression data are from Saintigny P, et al. *Cancer Prev Res.* 2011;4(2):21
 
 ## Ethics
 
-This is an independent project. It uses only public, de-identified data and recruits no one, and no institutional ethics review was sought. Any external cohort would be scored by its data holder under their own approvals, returning aggregates only (see the [Step 23 protocol](step23_protocol.md)).
+This is an independent project. It uses only public, de-identified data and recruits no one, and no institutional ethics review was sought. Any external cohort would be scored by its data holder under their own approvals, returning aggregates only (see the [Step 23 protocol](frozen_protocol.md)).

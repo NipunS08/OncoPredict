@@ -1,0 +1,11 @@
+{
+  "first_run_sha256": "3925c8c8db7d7f4dcd02b1fcb2a4ae4c88b5d7afd8a201e0ec930b7112cb0ee5",
+  "patient_scoring": false,
+  "post_hoc": true,
+  "protocol_sha256": "dd91ada6e75e6348511e0515c01a29a9cb1a6ac203bfda7e02a91a0839752a97",
+  "squared_cosine_with_constant": {
+    "first": 0.65645127,
+    "risk_direction": 0.748914483,
+    "second": 0.106528434
+  }
+}
