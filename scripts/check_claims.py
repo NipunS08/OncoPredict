@@ -69,27 +69,18 @@ def claims():
     s17 = row("reports/step17_decomposition.csv", condition="all", budget="38")
     c18 = {
         m: row("reports/step18_curves.csv", condition="all", budget="38", policy="static", model=m)
-        for m in ("cox", "balanced", "neural_cox", "neural_rank")
+        for m in ("cox", "balanced")
     }
     s18 = row("reports/step18_contrasts.csv", contrast="primary")
     s19 = row("reports/step19_contrasts.csv", contrast="primary")
     s19r = row("reports/step19_contrasts.csv", contrast="recovery")
-    c19 = row("reports/step19_curves.csv", condition="all", budget="38", model="residual")
     chk20 = load("reports/step20_checks.json")["source"]
-    off20 = row(
-        "reports/step20_contrasts.csv",
-        stage="offset",
-        model_a="shuffled",
-        model_b="centered_shuffled",
-    )
     k21 = {
         (w, c): row("reports/step21_contrasts.csv", world=w, control=c)
         for w in ("reserved", "pathway")
         for c in ("pca", "hallmark", "full")
     }
-    c21 = row(
-        "reports/step21_curves.csv", world="reserved", policy="random", model="rav", budget="60"
-    )
+    full = k21["reserved", "full"]
     low23 = min(precision_minimum(0.7, 0.1), precision_minimum(0.65, 0.1))
     high23 = max(precision_minimum(0.7, 0.1), precision_minimum(0.65, 0.1))
     summary, readme, status = "reports/SUMMARY.md", "README.md", "docs/status.md"
@@ -142,20 +133,6 @@ def claims():
     yield ([summary], f"{identical:,} of {int(s17['comparisons']):,} matched comparisons", ())
     yield ([status], f"At 38 reviews, {identical:,} comparisons had identical review sets", ())
     yield (
-        [readme],
-        f"linear Cox had the highest mean concordance at **{c18['cox']['truth']:.5f}**",
-        (),
-    )
-    yield ([readme], f"ranking loss reached **{c18['balanced']['truth']:.5f}**", ())
-    yield (
-        [readme],
-        (
-            f"raised its score from **{c18['neural_cox']['truth']:.5f} to "
-            f"{c18['neural_rank']['truth']:.5f}**"
-        ),
-        (),
-    )
-    yield (
         [status],
         f"scored {c18['balanced']['truth']:.5f} against {c18['cox']['truth']:.5f} for linear Cox",
         (),
@@ -165,15 +142,6 @@ def claims():
         (
             f"The paired difference was {s(s18['mean'], 5)} (simultaneous 95% Monte Carlo interval "
             f"{s(s18['low'], 5)} to {s(s18['high'], 5)})"
-        ),
-        (),
-    )
-    yield ([readme], f"the hybrid reached **{c19['truth']:.5f}** concordance", ())
-    yield (
-        [readme],
-        (
-            f"improved on the original network by **{u(s19r['mean'], 5)}** and trailed Cox alone by "
-            f"**{u(s19['mean'], 5)}**"
         ),
         (),
     )
@@ -191,20 +159,7 @@ def claims():
         ),
         (),
     )
-    yield ([summary, status, readme], f"{chk20['axes_pass']} of 4,764", ())
-    yield (
-        [readme],
-        f"dropped the shuffled control from {off20['c_a']:.4f} to {off20['c_b']:.4f}",
-        (),
-    )
-    yield ([readme], f"centered RAVs scored **{c21['mean_c']:.4f}**", ())
-    yield ([readme], f"That beat PCA by {u(k21['reserved', 'pca']['delta'], 4)}", ())
-    yield (
-        [readme],
-        f"Hallmark scores beat RAVs by {u(k21['pathway', 'hallmark']['delta'], 4)}",
-        (),
-    )
-    full = k21["reserved", "full"]
+    yield ([summary, status], f"{chk20['axes_pass']} of 4,764", ())
     yield (
         [status],
         (
@@ -220,6 +175,47 @@ def claims():
     )
     yield ([readme, paper], f"about {low23}–{high23} observed cancers", ())
     yield ([status], f"about {low23}–{high23} events", ())
+
+    # README results table.
+    yield (
+        [readme],
+        lambda: (
+            f"| {s(unc()['estimate'], 4)} ({s(unc()['interval'][0], 4)} to "
+            f"{s(unc()['interval'][1], 4)}). Positive on average"
+        ),
+        LOCAL[:1],
+    )
+    yield (
+        [readme],
+        lambda: (
+            f"| {s(bud()['estimates']['vs_full'], 4)} ({s(bud()['intervals']['vs_full'][0], 4)} to "
+            f"{s(bud()['intervals']['vs_full'][1], 4)}). A loss"
+        ),
+        LOCAL[1:],
+    )
+    yield (
+        [readme],
+        f"| {s(s8['mean'], 5)} ({s(s8['interval'][0], 5)} to {s(s8['interval'][1], 5)}) in simulation",
+        (),
+    )
+    yield (
+        [readme],
+        (
+            f"Gain over a simpler pooled rule {s(s15p['mean'], 5)} "
+            f"({s(s15p['low'], 5)} to {s(s15p['high'], 5)})"
+        ),
+        (),
+    )
+    yield (
+        [readme],
+        f"A ranking loss scored {s(s18['mean'], 5)} ({s(s18['low'], 5)} to {s(s18['high'], 5)})",
+        (),
+    )
+    yield (
+        [readme],
+        f"the best neural hybrid {s(s19['mean'], 5)} ({s(s19['low'], 5)} to {s(s19['high'], 5)})",
+        (),
+    )
 
     # Draft manuscript.
     yield (
@@ -239,7 +235,7 @@ def claims():
         LOCAL[1:],
     )
     yield (
-        [paper],
+        [readme, paper],
         f"{identical:,} of {int(s17['comparisons']):,} matched simulated comparisons",
         (),
     )
@@ -263,7 +259,7 @@ def claims():
         f"{s(s19['mean'], 5)} ({s(s19['low'], 5)} to {s(s19['high'], 5)}); Cox retained",
         (),
     )
-    yield ([paper], f"{chk20['axes_pass']} of 4,764 axes passed", ())
+    yield ([readme, paper], f"{chk20['axes_pass']} of 4,764 axes passed", ())
     frozen = load("reports/step23_model.json")
     beta, weights = frozen["beta_standardized"], frozen["weights"]
     yield (

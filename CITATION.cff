@@ -1,10 +1,9 @@
-# Replace the placeholder author before any release. See docs/release_checklist.md.
 cff-version: 1.2.0
 message: "If you use this software or its results, please cite it as below."
 type: software
 title: "OncoPredict: choosing which follow-up records to review when training an oral cancer risk ranking"
 abstract: >-
-  A locked, reproducible research prototype. It asks whether choosing which
+  A locked, reproducible AI model project. It asks whether choosing which
   follow-up records to review can train a model that ranks future oral cancer
   events about as well as one trained on every record. It uses 62 baseline
   participants from GEO GSE26549 and a series of simulation studies. The
@@ -12,7 +11,10 @@ abstract: >-
   model and an aggregate-only scoring kit for independent testing. Not for
   clinical use.
 authors:
-  - name: "[Authors to be added]"
+  - family-names: Saxena
+    given-names: Nipun
+license: MIT
+repository-code: "https://github.com/NipunS08/OncoPredict"
 version: "0.25.0"
 date-released: "2026-12-20"
 keywords:

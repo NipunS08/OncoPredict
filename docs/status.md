@@ -48,6 +48,8 @@
 
 **20 December 2026 · [Step 27](release_checklist.md).** We added a [citation file](../CITATION.cff), a [data statement](data_statement.md) and a [release checklist](release_checklist.md). A privacy gate now runs on every push. It found no raw data, real-data ledgers, home-directory paths, email addresses, sample identifiers or credentials among 1,420 tracked files or in git history. The MSigDB v2025.1 Hallmark lists are redistributed under CC BY 4.0 with attribution. The owner still has to choose a license, add authors, record an ethics determination, read the GEO terms and decide on visibility and archiving. Step 26, the website, was skipped at the owner's request.
 
+**20 December 2026 · Public release.** The project is released as an open-source AI model project under the [MIT License](../LICENSE). The README now presents the work as one project with its conclusions, and the write-up is kept as an unsubmitted draft. Commit history uses the GitHub no-reply address. No institutional ethics review was sought; only public, de-identified data are used.
+
 **14 December 2026 · Local retrospective benchmark.** This record distinguishes what ran from what remains in the [original plan](../PROJECT_PLAN.md). The [protocol](protocol.md) and [configuration](../configs/protocol.json) were written locally before the first held-out comparison, after inspecting cohort counts and annotation yields. There is no public preregistration. The primary endpoint, two features, penalties, partitions, starts and budgets were held fixed.
 
 ## What ran

@@ -42,15 +42,15 @@ def test_committed_documents_pass_and_local_ledgers_skip(tmp_path, monkeypatch, 
     monkeypatch.setattr(claims, "ROOT", copy(tmp_path))
     assert claims.main() == 0
     out = capsys.readouterr().out
-    assert "0 mismatches" in out and "4 skipped" in out
+    assert "0 mismatches" in out and "6 skipped" in out
 
 
 def test_changed_number_is_caught(tmp_path, monkeypatch, capsys):
     root = copy(tmp_path)
     path = root / "README.md"
     text = path.read_text()
-    assert "**0.58141**" in text
-    path.write_text(text.replace("**0.58141**", "**0.58241**"))
+    assert "861 of 4,764 axes passed" in text
+    path.write_text(text.replace("861 of 4,764 axes passed", "862 of 4,764 axes passed"))
     monkeypatch.setattr(claims, "ROOT", root)
     assert claims.main() == 1
-    assert "0.58141" in capsys.readouterr().err
+    assert "README.md: expected '861 of 4,764 axes passed'" in capsys.readouterr().err

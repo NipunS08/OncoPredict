@@ -38,4 +38,4 @@ The expression data are from Saintigny P, et al. *Cancer Prev Res.* 2011;4(2):21
 
 ## Ethics
 
-The analysis uses only public, de-identified data and recruits no one. An institutional determination for the intended use has not yet been recorded; see the [release checklist](release_checklist.md). Any external cohort would be scored by its data holder under their own approvals, returning aggregates only (see the [Step 23 protocol](step23_protocol.md)).
+This is an independent project. It uses only public, de-identified data and recruits no one, and no institutional ethics review was sought. Any external cohort would be scored by its data holder under their own approvals, returning aggregates only (see the [Step 23 protocol](step23_protocol.md)).

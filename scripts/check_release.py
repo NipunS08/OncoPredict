@@ -105,7 +105,7 @@ def pending(root, files):
             open_items.append(f"{name} is missing")
     if not any(f in files for f in ("LICENSE", "LICENSE.md", "LICENSE.txt")):
         open_items.append("No LICENSE file: the owner has not chosen a license")
-    for name in ("CITATION.cff", "manuscript/manuscript.md"):
+    for name in ("CITATION.cff",):
         path = root / name
         if path.is_file() and PLACEHOLDER.search(path.read_text()):
             open_items.append(f"{name}: author details are placeholders")
