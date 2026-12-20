@@ -4,6 +4,12 @@
 
 [Study summary for reviewers](reports/SUMMARY.md) · [Methods report](reports/METHODS.md) · [Interactive demo](web/index.html) · [Review checklist](docs/review_checklist.md) · [Study results](reports/RESULTS.md) · [60% review experiment](reports/BUDGET.md) · [Original research plan](PROJECT_PLAN.md) · [Model card](docs/model_card.md) · [Reproduction audit](reports/reproduction.md)
 
+## [Step 23 · Preparing an independent test](reports/STEP23.md)
+
+**The model is frozen and a scoring kit is ready, but no cohort is large enough yet.** A data holder can run the NumPy-only kit on their own data and send back aggregate counts only. Simulations show that a useful test needs about 40–60 observed cancers. The best public lead reports 15, without per-person follow-up. Outreach drafts are prepared, and none has been sent.
+
+[Protocol](docs/step23_protocol.md) · [Frozen model](reports/step23_model.json) · [Scoring kit](scripts/step23_score.py) · [Precision](reports/step23_precision.csv) · [Outreach drafts](docs/step23_outreach.md)
+
 ## [Step 21 · Do frozen expression axes help once the overall shift is removed?](reports/STEP21.md)
 
 **Not enough to justify a dedicated study.** We removed each fictional profile's average expression and planted signals that the shift could not mimic. Shuffled gene weights then ranked at chance. With 38 of 62 records reviewed, centered RAVs scored **0.6770** under a signal built from checkpoint columns the encoder never saw. That beat PCA by 0.0384, but the saving relative to full review missed its margin. Under a Hallmark pathway signal, Hallmark scores beat RAVs by 0.0257. Neither setting met all four locked criteria. All data were simulated.
@@ -166,6 +172,7 @@ Use `make reproduce WORKERS=2` for lighter CPU use. The parallel option schedule
 | `make step20 WORKERS=4` and `make step20-verify WORKERS=4` | Rebuild and independently replay both fictional transfer studies. `make step20-report` regenerates tables and figures from saved counts. |
 | `make step21-audit` | Independently recount 16,800 aggregate rows, 616 curve points, 280 shift points and eight locked contrasts offline. No model download needed. |
 | `make step21 WORKERS=5` and `make step21-verify WORKERS=5` | Run or replay the centered-expression and shift study on fictional profiles, after the Step 20 inputs are in place. `make step21-report` rebuilds the tables and figure from saved counts. |
+| `make step23` and `make step23-verify` | Freeze the full-review model from source data and simulate external-test precision, or reproduce both byte for byte. |
 | `make lab-portable` and `make lab-portable-verify` | Rebuild the single HTML explorer from verified Step 15 outputs and the Step 17 recount, or verify it byte for byte. See the [browser checks](web/README.md#simulation-explorer). |
 | `make primary` | Generate paired random and coverage orders, fits, predictions and checkpoint logs. |
 | `make adaptive` | Repeat the reference policies alongside eight alternatives using identical starts. |

@@ -30,6 +30,7 @@ export UV_CACHE_DIR := $(CURDIR)/.cache/uv
 .PHONY: step20-screen step20-screen-fetch step20-screen-verify
 .PHONY: step20-env step20-fetch step20-check step20 step20-report step20-audit step20-verify
 .PHONY: step21 step21-report step21-audit step21-verify
+.PHONY: step23 step23-verify
 STEP20_PYTHON := PYTHONPATH=.cache/step20-libs:src $(PYTHON)
 help:
 	@echo "make setup         create the locked Python environment"
@@ -101,6 +102,8 @@ help:
 	@echo "make step21            run the centered-expression and shift study on fictional profiles"
 	@echo "make step21-audit      recount Step 21 curves, shifts and 8 contrasts from CSVs"
 	@echo "make step21-verify     replay the Step 21 simulation, summaries and figure byte for byte"
+	@echo "make step23            freeze the full-review model and simulate external test precision"
+	@echo "make step23-verify     reproduce the frozen model and precision table byte for byte"
 	@echo "make lab               export verified simulation aggregates for the offline explorer"
 	@echo "make lab-portable      build reports/OncoPredict.html as one self-contained file"
 	@echo "make lab-portable-verify   check the standalone explorer and its inputs"
@@ -502,6 +505,14 @@ step21-verify:
 	$(STEP20_PYTHON) -m oncopredict.step21 --workers $(WORKERS) --verify
 	$(PYTHON) -m oncopredict.step21_report --verify
 	$(MAKE) step21-audit
+
+step23:
+	$(PYTHON) -m oncopredict.step23
+	$(PYTHON) -m oncopredict.step23_precision
+
+step23-verify:
+	$(PYTHON) -m oncopredict.step23 --verify
+	$(PYTHON) -m oncopredict.step23_precision --verify
 
 lab:
 	$(PYTHON) -m oncopredict.lab
