@@ -1,0 +1,20 @@
+{
+  "scope": "frozen_model_and_external_validation_plan",
+  "patient_scoring_by_project": false,
+  "external_outcomes_received": false,
+  "gene_sets": ["HALLMARK_E2F_TARGETS", "HALLMARK_INFLAMMATORY_RESPONSE"],
+  "ridge": 1.0,
+  "minimum_set_genes": 20,
+  "minimum_set_fraction": 0.7,
+  "minimum_universe_fraction": 0.5,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 230101,
+  "precision_seed": 230102,
+  "precision_replicates": 4000,
+  "precision_events": [10, 15, 20, 30, 40, 60, 80],
+  "precision_event_fraction": 0.35,
+  "precision_true_c": [0.6, 0.65, 0.7],
+  "precision_half_widths": [0.1, 0.075, 0.05],
+  "minimum_events": 20,
+  "chance": 0.5
+}
