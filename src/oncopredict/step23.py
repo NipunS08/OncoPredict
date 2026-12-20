@@ -104,17 +104,46 @@ def build():
     return artifact
 
 
+RELATIVE = 1e-9
+
+
+def largest_difference(saved, fresh, path="model"):
+    """Largest relative float difference. Every non-float field must match exactly."""
+    if isinstance(saved, float) and isinstance(fresh, float):
+        return abs(saved - fresh) / max(abs(saved), abs(fresh), 1e-300), path
+    require(type(saved) is type(fresh), f"Field type changed at {path}")
+    if isinstance(saved, dict):
+        require(saved.keys() == fresh.keys(), f"Fields changed at {path}")
+        pairs = [(saved[k], fresh[k], f"{path}.{k}") for k in saved if k != "sha256"]
+    elif isinstance(saved, list):
+        require(len(saved) == len(fresh), f"Length changed at {path}")
+        pairs = [(a, b, f"{path}[{i}]") for i, (a, b) in enumerate(zip(saved, fresh, strict=True))]
+    else:
+        require(saved == fresh, f"Value changed at {path}")
+        return 0.0, path
+    return max((largest_difference(*pair) for pair in pairs), default=(0.0, path))
+
+
 def run(verify):
     artifact = build()
     text = json.dumps(artifact, indent=1, sort_keys=True, allow_nan=False) + "\n"
-    if verify:
-        require(MODEL.read_text() == text, "Frozen model does not reproduce")
-    else:
-        MODEL.write_text(text)
     w = artifact["weights"]
+    detail = f"weights E2F {w[0]:+.4f}, inflammatory {w[1]:+.4f}"
+    if not verify:
+        MODEL.write_text(text)
+        print(f"Froze model {artifact['sha256'][:12]}: {detail}")
+        return
+    saved = MODEL.read_text()
+    if saved == text:
+        print(f"Verified model {artifact['sha256'][:12]} byte for byte: {detail}")
+        return
+    # Another platform's numerical libraries may change the last digits. The committed
+    # file stays the frozen reference. Report the size of the difference, never hide it.
+    diff, where = largest_difference(json.loads(saved), artifact)
+    require(diff <= RELATIVE, f"Frozen model does not reproduce: {diff:.2e} at {where}")
     print(
-        "Verified" if verify else "Froze",
-        f"model {artifact['sha256'][:12]}: weights E2F {w[0]:+.4f}, inflammatory {w[1]:+.4f}",
+        f"Reproduced model within relative {diff:.2e} (at {where}), not byte for byte. "
+        f"The committed file {json.loads(saved)['sha256'][:12]} remains the frozen reference."
     )
 
 

@@ -174,3 +174,16 @@ def test_precision_calibration_and_reproduction():
     )
     found = precision.minimum(text)
     assert found[0.65, 0.1] == 60 and found[0.7, 0.1] == 40
+
+
+def test_cross_platform_comparison_reports_float_drift_only(model):
+    fresh = json.loads(json.dumps(model))
+    fresh["weights"][0] *= 1 + 5e-12
+    diff, where = step23.largest_difference(model, fresh)
+    assert 0 < diff <= step23.RELATIVE and where == "model.weights[0]"
+    fresh["weights"][0] *= 1 + 1e-6
+    assert step23.largest_difference(model, fresh)[0] > step23.RELATIVE
+    changed = json.loads(json.dumps(model))
+    changed["gene_sets"]["HALLMARK_E2F_TARGETS"][0] = "NOT_A_GENE"
+    with pytest.raises(ValueError, match="Value changed"):
+        step23.largest_difference(model, changed)
