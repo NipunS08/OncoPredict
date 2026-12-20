@@ -1,0 +1,54 @@
+"""The claims check must catch a changed number and skip absent local ledgers."""
+
+import importlib.util
+import shutil
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("check_claims", ROOT / "scripts/check_claims.py")
+claims = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(claims)
+
+NEEDED = (
+    "README.md",
+    "reports/SUMMARY.md",
+    "docs/status.md",
+    "runs/step8/summary.json",
+    *(f"reports/step{n}_contrasts.csv" for n in (15, 18, 19, 20, 21)),
+    "reports/step17_decomposition.csv",
+    "reports/step18_curves.csv",
+    "reports/step19_curves.csv",
+    "reports/step20_checks.json",
+    "reports/step21_curves.csv",
+    "reports/step23_precision.csv",
+)
+
+
+def copy(tmp_path):
+    for name in NEEDED:
+        (tmp_path / name).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy(ROOT / name, tmp_path / name)
+    return tmp_path
+
+
+def test_signed_format_uses_typographic_minus():
+    assert claims.s(-0.02367, 4) == "−0.0237"
+    assert claims.s(0.0, 4) == "+0.0000"
+
+
+def test_committed_documents_pass_and_local_ledgers_skip(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(claims, "ROOT", copy(tmp_path))
+    assert claims.main() == 0
+    out = capsys.readouterr().out
+    assert "0 mismatches" in out and "2 skipped" in out
+
+
+def test_changed_number_is_caught(tmp_path, monkeypatch, capsys):
+    root = copy(tmp_path)
+    path = root / "README.md"
+    text = path.read_text()
+    assert "**0.58141**" in text
+    path.write_text(text.replace("**0.58141**", "**0.58241**"))
+    monkeypatch.setattr(claims, "ROOT", root)
+    assert claims.main() == 1
+    assert "0.58141" in capsys.readouterr().err

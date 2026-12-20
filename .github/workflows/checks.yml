@@ -1,0 +1,36 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Locked environment
+        run: make setup
+      - name: Lint
+        run: make lint
+      - name: Tests
+        run: make test
+      - name: Claims in README, summary and status
+        run: make claims
+      - name: Offline audits from committed records
+        run: |
+          for t in step7-audit step9-audit step11-audit step12-audit step13-audit \
+                   step14-audit step15-audit step18-audit step19-audit step20-audit step21-audit; do
+            echo "::group::$t"; make -s "$t"; echo "::endgroup::"
+          done
+      - name: Public inputs and frozen model reproduction
+        run: |
+          make fetch
+          make step23-verify
