@@ -9,6 +9,23 @@ __pycache__/
 .env*
 data/*
 !data/sources.tsv
-runs/
+# Run ledgers stay local, except synthetic records the offline audits need.
+# runs/step8/source.json holds per-participant scores and is never committed.
+runs/*
+!runs/step7/
+runs/step7/progress.json
+!runs/step8/
+runs/step8/*
+!runs/step8/generated/
+!runs/step8/summary.json
+!runs/step9/
+runs/step9/*
+!runs/step9/results.csv
+!runs/step9/summary.json
+!runs/step11/
+runs/step11/*
+!runs/step11/results.csv
+!runs/step11/summary.json
+!runs/validation_size/
 web/results.js
 web/review-data.js
