@@ -18,6 +18,7 @@ runs/step7/progress.json
 runs/step8/*
 !runs/step8/generated/
 !runs/step8/summary.json
+!runs/step8/simulation.json
 !runs/step9/
 runs/step9/*
 !runs/step9/results.csv
