@@ -1,4 +1,4 @@
-"""Check headline numbers in the README, summary and status page against their sources.
+"""Check headline numbers in the README, summary, status page and manuscript against sources.
 
 Standard library only. Each claim renders a sentence fragment from machine-readable results
 and requires it verbatim in the document. Claims that need local real-data ledgers under
@@ -93,6 +93,7 @@ def claims():
     low23 = min(precision_minimum(0.7, 0.1), precision_minimum(0.65, 0.1))
     high23 = max(precision_minimum(0.7, 0.1), precision_minimum(0.65, 0.1))
     summary, readme, status = "reports/SUMMARY.md", "README.md", "docs/status.md"
+    paper = "manuscript/manuscript.md"
 
     yield (
         [summary],
@@ -217,8 +218,72 @@ def claims():
         f"Hallmarks scored {u(k21['pathway', 'hallmark']['delta'], 4)} higher",
         (),
     )
-    yield ([readme], f"about {low23}–{high23} observed cancers", ())
+    yield ([readme, paper], f"about {low23}–{high23} observed cancers", ())
     yield ([status], f"about {low23}–{high23} events", ())
+
+    # Draft manuscript.
+    yield (
+        [paper],
+        lambda: (
+            f"a paired difference of {s(unc()['estimate'], 4)} (exploratory 95% interval "
+            f"{s(unc()['interval'][0], 4)} to {s(unc()['interval'][1], 4)})"
+        ),
+        LOCAL[:1],
+    )
+    yield (
+        [paper],
+        lambda: (
+            f"coverage differed from full review by {s(bud()['estimates']['vs_full'], 4)} "
+            f"({s(bud()['intervals']['vs_full'][0], 4)} to {s(bud()['intervals']['vs_full'][1], 4)})"
+        ),
+        LOCAL[1:],
+    )
+    yield (
+        [paper],
+        f"{identical:,} of {int(s17['comparisons']):,} matched simulated comparisons",
+        (),
+    )
+    yield (
+        [paper],
+        f"{s(s8['mean'], 5)} ({s(s8['interval'][0], 5)} to {s(s8['interval'][1], 5)}); not established",
+        (),
+    )
+    yield (
+        [paper],
+        f"Gain over pooling {s(s15p['mean'], 5)} ({s(s15p['low'], 5)} to {s(s15p['high'], 5)})",
+        (),
+    )
+    yield (
+        [paper],
+        f"{s(s18['mean'], 5)} ({s(s18['low'], 5)} to {s(s18['high'], 5)}); Cox retained",
+        (),
+    )
+    yield (
+        [paper],
+        f"{s(s19['mean'], 5)} ({s(s19['low'], 5)} to {s(s19['high'], 5)}); Cox retained",
+        (),
+    )
+    yield ([paper], f"{chk20['axes_pass']} of 4,764 axes passed", ())
+    frozen = load("reports/step23_model.json")
+    beta, weights = frozen["beta_standardized"], frozen["weights"]
+    yield (
+        [paper],
+        f"standardized coefficients were {s(beta[0], 4)} for E2F targets and {s(beta[1], 4)}",
+        (),
+    )
+    yield ([paper], f"raw rank means were {s(weights[0], 4)} and {s(weights[1], 4)}", ())
+    width = {
+        (r["nominal_events"], float(r["true_c"])): r for r in load("reports/step23_precision.csv")
+    }
+    for events in sorted({e for e, _ in width}, key=int):
+        cells = [width[events, c] for c in (0.6, 0.65, 0.7)]
+        yield (
+            [paper],
+            f"| {events} | {cells[0]['participants']} | "
+            + " | ".join(f"{float(c['half_width']):.3f}" for c in cells)
+            + " |",
+            (),
+        )
 
 
 def main():

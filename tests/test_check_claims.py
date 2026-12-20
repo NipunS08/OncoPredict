@@ -13,6 +13,8 @@ NEEDED = (
     "README.md",
     "reports/SUMMARY.md",
     "docs/status.md",
+    "manuscript/manuscript.md",
+    "reports/step23_model.json",
     "runs/step8/summary.json",
     *(f"reports/step{n}_contrasts.csv" for n in (15, 18, 19, 20, 21)),
     "reports/step17_decomposition.csv",
@@ -40,7 +42,7 @@ def test_committed_documents_pass_and_local_ledgers_skip(tmp_path, monkeypatch, 
     monkeypatch.setattr(claims, "ROOT", copy(tmp_path))
     assert claims.main() == 0
     out = capsys.readouterr().out
-    assert "0 mismatches" in out and "2 skipped" in out
+    assert "0 mismatches" in out and "4 skipped" in out
 
 
 def test_changed_number_is_caught(tmp_path, monkeypatch, capsys):

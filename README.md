@@ -4,6 +4,12 @@
 
 [Study summary for reviewers](reports/SUMMARY.md) · [Methods report](reports/METHODS.md) · [Interactive demo](web/index.html) · [Review checklist](docs/review_checklist.md) · [Study results](reports/RESULTS.md) · [60% review experiment](reports/BUDGET.md) · [Original research plan](PROJECT_PLAN.md) · [Model card](docs/model_card.md) · [Reproduction audit](reports/reproduction.md)
 
+## [Step 25 · Draft manuscript](manuscript/manuscript.md)
+
+**A methods and feasibility paper reports the results as inconclusive.** It covers the real-data comparison, the locked simulation studies, the frozen model and the event count an external test needs. All 18 references were checked against PubMed, Crossref or the publisher. The claims check ties the manuscript's numbers to their sources. Author details, the ethics determination, funding and a baseline table remain to be added before submission.
+
+[Manuscript](manuscript/manuscript.md) · [TRIPOD+AI checklist](manuscript/tripod_ai_checklist.md)
+
 ## [Step 24 · Reproducibility audit](reports/STEP24.md)
 
 **A fresh clone reproduces the real-data results, and every push rechecks the record.** Starting only from GitHub and public downloads, the analyses gave the same values as the originals; only recorded run times differed. Each push reruns lint, tests, eleven offline audits, the frozen-model check and a test that ties 29 headline numbers to their source tables. The independent human reviews remain open.
@@ -179,7 +185,7 @@ Use `make reproduce WORKERS=2` for lighter CPU use. The parallel option schedule
 | `make step21-audit` | Independently recount 16,800 aggregate rows, 616 curve points, 280 shift points and eight locked contrasts offline. No model download needed. |
 | `make step21 WORKERS=5` and `make step21-verify WORKERS=5` | Run or replay the centered-expression and shift study on fictional profiles, after the Step 20 inputs are in place. `make step21-report` rebuilds the tables and figure from saved counts. |
 | `make step23` and `make step23-verify` | Freeze the full-review model from source data and simulate external-test precision, or reproduce both byte for byte. |
-| `make claims` | Check 29 headline numbers in this README, the study summary and the status page against their source tables. Claims that need local real-data ledgers are skipped when those are absent. |
+| `make claims` | Check headline numbers in this README, the study summary, the status page and the draft manuscript against their source tables. Claims that need local real-data ledgers are skipped when those are absent. |
 | `make lab-portable` and `make lab-portable-verify` | Rebuild the single HTML explorer from verified Step 15 outputs and the Step 17 recount, or verify it byte for byte. See the [browser checks](web/README.md#simulation-explorer). |
 | `make primary` | Generate paired random and coverage orders, fits, predictions and checkpoint logs. |
 | `make adaptive` | Repeat the reference policies alongside eight alternatives using identical starts. |
